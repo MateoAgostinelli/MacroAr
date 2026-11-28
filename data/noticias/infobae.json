@@ -1,5 +1,89 @@
 [
   {
+    "fecha": "2026-11-28",
+    "titulo": "Vaca Muerta: por qué es el principal recurso económico de la Argentina para frenar el proyecto petrolero en Malvinas",
+    "resumen": "Produce cada vez más, aumentó sus “reservas probadas”, sus “recursos recuperables” tienen escala mundial y su atractivo ya hizo que varias empresas desistan de participar en Sea Lion, pero también expone que en materia de hidrocarburos el país depende hoy de una sola cuenca: t...",
+    "link": "https://www.infobae.com/economia/2026/11/28/vaca-muerta-el-principal-recurso-economico-de-la-argentina-para-frenar-el-proyecto-petrolero-en-malvinas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Tras la recesión técnica: cómo se fundamentan las proyecciones de crecimiento del PBI para 2027",
+    "resumen": "Las estimaciones de las consultoras van de 1,8% a 3,5%. Exportaciones, inversión y una mejora gradual del crédito sostienen el escenario, mientras la elección, la debilidad del consumo y las necesidades financieras elevan los riesgos",
+    "link": "https://www.infobae.com/economia/2026/11/28/tras-la-recesion-tecnica-como-se-fundamentan-las-proyecciones-de-crecimiento-del-pbi-para-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Entrevista al CEO de Binance tras el ataque: “Queremos que toda la industria entienda las vulnerabilidades que provoca la IA”",
+    "resumen": "En diálogo con Infobae, Richard Teng repasó el hackeo que afectó USD 6.340 millones en tokens, advirtió sobre los riesgos de las nuevas tecnologías y explicó la transformación de la compañía hacia una plataforma de múltiples activos financieros",
+    "link": "https://www.infobae.com/economia/2026/11/28/entrevista-al-ceo-de-binance-tras-el-ataque-queremos-que-toda-la-industria-entienda-las-vulnerabilidades-que-provoca-la-ia/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Es argentino, vive en uno de los destinos más populares de Brasil y mostró cuánto gasta por mes",
+    "resumen": "Un creador de contenido detalló cómo organiza sus ingresos mensuales en Búzios. La comparación con los números que maneja una pareja en Buenos Aires expone diferencias que van más allá del tipo de cambio",
+    "link": "https://www.infobae.com/economia/2026/11/28/es-argentino-vive-en-uno-de-los-destinos-mas-populares-de-brasil-y-mostro-cuanto-gasta-por-mes/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "El salto del riesgo país cerró una canilla clave de dólares y el Gobierno apuesta a tres factores para volver a comprar reservas",
+    "resumen": "La escalada del indicador que refleja el encarecimiento del financiamiento externo frenó un ingreso de divisas que había ayudado a sostener al mercado cambiario. El BCRA busca recuperar margen de acumulación en diciembre",
+    "link": "https://www.infobae.com/economia/2026/11/28/el-salto-del-riesgo-pais-cerro-una-canilla-clave-de-dolares-y-el-gobierno-apuesta-a-tres-factores-para-volver-a-comprar-reservas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "El plan del Gobierno para pagar la deuda en enero tiene respuesta y un costo: las reservas del Banco Central",
+    "resumen": "El ministro detalló cómo afrontará el vencimiento de USD 4.400 millones: organismos internacionales, la venta de AySA y la compra de USD 1.800 millones con pesos del superávit fiscal. Reduce la “bazuca” que Milei prometió ante eventuales presiones cambiarias",
+    "link": "https://www.infobae.com/economia/2026/11/28/el-plan-del-gobierno-para-pagar-la-deuda-en-enero-tiene-respuesta-y-un-costo-las-reservas-del-banco-central/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Prepagas, alquileres y tarifas: uno por uno, todos los aumentos que llegan en diciembre e impactarán en el bolsillo",
+    "resumen": "Transporte, peajes, colegios privados y medicina privada tendrán nuevos ajustes. Qué pasará con la luz, el gas y el agua",
+    "link": "https://www.infobae.com/economia/2026/11/28/prepagas-alquileres-y-tarifas-uno-por-uno-todos-los-aumentos-que-llegan-en-diciembre-e-impactaran-en-el-bolsillo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Después del impacto de la suba del dólar en el precio de los autos: ¿conviene comprar un nacional o un importado?",
+    "resumen": "Las terminales aplican distintas estrategias frente al salto cambiario: algunas pesifican sus listas, mientras otras ya apuestan a la baja de precios que habilitará el cupo de importación de 2027 para vehículos eléctricos",
+    "link": "https://www.infobae.com/economia/2026/11/28/despues-del-impacto-de-la-suba-del-dolar-en-el-precio-de-los-autos-conviene-comprar-un-nacional-o-un-importado/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Las acciones argentinas tuvieron una fuerte recuperación y el riesgo país cayó más de 100 puntos en una semana muy volátil",
+    "resumen": "Las subas de Wall Street y el Bovespa impulsaron los activos argentinos. Los bonos en dólares subieron 3% y el índice de JP Morgan cayó a 960 puntos. El dólar subió $30 en el BNA y el BCRA solo compró USD 61 millones",
+    "link": "https://www.infobae.com/economia/2026/11/28/las-acciones-argentinas-tuvieron-una-fuerte-recuperacion-y-el-riesgo-pais-cayo-mas-de-100-puntos-en-una-semana-muy-volatil/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Cómo solucionar la disparatada mora personal regional creada por el Estado",
+    "resumen": "Los encajes del 45%, una carga tributaria desmedida y el alto índice de incumplimiento obligan a inmovilizar cuantiosos fondos en las entidades financieras, elevando el costo del crédito al consumidor",
+    "link": "https://www.infobae.com/opinion/2026/11/28/como-solucionar-la-disparatada-mora-personal-regional-creada-por-el-estado/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "La IA no abarata el software, pero cambia dónde está el costo",
+    "resumen": "La reducción de plazos permite a las consultoras ofrecer descuentos o más funcionalidades, pero el uso de modelos, la capacitación y la supervisión del código incorporan gastos variables a los contratos",
+    "link": "https://www.infobae.com/opinion/2026/11/28/la-ia-no-abarata-el-software-pero-cambia-donde-esta-el-costo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Señales clave para los activos argentinos",
+    "resumen": "La sanción de iniciativas en el Congreso, junto con mejores indicadores de actividad y confianza, impulsó a los títulos soberanos y al índice bursátil, que acumuló una ganancia semanal de 7,9% hasta el jueves",
+    "link": "https://www.infobae.com/opinion/2026/11/28/senales-clave-para-los-activos-argentinos/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-11-27",
     "titulo": "Murió Jorge Born, el empresario heredero de Bunge y Born que sobrevivió al secuestro de Montoneros",
     "resumen": "Tenía 92 años. Permaneció cautivo durante seis meses en 1974 y, en 1989, impulsó el plan BB que llevó a dos ejecutivos del grupo al Ministerio de Economía de Carlos Menem",
@@ -29,15 +113,15 @@
   },
   {
     "fecha": "2026-11-27",
-    "titulo": "Las acciones argentinas mejoran hasta 8%, con el empuje externo de Brasil y Wall Street",
-    "resumen": "El MSCI Merval sube 0,2% y los ADR en Nueva York escalan en dólares. Factores locales e internacionales devuelven el interés inversor a los activos argentinos",
+    "titulo": "Las acciones argentinas mejoraron hasta 5%, con el empuje externo de Brasil y Wall Street",
+    "resumen": "El MSCI Merval operó negativo, pero los ADR en Nueva York avanzaron en dólares. Factores locales e internacionales devolvieron el interés inversor por los activos argentinos",
     "link": "https://www.infobae.com/economia/2026/11/27/las-acciones-argentinas-mejoran-hasta-9-con-el-empuje-externo-de-brasil-y-wall-street/",
     "fuente": "infobae"
   },
   {
     "fecha": "2026-11-27",
-    "titulo": "Cae fuerte el riesgo país de la Argentina y se acomoda debajo de los 1.000 puntos",
-    "resumen": "El indicador bajaba más de 80 unidades, tras cerrar el jueves en 1.067 puntos. La rueda transcurre con Wall Street, el mercado de referencia, en horario reducido por Black Friday",
+    "titulo": "Cayó fuerte el riesgo país de la Argentina y se acomodó debajo de los 1.000 puntos",
+    "resumen": "El indicador bajó más de 100 unidades, tras cerrar el jueves en 1.067 puntos. La rueda transcurrió con Wall Street, el mercado de referencia, en horario reducido por “Black Friday”",
     "link": "https://www.infobae.com/economia/2026/11/27/cae-fuerte-el-riesgo-pais-de-la-argentina-y-se-acomoda-debajo-de-los-1000-puntos/",
     "fuente": "infobae"
   },
@@ -249,6 +333,34 @@
     "titulo": "Martín Redrado cuestionó el rumbo económico del Gobierno: “La política monetaria ha sido muy errática”",
     "resumen": "El expresidente del Banco Central analizó en Infobae al Regreso la estrategia cambiaria y el programa financiero oficial, estimó que las divisas de libre disponibilidad rondan los USD 8.000 millones y recordó su disputa con Cristina Kirchner en 2010",
     "link": "https://www.infobae.com/economia/2026/11/27/martin-redrado-cuestiono-el-rumbo-economico-del-gobierno-la-politica-monetaria-ha-sido-muy-erratica/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-27",
+    "titulo": "La demanda de dólares no afloja: los argentinos compraron más de USD 3.000 millones en octubre",
+    "resumen": "Según datos oficiales, se trata del segundo monto bruto más elevado del año. Más de 1,7 millones de personas adquirieron divisas, mientras que unas 812.000 vendieron. En paralelo, crece la cobertura cambiaria",
+    "link": "https://www.infobae.com/economia/2026/11/27/la-demanda-de-dolares-no-afloja-los-argentinos-compraron-mas-de-usd-3000-millones-en-octubre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-27",
+    "titulo": "El Banco Central retomó la compra de dólares y cortó una racha de cuatro ruedas consecutivas sin sumar divisas",
+    "resumen": "La autoridad monetaria compró USD 61 millones y acumula poco más de USD 400 millones en el transcurso de noviembre",
+    "link": "https://www.infobae.com/economia/2026/11/27/el-banco-central-retomo-la-compra-de-dolares-y-corto-una-racha-de-cuatro-ruedas-consecutivas-sin-sumar-divisas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-27",
+    "titulo": "El riesgo país cayó 10%, el dólar operó estable y las acciones argentinas rebotaron hasta 5% en Wall Street",
+    "resumen": "La suba de hasta 2,3% en los indicadores de Nueva York contribuyó a una sesión positiva para los activos argentinos. Los bonos Globales ganaron más de 2% y el indicador de JP Morgan cedió debajo de los 1.000 puntos. El BCRA compró USD 61 millones en el mercado, tras cuatro rue...",
+    "link": "https://www.infobae.com/economia/2026/11/27/el-riesgo-pais-cayo-10-el-dolar-opero-estable-y-las-acciones-argentinas-rebotaron-hasta-5-en-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-27",
+    "titulo": "Un banco público bajó las tasas de sus préstamos personales: en cuánto queda la cuota para un crédito de $2 millones",
+    "resumen": "Banco Provincia bonaerense recortó el costo del financiamiento al consumo con foco en empleados estatales y jubilados que perciben haberes en la institución",
+    "link": "https://www.infobae.com/economia/2026/11/27/un-banco-publico-bajo-las-tasas-de-sus-prestamos-personales-en-cuanto-queda-la-cuota-para-un-credito-de-2-millones/",
     "fuente": "infobae"
   },
   {
