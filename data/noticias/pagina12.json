@@ -1,9 +1,30 @@
 [
   {
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-29",
     "titulo": "Tapar el sol con las manos",
     "resumen": "",
     "link": "https://www.pagina12.com.ar/2026/11/28/tapar-el-sol-con-las-manos/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "El 72% de los trabajadores argentinos no llega a cubrir la canasta básica",
+    "resumen": "La pulverización de los ingresos en la era Milei",
+    "link": "https://www.pagina12.com.ar/2026/11/29/el-72-de-los-trabajadores-argentinos-no-llega-a-cubrir-la-canasta-basica/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Ministro de Economía se busca (y no se encuentra)",
+    "resumen": "Los nombres que suenan en el Gobierno para reemplazar a Caputo, el padrino de la recesión",
+    "link": "https://www.pagina12.com.ar/2026/11/29/ministro-de-economia-se-busca-y-no-se-encuentra/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Temor a un retiro masivo de dólares",
+    "resumen": "Los bancos le piden u$s 200 millones en efectivo al BCRA",
+    "link": "https://www.pagina12.com.ar/2026/11/29/temor-a-un-retiro-masivo-de-dolares/",
     "fuente": "pagina12"
   },
   {

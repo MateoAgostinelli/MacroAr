@@ -1,5 +1,110 @@
 [
   {
+    "fecha": "2026-11-29",
+    "titulo": "Las sorpresas que revela la medición de la pobreza desde los años setenta",
+    "resumen": "La publicación de una obra multidisciplinaria incluyó la primera medición de 1974 a 2025. Hallazgos históricos y por qué se necesitan datos sobre las condiciones “estructurales” de vida. No puede haber “explosión social”, dijo el editor del trabajo, pues ya hubo “implosión”",
+    "link": "https://www.infobae.com/economia/2026/11/29/las-sorpresas-que-revela-la-medicion-de-la-pobreza-desde-los-anos-setenta/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Cuáles son las fuentes de “dinero estable” que propone Horacio Liendo para ordenar la economía argentina",
+    "resumen": "El abogado y cerebro jurídico de la convertibilidad junto a Cavallo planteó que la dolarización sería “repetir el mismo error con menos margen”. Enseñanzas  de los 90s y por qué el “sufrimiento” no es una condición necesaria para estabilizar",
+    "link": "https://www.infobae.com/economia/2026/11/29/cuales-son-las-fuentes-de-dinero-estable-que-propone-horacio-liendo-para-ordenar-la-economia-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "El salario real cayó hasta 24% desde fines de 2023 cuando se descuentan los gastos fijos del hogar",
+    "resumen": "El Centro de Estudios del Trabajo y el Desarrollo de la Universidad Nacional de San Martín midió el impacto de las tarifas de energía, transporte y comunicaciones y encontró que la pérdida de poder adquisitivo para otros consumos supera los 18 puntos porcentuales",
+    "link": "https://www.infobae.com/economia/2026/11/29/el-salario-real-cayo-hasta-24-desde-fines-de-2023-cuando-se-descuentan-los-gastos-fijos-del-hogar/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Cómo funciona el programa creado en la Argentina para dar una segunda vida a las baterías de litio, antes de reciclarlas",
+    "resumen": "Toyota ensaya, junto a otra empresa y dos organismos del sector, un proceso de reacondicionamiento para recuperar capacidad en acumuladores retirados de vehículos híbridos, y devolverlos a un vehículo sin tener que llevarlos a Japón. El rol del INTI",
+    "link": "https://www.infobae.com/economia/2026/11/29/como-funciona-el-programa-creado-en-la-argentina-para-dar-una-segunda-vida-a-las-baterias-de-litio-antes-de-reciclarlas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas",
+    "resumen": "YPF, Eni y XRG firmarán la decisión final de inversión. Son 3.000 páginas de contratos, USD 50.750 millones de inversión y una arquitectura legal que hace que retroceder sea, en la práctica, inviable",
+    "link": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Viajó a Brasil y mostró los precios de las bebidas en un supermercado: ¿son más baratas o más caras que en la Argentina?",
+    "resumen": "Una recorrida por las góndolas de Camboriú expone brechas de hasta 73,1%. Ahorro en whisky y cervezas y qué conviene llevar desde casa",
+    "link": "https://www.infobae.com/economia/2026/11/29/viajo-a-brasil-y-mostro-los-precios-de-las-bebidas-en-un-supermercado-son-mas-baratas-o-mas-caras-que-en-la-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Más madera para el euríbor: sube en noviembre al 3,31% y eleva en 1.240 euros anuales el coste medio de las hipotecas tras dispararse un 49% en un año",
+    "resumen": "El índice alcanza máximos anuales y los expertos prevén que cierre el año entre el 3,2% y el 3,5% impulsado por la escalada de tipos de interés por parte del Banco Central Europeo",
+    "link": "https://www.infobae.com/espana/2026/11/29/mas-madera-para-el-euribor-sube-en-noviembre-al-331-y-eleva-en-1240-euros-anuales-el-coste-medio-de-las-hipotecas-tras-dispararse-un-49-en-un-ano/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "El Gobierno atravesó con éxito el vendaval externo: calmó al dólar y enfrenta el año electoral con otra energía",
+    "resumen": "En el equipo económico aseguran que enfrentaron sin mayores consecuencias un freno brusco del ingreso de divisas a los mercados emergentes. La suspensión de las PASO es clave para despejar el horizonte financiero del 2027",
+    "link": "https://www.infobae.com/economia/2026/11/29/el-gobierno-atraveso-con-exito-el-vendaval-externo-calmo-al-dolar-y-enfrenta-el-ano-electoral-con-otra-energia/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Clima de Negocios: dólar récord, riesgo país en 950 puntos y las preguntas que se hacen los empresarios en medio de la “tormentita”",
+    "resumen": "La volatilidad financiera reabrió interrogantes en el sector privado: qué pasará con el tipo de cambio, cómo presupuestar y si una economía estancada puede sostener al Gobierno rumbo a las elecciones",
+    "link": "https://www.infobae.com/economia/2026/11/29/clima-de-negocios-dolar-record-riesgo-pais-en-950-puntos-y-las-preguntas-que-se-hacen-los-empresarios-en-medio-de-la-tormentita/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "La economía puede dejar atrás la recesión, pero el Gobierno arrancaría el año electoral sin un colchón de crecimiento",
+    "resumen": "Los economistas anticipan un leve repunte hacia diciembre. Sin embargo, advierten que gran parte de la expansión prevista para 2027 deberá generarse en medio de la incertidumbre política y las restricciones fiscales y monetarias",
+    "link": "https://www.infobae.com/economia/2026/11/29/la-economia-puede-dejar-atras-la-recesion-pero-el-gobierno-arrancaria-el-ano-electoral-sin-un-colchon-de-crecimiento/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Con trabajo, pero pobres: el 72% de quienes tienen empleo no ganan lo necesario para cubrir la canasta básica",
+    "resumen": "Un informe de la UBA advierte que la informalidad y el deterioro de los salarios insuficientes empuja a miles de hogares hacia la pobreza, aún en un contexto de crecimiento de la cantidad de empleos",
+    "link": "https://www.infobae.com/economia/2026/11/29/con-trabajo-pero-pobres-el-72-de-quienes-tienen-empleo-no-ganan-lo-necesario-para-cubrir-la-canasta-basica/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Claudio Caprarulo, de Analytica: “Tenemos este riesgo país por un esquema cambiario insostenible”",
+    "resumen": "El economista dijo a Infobae que el régimen oficial del dólar no resiste la presión del mercado y anticipó que el Gobierno deberá elegir entre liberar los controles o acelerar la devaluación antes de 2027",
+    "link": "https://www.infobae.com/economia/2026/11/29/claudio-caprarulo-de-analytica-tenemos-este-riesgo-pais-por-un-esquema-cambiario-insostenible/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Financiarse como Mipyme a tasas de interés de empresas grandes",
+    "resumen": "La negociación bursátil permite a los proveedores descontar sus cuentas por cobrar según el riesgo de su cliente, mientras los inversores institucionales premian el cumplimiento con mayor volumen y condiciones",
+    "link": "https://www.infobae.com/opinion/2026/11/29/financiarse-como-mipyme-a-tasas-de-interes-de-empresas-grandes/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Por qué las elecciones en Argentina frenan la inversión",
+    "resumen": "La postergación de proyectos, la dolarización de carteras y la menor exposición local reflejan la reacción de empresas y ahorristas ante posibles cambios en la política económica y cambiaria del país",
+    "link": "https://www.infobae.com/opinion/2026/11/29/por-que-las-elecciones-en-argentina-frenan-la-inversion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Movilidad jubilatoria: Las diferencias judiciales que debe definir la Corte",
+    "resumen": "Los demandantes con idénticos ingresos perciben compensaciones desiguales según la provincia en la cual litiguen, mientras el máximo tribunal todavía no establece una pauta común para reparar ese perjuicio histórico",
+    "link": "https://www.infobae.com/opinion/2026/11/29/movilidad-jubilatoria-las-diferencias-judiciales-que-debe-definir-la-corte/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-11-28",
     "titulo": "Vaca Muerta: por qué es el principal recurso económico de la Argentina para frenar el proyecto petrolero en Malvinas",
     "resumen": "Produce cada vez más, aumentó sus “reservas probadas”, sus “recursos recuperables” tienen escala mundial y su atractivo ya hizo que varias empresas desistan de participar en Sea Lion, pero también expone que en materia de hidrocarburos el país depende hoy de una sola cuenca: t...",
@@ -81,6 +186,41 @@
     "titulo": "Señales clave para los activos argentinos",
     "resumen": "La sanción de iniciativas en el Congreso, junto con mejores indicadores de actividad y confianza, impulsó a los títulos soberanos y al índice bursátil, que acumuló una ganancia semanal de 7,9% hasta el jueves",
     "link": "https://www.infobae.com/opinion/2026/11/28/senales-clave-para-los-activos-argentinos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "La recesión técnica dejó un “arrastre estadístico” positivo para el cierre del año, según un informe privado",
+    "resumen": "Una consultora precisó la aritmética sectorial del nivel de actividad. Septiembre dejó un impulso para el cuarto trimestre, pero el crecimiento de los primeros nueve meses fue un quinto de la proyección oficial",
+    "link": "https://www.infobae.com/economia/2026/11/28/la-recesion-tecnica-dejo-un-arrastre-estadistico-positivo-para-el-cierre-del-ano-segun-un-informe-privado/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "El fundador de Binance reconoció que la “complacencia” de los líderes de la empresa facilitó el ataque por USD 6.300 millones",
+    "resumen": "Changpeng Zhao (CZ) actualmente no tiene cargo directivo, pero continúa siendo el principal accionista de la compañía tras su renuncia en 2023. Durante la Blockchain Week de la que participa Infobae en Tailandia, expuso una mirada crítica y sugirió que el hackeo era prevenible",
+    "link": "https://www.infobae.com/economia/2026/11/28/el-fundador-de-binance-reconocio-que-la-complaciencia-de-los-lideres-de-la-empresa-facilito-el-ataque-por-usd-6300-millones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Fuerte crítica a las políticas pesquera y naval del gobierno en la botadura de un buque en Mar del Plata",
+    "resumen": "Ambos sectores rechazan iniciativas del ministro de Desregulación, Federico Sturzenegger, como desregular el cabotaje marítimo y licitar los derechos de pesca. Críticas al Consejo Federal Pesquero, en el que ayer Diego Santilli designó a un nuevo representante oficial",
+    "link": "https://www.infobae.com/economia/2026/11/28/fuerte-critica-a-las-politicas-pesquera-y-naval-del-gobierno-en-la-botadura-de-un-buque-en-mar-del-plata/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Argentina quedó fuera del top 100 de proyección de crecimiento económico en 2026 del FMI",
+    "resumen": "El país se ubica en el puesto 127 sobre 191 países. Las consultoras privadas esperan un desempeño aún más débil, que podría hacerlo retroceder otras 30 posiciones",
+    "link": "https://www.infobae.com/economia/2026/11/28/argentina-quedo-fuera-del-top-100-de-proyeccion-de-crecimiento-economico-en-2026-del-fmi/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Salarios: la suba supera a la inflación, pero abre una nueva tensión sobre costos y competitividad",
+    "resumen": "Después de años de deterioro, el promedio de los trabajadores recuperó parte del terreno perdido y volvieron a ganar margen para consumir y ahorrar. Los desafíos que enfrenta la actividad privada",
+    "link": "https://www.infobae.com/economia/2026/11/28/salarios-la-suba-supera-a-la-inflacion-pero-abre-una-nueva-tension-sobre-costos-y-competitividad/",
     "fuente": "infobae"
   },
   {
