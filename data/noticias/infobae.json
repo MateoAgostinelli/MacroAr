@@ -1,5 +1,313 @@
 [
   {
+    "fecha": "2026-11-30",
+    "titulo": "El “Big Bang bursátil”, la “cláusula Dubái” y otras claves de la estrategia desreguladora del Gobierno, según Federico Sturzenegger",
+    "resumen": "El ministro de Desregulación expuso ante inversores europeos las reformas ya ejecutadas y las que vienen en capital, trabajo, legislación societaria e infraestructura, en el marco del Foro de la Unión Europea en Argentina",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-big-bang-bursatil-la-clausula-dubai-y-otras-claves-de-la-estrategia-desreguladora-del-gobierno-segun-federico-sturzenegger/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Las ventas de autos 0 km crecieron casi 10% en noviembre respecto a 2025: la llamativa ausencia entre los más patentados",
+    "resumen": "La proyección de las automotrices mostraba un piso de 35.000 autos, pero finalmente se patentaron casi 4.000 vehículos más. Por primera vez en un año, no hay ninguna marca china entre los 20 primeros del ranking",
+    "link": "https://www.infobae.com/economia/2026/11/30/la-venta-de-autos-0-km-crecieron-casi-10-en-noviembre-respecto-a-2025-la-llamativa-ausencia-entre-los-mas-patentados/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El riesgo país revirtió una baja inicial para terminar la rueda en alza",
+    "resumen": "El indicador subió a 993 puntos básicos, 33 unidades por encima del cierre previo. Durante la rueda había caído hasta 904 puntos. Los Globales operaron mayormente en baja a las 16, con pérdidas de hasta 2,10%",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-cae-y-se-acerca-a-los-900-puntos-en-las-primeras-operaciones-del-dia/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El riesgo país volvió a acercarse a los 1.000 puntos y subieron las acciones argentinas en Wall Street",
+    "resumen": "El indicador de JP Morgan avanzó 33 puntos hasta 993 unidades, en una rueda de baja para los bonos soberanos. El dólar oficial alcanzó un máximo nominal y las acciones argentinas repuntaron en Buenos Aires y Nueva York",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-subieron-las-acciones-argentinas-en-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El embajador de EEUU ratificó el apoyo a Milei: “Scott Bessent me dijo que harán todo lo posible para que Argentina salga adelante”",
+    "resumen": "Peter Lamelas señaló que la Casa Blanca respalda el rumbo de la gestión libertaria y no descartó gestiones para favorecer la estabilidad económica del país",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-embajador-de-eeuu-ratifico-el-apoyo-a-milei-scott-bessent-me-dijo-que-haran-todo-lo-posible-para-que-argentina-salga-adelante/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Las 7 medidas que propone  Domingo Cavallo para evitar que el temor a una devaluación desaliente la reactivación",
+    "resumen": "En su habitual columna mensual en su blog personal, el exministro de Economía dijo que es difícil de entender que con un superávit comercial de USD 30.000 millones, tanto el gobierno como el sector privado teman que en el horizonte haya un salto devaluatorio capaz de desestabi...",
+    "link": "https://www.infobae.com/economia/2026/11/30/las-7-medidas-que-propone-domingo-cavallo-para-evitar-que-el-temor-a-una-devaluacion-desaliente-la-reactivacion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Caputo se reunió con el embajador de EEUU y la vice del EXIM Bank para discutir proyectos de inversión por USD 7.000 millones",
+    "resumen": "El ministro de Economía mantuvo un encuentro con Peter Lamelas y Sarah Whitten. La nueva confirmación sobre la autorización de la Casa Blanca para negociar con China el uso del swap",
+    "link": "https://www.infobae.com/economia/2026/11/30/caputo-se-reunio-con-el-embajador-de-eeuu-y-la-vice-del-exim-bank-para-discutir-proyectos-de-inversion-por-usd-7000-millones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El Banco Central concretó la mayor compra de dólares del mes y sumó más de USD 500 millones en noviembre",
+    "resumen": "La autoridad monetaria compró USD 112 millones este lunes y el mes cerró como el segundo más bajo en lo que va del año",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-banco-central-concreto-la-mayor-compra-de-dolares-del-mes-y-sumo-mas-de-usd-500-millones-en-noviembre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El poder de las tecnológicas: dominan el ranking de las 25 empresas más valiosas del mundo y concentran más de USD 28 billones",
+    "resumen": "La inteligencia artificial, los semiconductores y los servicios digitales impulsaron a un sector que reúne al 60% de los mayores gigantes corporativos",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-poder-de-las-tecnologicas-dominan-el-ranking-de-las-25-empresas-mas-valiosas-del-mundo-y-concentran-mas-de-usd-28-billones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Entra en vigencia el FAL: qué cambia para las empresas respecto a las indemnizaciones y cómo impacta en la recaudación",
+    "resumen": "Desde mañana martes se pone en marcha el Fondo de Asistencia Laboral. De cuánto son los aportes por parte de los privados, cómo impacta en los ingresos del estado, en qué instrumentos se va a poder invertir y el tiempo en que no se podrán usar",
+    "link": "https://www.infobae.com/economia/2026/11/30/entra-en-vigencia-el-fal-que-cambia-para-las-empresas-respecto-a-las-indemnizaciones-y-como-impacta-en-la-recaudacion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El dólar subió 5% en noviembre y duplicó a la inflación proyectada para el mes",
+    "resumen": "La cotización mayorista alcanzó un nuevo máximo nominal de $1.610 en una rueda con fuerte volumen. El tipo de cambio en el Banco Nación cerró en $1.630",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-dolar-subio-5-en-noviembre-y-duplico-a-la-inflacion-proyectada-para-el-mes/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El Banco Nación se suma al plan de refinanciación de deudas en Chubut",
+    "resumen": "El Gobierno provincial informó que la medida alcanzará a más de 35.000 familias, con préstamos de hasta 96 meses y una tasa que puede bajar al 25% anual",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-banco-nacion-se-suma-al-plan-de-refinanciacion-de-deudas-en-chubut/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "“El gran arquitecto”: el elogio de Milei que le sacó lágrimas al presidente y CEO de YPF",
+    "resumen": "Horacio Marín se emocionó durante la firma de la inversión final de Argentina LNG, después de que Javier Milei lo reconociera como el arquitecto del proyecto y alabara su gestión al frente de la compañía.",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-mejor-presidente-de-la-historia-de-ypf-el-elogio-de-milei-que-le-saco-lagrimas-al-ceo-de-la-petrolera/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Argentina LNG: los detalles del acuerdo que permitirá concretar la mayor inversión privada de la historia del país",
+    "resumen": "YPF, Eni y XRG rubricaron en el Palacio Libertad el convenio de USD 50.750 millones que da inicio formal a la construcción del proyecto de exportación del gas de Vaca Muerta",
+    "link": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Milei refuerza su acercamiento a las automotrices en medio de una ola de inversiones: qué prepara cada terminal",
+    "resumen": "El Presidente volverá a presentarse públicamente esta semana en el lanzamiento industrial de la nueva generación de Toyota Hilux. Diez días atrás dio un discurso en la presentación de Tesla, donde valoró las inversiones que están llegando a las fábricas argentinas",
+    "link": "https://www.infobae.com/economia/2026/11/30/milei-refuerza-su-acercamiento-a-las-automotrices-en-medio-de-una-ola-de-inversiones-que-prepara-cada-terminal/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "La inversión cayó casi 8% interanual en octubre y acumula 12 meses de retroceso",
+    "resumen": "Según un informe privado, la debilidad de la demanda interna, los mayores costos y las dificultades para acceder al financiamiento condicionan las decisiones de inversión",
+    "link": "https://www.infobae.com/economia/2026/11/30/la-inversion-cayo-casi-8-interanual-en-octubre-y-acumula-12-meses-de-retroceso/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "20 fotos de la firma del proyecto que potenciará la exportación de gas de Vaca Muerta",
+    "resumen": "El evento de lanzamiento de Argentina LNG se desarrolló en el Palacio Libertad ante unos 500 invitados. Participaron el presidente Javier Milei y representantes de YPF, ENI y XRG, la petroleras involucradas en el negocio",
+    "link": "https://www.infobae.com/fotos/2026/11/30/20-fotos-de-la-firma-del-proyecto-que-potenciara-la-exportacion-de-gas-de-vaca-muerta/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Cuáles son las provincias en mejores condiciones para aceptar la propuesta de Caputo de eliminar el impuesto a los Sellos",
+    "resumen": "El ministro de Economía quiere compensarle a los gobernadores el 50% de lo que pierdan de recaudación, pero en algunos distritos representa más del 5% de los ingresos totales. En qué caso ya se avanzó en una reducción gradual de la alícuota",
+    "link": "https://www.infobae.com/economia/2026/11/30/cuales-son-las-provincias-en-mejores-condiciones-para-aceptar-la-propuesta-de-caputo-de-eliminar-el-impuesto-a-los-sellos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El trigo argentino casi cuadruplicó sus compromisos de exportación y Brasil podría darle un nuevo impulso",
+    "resumen": "Las declaraciones juradas de ventas al exterior alcanzaron los 3,8 millones de toneladas en noviembre. La caída productiva del principal socio comercial abre una oportunidad para el cereal, en momentos en que avanza la cosecha local",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-trigo-argentino-casi-cuadruplico-sus-compromisos-de-exportacion-y-brasil-podria-darle-un-nuevo-impulso/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "33 fotos del cóctel por el lanzamiento del proyecto Argentina LNG",
+    "resumen": "YPF, Eni y XRG reunieron hoy en el Palacio Duhau a directivos y autoridades en un cóctel previo a la firma de la decisión final de inversión de la iniciativa exportadora de gas de Vaca Muerta",
+    "link": "https://www.infobae.com/fotos/2026/11/30/32-fotos-del-coctel-por-el-lanzamiento-del-proyecto-argentina-lng/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Milei anunció el proyecto Argentina LNG y dijo que en el país “se acabó el ‘combatiendo al capital’”",
+    "resumen": "El Presidente participó del acto en el que YPF, ENI y XRG formalizaron una alianza para desarrollar un proyecto energético de USD 51.000 millones de inversión",
+    "link": "https://www.infobae.com/economia/2026/11/30/milei-anuncio-el-proyecto-argentina-gnl-y-dijo-que-en-el-pais-se-acabo-el-combatiendo-al-capital/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Calendario de ANSES: cuándo cobran jubilados, beneficiarios de AUH y planes sociales en diciembre de 2026",
+    "resumen": "El último mes del año llegará con un aumento del 2,17% sobre los haberes previsionales, además del medio aguinaldo. Las acreditaciones correspondientes a adultos mayores finalizarán antes del feriado por Navidad",
+    "link": "https://www.infobae.com/economia/2026/11/30/calendario-de-anses-cuando-cobran-jubilados-beneficiarios-de-auh-y-planes-sociales-en-diciembre-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Para el presidente de YPF, con el proyecto Argentina LNG “pasaremos de ser un país con petróleo a ser un país petrolero”",
+    "resumen": "Horacio Marín aseguró que el proyecto de exportación de gas natural licuado generará USD 300.000 millones en ventas al exterior",
+    "link": "https://www.infobae.com/economia/2026/11/30/para-el-presidente-de-ypf-con-el-proyecto-argentina-lng-pasaremos-de-ser-un-pais-con-petroleo-a-ser-un-pais-petrolero/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "A los 100 años, murió Martín Lizaso Bilbao, referente de la ganadería argentina",
+    "resumen": "Pionero en la producción del Angus Colorado, dejó una huella en la actividad ganadera al impulsar la selección de reproductores basada en datos y técnica del campo",
+    "link": "https://www.infobae.com/economia/2026/11/30/a-los-100-anos-de-edad-murio-martin-lizaso-bilbao-referente-de-la-ganaderia-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Luego del revés argentino en el Tribunal del Mar, saltaron hasta 15% las acciones de la petrolera inglesa que opera en Malvinas",
+    "resumen": "El fallo por 18 votos contra tres dejó sin medidas inmediatas al proyecto petrolero en aguas cercanas a las islas, con perforaciones previstas desde marzo de 2027",
+    "link": "https://www.infobae.com/economia/2026/11/30/luego-del-reves-argentino-en-el-tribunal-del-mar-saltaron-hasta-15-las-acciones-de-la-petrolera-inglesa-que-opera-en-malvinas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El Gobierno aprobó un préstamo del BID por USD 900 millones para financiar programas de educación y empleo",
+    "resumen": "El crédito estará destinado a fortalecer la AUH, aumentar la matriculación escolar de hogares vulnerables y mejorar las oportunidades de inserción laboral de adultos con trabajos precarios",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-gobierno-aprobo-un-prestamo-del-bid-por-usd-900-millones-para-financiar-programas-de-educacion-y-empleo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Argentina mejoró sus indicadores de salud y educación, pero perdió terreno frente al mundo: qué explica el retroceso",
+    "resumen": "El sociólogo Daniel Schteingart analizó en Infobae Al Amanecer por qué el país quedó rezagado frente a otras naciones pese a mejorar sus condiciones de vida",
+    "link": "https://www.infobae.com/economia/2026/11/30/argentina-mejoro-sus-indicadores-de-salud-y-educacion-pero-perdio-terreno-frente-al-mundo-que-explica-el-retroceso/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "La incertidumbre también se paga",
+    "resumen": "La intervención de múltiples organismos y jurisdicciones prolonga las autorizaciones, mientras el capital queda inmovilizado y se pierden oportunidades de empleo, actividad económica y nueva oferta habitacional en el mercado local",
+    "link": "https://www.infobae.com/opinion/2026/11/30/la-incertidumbre-tambien-se-paga/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "RIGI: cambios para proveedores locales que amplían las oportunidades en las cadenas de valor",
+    "resumen": "La norma publicada el 16 de noviembre redefine la condición de las sociedades radicadas en el país, sin considerar la residencia o nacionalidad de accionistas ni la composición societaria de estas",
+    "link": "https://www.infobae.com/opinion/2026/11/30/rigi-cambios-para-proveedores-locales-que-amplian-las-oportunidades-en-las-cadenas-de-valor/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Consumo: en medio de la caída general, salud y  bienestar ganan espacio en el presupuesto de los hogares",
+    "resumen": "La proteína suma adeptos y los fármacos GLP-1 para adelgazar amplían su presencia. Qué alimentos buscan los argentinos incorporar y cuáles reducir, según un informe privado",
+    "link": "https://www.infobae.com/economia/2026/11/30/consumo-en-medio-de-la-caida-general-salud-y-bienestar-ganan-espacio-en-el-presupuesto-de-los-hogares/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Aumentos en diciembre: uno por uno, los ajustes que llegarán en las facturas de los servicios",
+    "resumen": "Diciembre llega con nuevos ajustes. Economía aún tiene que comunicar cuánto autorizará de suba en el gas y la luz y en salud hay dudas sobre el efecto del fallo de la Corte Suprema sobre las cuotas de las prepagas",
+    "link": "https://www.infobae.com/economia/2026/11/30/aumentos-en-diciembre-uno-por-uno-los-ajustes-que-llegaran-en-las-facturas-de-los-servicios/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El FMI tratará la tercera revisión del acuerdo con la Argentina para destrabar un desembolso de USD 900 millones",
+    "resumen": "En las próximas semanas el tema llegará al directorio. El giro permitirá un fuerte aumento de fondos del Tesoro y se conocerán las nuevas metas pactadas con Economía",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-fmi-tratara-la-tercera-revision-del-acuerdo-con-la-argentina-y-puede-destrabar-un-desembolso-de-usd-900-millones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "China suspendió los datos en tiempo real que permitían seguir las compras del Estado en la bolsa de comercio",
+    "resumen": "La plaza de Shenzhen retiró cuatro indicadores clave sin dar explicaciones y los inversores ya no podrán ver cuánto dinero público entra al mercado de acciones",
+    "link": "https://www.infobae.com/america/mundo/2026/11/30/china-suspendio-los-datos-en-tiempo-real-que-permitian-seguir-las-compras-del-estado-en-la-bolsa-de-comercio/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "¿La caída del precio de Bitcoin anticipa la muerte del sueño cripto o una nueva oportunidad para América Latina?",
+    "resumen": "Esa tensión no estuvo ausente en los debates de la Binance Blockchain Week, celebrada este fin de semana en Bangkok y a la que asistió Infobae, donde referentes del sector analizaron el rumbo del mercado y las oportunidades que ofrece América Latina para impulsar la adopción c...",
+    "link": "https://www.infobae.com/economia/2026/11/30/la-caida-del-precio-de-bitcoin-anticipa-la-muerte-del-sueno-cripto-o-una-nueva-oportunidad-para-america-latina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "ANSES: quiénes cobran hoy, lunes 30 de noviembre de 2026",
+    "resumen": "El organismo previsional deposita los haberes del mes con una actualización del 1,93%, distribuidos según la terminación del DNI de cada beneficiario",
+    "link": "https://www.infobae.com/economia/2026/11/30/anses-quienes-cobran-hoy-lunes-30-de-noviembre-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Anunciaron una bonificación del 50% en las tarifas de gas y las boletas de luz tendrán un descuento del 25%: a quiénes alcanza",
+    "resumen": "El beneficio no se aplicará sobre el total de la factura. Qué dice la normativa sobre las tarifas de energía eléctrica, según la zona",
+    "link": "https://www.infobae.com/economia/2026/11/30/anunciaron-una-bonificacion-del-50-las-tarifas-de-gas-y-las-boletas-de-luz-tendran-un-descuento-del-25-a-quienes-alcanza/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Postergaron para el año que viene el aumento de los impuestos a los combustibles que se traslada a la nafta y el gasoil",
+    "resumen": "La decisión alcanza al impuesto sobre los combustibles líquidos y al impuesto al dióxido de carbono, dos componentes de la estructura impositiva que inciden en el precio final de los productos que se comercializan en las estaciones de servicio",
+    "link": "https://www.infobae.com/economia/2026/11/30/postergaron-para-el-ano-que-viene-el-aumento-de-los-impuestos-a-los-combustibles-que-se-traslada-a-la-nafta-y-el-gasoil/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "La carne argentina se encamina a su mejor año de exportaciones en más de 100 años",
+    "resumen": "El país embarcó en octubre la segunda mayor cantidad mensual desde 2019, pero en el acumulado podría superar el  volumen de 1924. China sigue siendo el principal destino, pero su peso relativo es cada vez menor por el crecimiento de otros mercados",
+    "link": "https://www.infobae.com/economia/2026/11/30/la-carne-argentina-se-encamina-a-su-mejor-ano-de-exportaciones-en-mas-de-100-anos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Inflación de noviembre: las consultoras recortaron sus proyecciones y ahora apuntan al 1,8 por ciento",
+    "resumen": "Consideran que el índice minorista desaceleraría hasta 0,4 puntos respecto de octubre. El propio presidente Milei reconoció que el ritmo de los precios es mayor al esperado",
+    "link": "https://www.infobae.com/economia/2026/11/30/inflacion-de-noviembre-las-consultoras-recortaron-sus-proyecciones-y-ahora-apuntan-al-18-por-ciento/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Salto del dólar: hubo una mejora acotada de la competitividad cambiaria y la brecha quedó en 10 por ciento",
+    "resumen": "La cotización de la divisa anotó nuevos máximos nominales, pero descontó algunas posiciones sobre el cierre de la semana. Qué proyectan los analistas",
+    "link": "https://www.infobae.com/economia/2026/11/30/salto-del-dolar-hubo-una-mejora-acotada-de-la-competitividad-cambiaria-y-la-brecha-quedo-en-10-por-ciento/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Las menores distorsiones comerciales y cambiarias le devolvieron al campo más de USD 8.000 millones",
+    "resumen": "Retenciones, brecha cambiaria y otras diferencias explican por qué los productores de granos cobran menos que el precio de exportación, pero la brecha se achicó mucho durante la gestión del actual gobierno",
+    "link": "https://www.infobae.com/economia/2026/11/30/las-menores-distorsiones-comerciales-y-cambiarias-le-devolvieron-al-campo-mas-de-usd-8000-millones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Proyectan cuántos dólares aportará el agro en 2027: sería el segundo mayor registro histórico",
+    "resumen": "El récord data de 2022, cuando el ataque de Rusia a Ucrania elevó explosivamente los precios en la etapa de mayor liquidación agroexportadora de la Argentina",
+    "link": "https://www.infobae.com/economia/2026/11/30/proyectan-cuantos-dolares-aportara-el-agro-en-2027-seria-el-segundo-mayor-registro-historico/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Las consultoras siguen siendo cautas con la reelección presidencial: no ven reactivación de la economía en 2027",
+    "resumen": "Al cabo de una  semana agitada, los análisis describen un panorama mixto, en el que siguen sin ver signos claros de reactivación de la economía",
+    "link": "https://www.infobae.com/economia/2026/11/30/las-consultoras-siguen-siendo-cautas-con-la-reeleccion-presidencial-no-ven-reactivacion-de-la-economia-en-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "El Gobierno otorgará un extra a quienes perciban la Prestación Alimentar y confirmó el pago del bono para jubilados",
+    "resumen": "Los hogares incluidos en el programa podrían recibir una acreditación única, con importes diferenciados que alcanzan hasta los $44.155 de acuerdo con cada grupo contemplado por la normativa",
+    "link": "https://www.infobae.com/economia/2026/11/30/el-gobierno-otorgara-un-extra-a-quienes-perciban-la-prestacion-alimentar-y-confirmo-el-pago-del-bono-para-jubilados/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-11-29",
     "titulo": "Las sorpresas que revela la medición de la pobreza desde los años setenta",
     "resumen": "La publicación de una obra multidisciplinaria incluyó la primera medición de 1974 a 2025. Hallazgos históricos y por qué se necesitan datos sobre las condiciones “estructurales” de vida. No puede haber “explosión social”, dijo el editor del trabajo, pues ya hubo “implosión”",
@@ -102,6 +410,27 @@
     "titulo": "Movilidad jubilatoria: Las diferencias judiciales que debe definir la Corte",
     "resumen": "Los demandantes con idénticos ingresos perciben compensaciones desiguales según la provincia en la cual litiguen, mientras el máximo tribunal todavía no establece una pauta común para reparar ese perjuicio histórico",
     "link": "https://www.infobae.com/opinion/2026/11/29/movilidad-jubilatoria-las-diferencias-judiciales-que-debe-definir-la-corte/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Se profundiza la crisis de un sector clave del agro: desplome de ventas, aumento de despidos y alarma en las fábricas",
+    "resumen": "Concursos preventivos, sueldos atrasados y ceses de personal marcan el presente de firmas relevantes. Cuáles enfrentan problemas financieros en un escenario de menor actividad y competencia importada",
+    "link": "https://www.infobae.com/economia/2026/11/29/se-profundiza-la-crisis-de-un-sector-clave-del-agro-desplome-de-ventas-aumento-de-despidos-y-alarma-en-las-fabricas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Inteligencia Artificial: 7 recomendaciones  para que los países en desarrollo no pierdan el tren",
+    "resumen": "Un flamante paper publicado por la Oficina Nacional de Investigaciones Económicas (NBER) de EE.UU. abreva en datos históricos y del presente para proyectar los efectos diferenciales que la IA puede tener entre países con distintas niveles de riqueza y capacidades",
+    "link": "https://www.infobae.com/economia/2026/11/29/inteligencia-artificial-7-recomendaciones-para-que-los-paises-en-desarrollo-no-pierdan-el-tren/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Qué factores pueden limitar el impulso exportador del agro, la energía y la minería argentinas",
+    "resumen": "Se trata de los grandes proveedores de dólares de la Argentina, pero el peso de los impuestos, la volatilidad de los precios, las fallas logísticas, la escasez de personal capacitado y la incertidumbre electoral condicionan el próximo salto",
+    "link": "https://www.infobae.com/economia/2026/11/29/que-factores-pueden-limitar-el-impulso-exportador-del-agro-la-energia-y-la-mineria-argentinas/",
     "fuente": "infobae"
   },
   {
