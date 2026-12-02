@@ -1,23 +1,107 @@
 [
   {
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-02",
+    "titulo": "Menores liquidaciones del agro",
+    "resumen": "Exportaciones de granos y aceites",
+    "link": "https://www.pagina12.com.ar/2026/12/02/menores-liquidaciones-del-agro/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Plan financiero en zona de riesgo",
+    "resumen": "El riesgo país volvió a trepar a 1019 puntos y el dólar BNA, a 1640 pesos",
+    "link": "https://www.pagina12.com.ar/2026/12/02/plan-financiero-en-zona-de-riesgo/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Cayó la recaudación en noviembre",
+    "resumen": "Un indicio de qué paso con la economía el mes pasado",
+    "link": "https://www.pagina12.com.ar/2026/12/01/cayo-la-recaudacion-en-noviembre/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Mora en alza en deudas familiares",
+    "resumen": "Aumentan los proveedores no financieros y sube la morosidad",
+    "link": "https://www.pagina12.com.ar/2026/12/02/mora-en-alza-en-deudas-familiares/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "De Argentina GNL a Argentina LNG",
+    "resumen": "El Instituto Patria criticó el proyecto de Milei para Vaca Muerta",
+    "link": "https://www.pagina12.com.ar/2026/12/01/de-argentina-gnl-a-argentina-lng/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "La UIA confirma que la recesión sigue",
+    "resumen": "Fuerte caída de la actividad industrial en octubre",
+    "link": "https://www.pagina12.com.ar/2026/12/01/la-uia-confirma-que-la-recesion-sigue/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Audiencia por YPF y Aerolíneas",
+    "resumen": "En EE. UU.",
+    "link": "https://www.pagina12.com.ar/2026/12/01/audiencia-por-ypf-y-aerolineas/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Galperín, el CEO subsidiado con nueva licencia bancaria",
+    "resumen": "Mercado Pago ahora será un banco digital",
+    "link": "https://www.pagina12.com.ar/2026/12/02/galperin-el-ceo-subsidiado-con-nueva-licencia-bancaria/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-01",
     "titulo": "Busca salvarse apostando al gas",
     "resumen": "Megaproyecto de YPF, ENI y XRG para exportar gas licuado",
     "link": "https://www.pagina12.com.ar/2026/11/30/busca-salvarse-apostando-al-gas/",
     "fuente": "pagina12"
   },
   {
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "titulo": "El dólar subió el doble que la inflación",
     "resumen": "Escaló 5 por ciento en noviembre y llegó a un máximo nominal",
     "link": "https://www.pagina12.com.ar/2026/11/30/el-dolar-subio-el-doble-que-la-inflacion/",
     "fuente": "pagina12"
   },
   {
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "titulo": "Patentamientos: suba en noviembre pero el acumulado sigue debajo de 2025",
     "resumen": "Un mercado automotor más chico",
     "link": "https://www.pagina12.com.ar/2026/11/30/patentamientos-suba-en-noviembre-pero-el-acumulado-sigue-debajo-de-2025/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Con Milei, los tarifazos no encuentran techo",
+    "resumen": "El boleto de colectivo en CABA aumentó más del doble que la inflación",
+    "link": "https://www.pagina12.com.ar/2026/11/30/con-milei-los-tarifazos-no-encuentran-techo/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "El RIGI no logra frenar la caída de la inversión",
+    "resumen": "Los desembolsos generales cayeron casi 8 puntos en octubre",
+    "link": "https://www.pagina12.com.ar/2026/11/30/el-rigi-no-logra-frenar-la-caida-de-la-inversion/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "El riesgo país supera otra vez los 1000 puntos y complica el plan de Milei",
+    "resumen": "La crisis financiera no cede",
+    "link": "https://www.pagina12.com.ar/2026/12/01/el-riesgo-pais-supera-otra-vez-los-1000-puntos-y-complica-el-plan-de-milei/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el martes 1 de diciembre de 2026",
+    "resumen": "La cotización del dólar para la compra y para la venta",
+    "link": "https://www.pagina12.com.ar/2026/12/01/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-martes-1-de-diciembre-de-2026/",
     "fuente": "pagina12"
   },
   {
@@ -25,20 +109,6 @@
     "titulo": "Diciembre recargado",
     "resumen": "Vuelven a subir todos los servicios",
     "link": "https://www.pagina12.com.ar/2026/11/30/diciembre-recargado/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-11-30",
-    "titulo": "Con Milei, los tarifazos no encuentran techo",
-    "resumen": "El boleto de colectivo en CABA aumentó más del doble que la inflación",
-    "link": "https://www.pagina12.com.ar/2026/11/30/con-milei-los-tarifazos-no-encuentran-techo/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-11-30",
-    "titulo": "El RIGI no logra frenar la caída de la inversión",
-    "resumen": "Los desembolsos generales cayeron casi 8 puntos en octubre",
-    "link": "https://www.pagina12.com.ar/2026/11/30/el-rigi-no-logra-frenar-la-caida-de-la-inversion/",
     "fuente": "pagina12"
   },
   {

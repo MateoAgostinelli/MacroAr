@@ -1,5 +1,145 @@
 [
   {
+    "fecha": "2026-12-02",
+    "titulo": "Wall Street, tasas y dólar: los 10 pronósticos de Bank of America para la economía y los mercados en 2027",
+    "resumen": "BofA Global Research prevé un crecimiento económico mundial sostenido en 2027, impulsado por una continua y sólida inversión en IA. El sólido crecimiento del PBI y de los beneficios, junto con valoraciones más atractivas, debería traducirse en un potencial alcista para el créd...",
+    "link": "https://www.ambito.com/economia/wall-street-tasas-y-dolar-los-10-pronosticos-bank-of-america-la-y-los-mercados-2027-n6351498",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Qué es el FAL y cómo funcionará el fondo para pagar indemnizaciones",
+    "resumen": "El Gobierno reglamentó el Fondo de Asistencia Laboral , un mecanismo previsto en la ley de Modernización Laboral 27.802 para financiar resarcimientos y otros pagos derivados de la finalización de relaciones laborales. ARCA definió que los empleadores privados comenzarán a apor...",
+    "link": "https://www.ambito.com/que-es-el-fal-y-como-funcionara-el-fondo-pagar-indemnizaciones-n6328817",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Plazo fijo en dólares a 30 días: ¿conviene inmovilizar ahorros con las tasas actuales?",
+    "resumen": "Los bancos ofrecen distintas ganancias para quienes buscan hacer rendir sus dólares. La diferencia entre las tasas y la disponibilidad del dinero son aspectos a considerar.",
+    "link": "https://www.ambito.com/economia/plazo-fijo-dolares-30-dias-conviene-inmovilizar-ahorros-las-tasas-actuales-n6351260",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "La recaudación de noviembre registró una leve caída real, en medio de otro fuerte retroceso del IVA",
+    "resumen": "Los ingresos tributarios reportados por ARCA alcanzaron en noviembre los $20,45 billones, con una suba nominal interanual del 31,4%, por debajo de la inflación estimada del 32,2% para el período. El resultado estuvo condicionado por una nueva y pronunciada caída real en la rec...",
+    "link": "https://www.ambito.com/la-recaudacion-noviembre-registro-una-leve-caida-real-medio-otro-fuerte-retroceso-del-iva-n6351438",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "El Gobierno acordó con el BID un programa de u$s6.000 millones para inversiones y empleo en 2027",
+    "resumen": "El esquema prevé u$s4.000 millones para la Nación y las provincias y otros u$s2.000 millones para empresas, con foco en ampliar el crédito a las pymes.",
+    "link": "https://www.ambito.com/el-gobierno-acordo-el-bid-un-programa-us6000-millones-inversiones-y-empleo-2027-n6351423",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "La Unión Europea confirmó dos nuevas inversiones en Argentina y busca consolidarse en sectores estratégicos",
+    "resumen": "La primera será un préstamo para desarrollar un proyecto de cadenas de valor en el sector de materias primas, mientras que el segundo crédito estará destinado a un proyecto foresto-industrial en la provincia de Corrientes.",
+    "link": "https://www.ambito.com/economia/la-union-europea-confirmo-dos-nuevas-inversiones-la-argentina-n6351315",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "El desafío de los vencimientos de deuda: cuántos dólares tendrá que conseguir el Gobierno mes a mes en 2027",
+    "resumen": "El próximo año, Luis Caputo empezará a amortizar el acuerdo de Martín Guzmán con el FMI de 2022, quien a su vez había renegociado el convenio contraído por el propio Caputo durante el mandato de Mauricio Macri.",
+    "link": "https://www.ambito.com/economia/el-desafio-los-vencimientos-deuda-cuantos-dolares-tendra-que-conseguir-el-gobierno-mes-mes-2027-n6351216",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "La inflación en la zona euro cede a 3,7%, pero igual se espera una nueva suba de tasas",
+    "resumen": "La inflación de la zona euro bajó a 3,7%, cerca del doble de la meta del BCE, y los mercados descuentan una sola suba más de tasas después de diciembre. En paralelo, el organismo renueva su cúpula: Lagarde deja la presidencia y Hernández de Cos asumirá en marzo.",
+    "link": "https://www.ambito.com/economia/la-inflacion-la-zona-euro-cede-37-pero-igual-se-espera-una-nueva-suba-tasas-n6351235",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Aumenta el transporte público 4,2%: cuánto costará el subte y colectivos",
+    "resumen": "El Gobierno porteño aplicó una suba en las tarifas del transporte público, mientras que los peajes se actualizaron en función de la inflación. También aumentaron los colectivos bonaerenses.",
+    "link": "https://www.ambito.com/economia/hoy-aumenta-el-transporte-publico-42-cuanto-costara-el-subte-y-colectivos-n6351194",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Cuenta DNI renueva sus beneficios en diciembre 2026 con descuentos especiales por Navidad",
+    "resumen": "La billetera digital del Banco Provincia mantiene sus promos habituales, además del reintegro en subte y colectivos durante todo el mes.",
+    "link": "https://www.ambito.com/economia/cuenta-dni-renueva-sus-beneficios-diciembre-2026-descuentos-especiales-navidad-n6351208",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "FAL: cómo adherirse desde ARCA y qué pasos deben seguir los empleadores para realizar el trámite",
+    "resumen": "El aporte será del 2,5% para las MiPyMEs y entidades sin fines de lucro, y del 1% para las grandes empresas. Cómo realizar el trámite desde ARCA.",
+    "link": "https://www.ambito.com/economia/fal-como-adherirse-arca-y-que-pasos-deben-seguir-los-empleadores-realizar-el-tramite-n6351206",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Dólar: un gurú de Wall Street advirtió sobre el riesgo de una crisis cambiaria en Argentina",
+    "resumen": "El economista asegura que hay un 100% de probabilidades de que el esquema actual fracase. Además, cuestionó que el país vuelva a usar el dólar como ancla, y lo hace en medio de la tensión por la suba de las cotizaciones.",
+    "link": "https://www.ambito.com/economia/dolar-un-guru-wall-street-advirtio-el-riesgo-una-crisis-cambiaria-argentina-n6351185",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Cuánto cuesta hacer una sucesión en Argentina: tasas, honorarios y gastos clave al heredar una casa",
+    "resumen": "Heredar una propiedad puede traer gastos importantes para una familia. Los montos cambian según el lugar donde se haga el trámite y el valor del inmueble.",
+    "link": "https://www.ambito.com/economia/cuanto-cuesta-hacer-una-sucesion-argentina-tasas-honorarios-y-gastos-clave-al-heredar-una-casa-n6350785",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "La industria volvió a caer en octubre y opera un 12% por debajo de los niveles de 2022 y 2023",
+    "resumen": "Según estimaciones preliminares de la Unión Industrial Argentina (UIA), la actividad manufacturera retrocedió un 1,9% interanual y un 0,3% respecto de septiembre.",
+    "link": "https://www.ambito.com/economia/la-industria-volvio-caer-octubre-y-opera-un-12-debajo-los-niveles-2022-y-2023-n6351108",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Lula da Silva analiza un nuevo paquete de ajuste fiscal para contener el crecimiento de la deuda pública",
+    "resumen": "Con los inversores dudando de si el gobierno brasileño estabilice la deuda pública, el presidente reelecto evalúa más medidas de impacto fiscal. La llegada de Trabuco, entre la confianza del mandatario y la esperanza de los inversores.",
+    "link": "https://www.ambito.com/economia/lula-da-silva-analiza-un-nuevo-paquete-ajuste-fiscal-contener-el-crecimiento-la-deuda-publica-n6351083",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "El agro liquidó casi u$s2.000 millones en noviembre, pero el ingreso de divisas cayó 31% respecto de octubre",
+    "resumen": "La liquidación del complejo agroexportador registró un fuerte salto interanual del 161%. Sin embargo, en los primeros once meses del año, el sector acumuló ingresos por u$s27.226 millones, un 10% menos que en igual período de 2025.",
+    "link": "https://www.ambito.com/economia/el-agro-liquido-casi-us2000-millones-noviembre-pero-el-ingreso-divisas-cayo-31-respecto-octubre-n6351078",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Luz y gas en diciembre: suben las tarifas, pero la factura media de electricidad baja en el AMBA",
+    "resumen": "El Gobierno oficializó los nuevos cuadros tarifarios de Edenor, Edesur y Metrogas. La ampliación del consumo subsidiado de 200 a 300 kWh hará que la boleta promedio de luz caiga 0,89%, mientras que la de gas subirá 2,26%.",
+    "link": "https://www.ambito.com/economia/luz-y-gas-diciembre-suben-las-tarifas-pero-la-factura-media-electricidad-baja-el-amba-n6351067",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Oficializaron el aumento de las jubilaciones y asignaciones de diciembre: de cuánto será el haber mínimo y el bono",
+    "resumen": "El ajuste sigue a la inflación de octubre y alcanza también a la PUAM, la PBU y las asignaciones familiares. El haber máximo queda en $3.053.622,04.",
+    "link": "https://www.ambito.com/economia/oficializaron-el-aumento-las-jubilaciones-y-asignaciones-diciembre-cuanto-sera-el-haber-minimo-y-el-bono-n6351066",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Clave para el dólar: el motor que impulsó las compras del BCRA este año podría frenarse en 2027",
+    "resumen": "Tras acumular casi u$s16.500 millones en 2026, economistas advierten que en 2027 caerán los flujos financieros por la incertidumbre electoral y el riesgo país, presionando al dólar y complicando las compras de reservas del BCRA.",
+    "link": "https://www.ambito.com/economia/clave-el-dolar-el-motor-que-impulso-las-compras-del-bcra-este-ano-podria-frenarse-2027-n6350813",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Dólar, tasas o inflación: ¿cuál ganará la carrera en un diciembre marcado por aguinaldos y la cobertura de cara a 2027?",
+    "resumen": "La mayor demanda de pesos por el pago de aguinaldos y los gastos de las fiestas podría moderar la presión sobre los dólares financieros. Sin embargo, la búsqueda de cobertura cambiaria, los abultados vencimientos de deuda en moneda local y la incertidumbre sobre el financiamie...",
+    "link": "https://www.ambito.com/economia/dolar-tasas-o-inflacion-cual-ganara-la-carrera-un-diciembre-marcado-aguinaldos-y-la-cobertura-cara-2027-n6350826",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-11-30",
     "titulo": "Diciembre llega con aumentos en colectivos, alquileres, prepagas y servicios: cuánto impacta en el bolsillo",
     "resumen": "El Estado y las empresas ya definieron los incrementos de tarifas y servicios clave para el último mes del año. Los nuevos montos entrarán en vigencia el próximo martes.",
@@ -5303,13 +5443,6 @@
     "titulo": "ARCA reglamentó el FAL:  las claves del nuevo régimen que entra en vigencia el 1 de noviembre",
     "resumen": "<p id=\"p-1790857395806-66746\" class=\"ignore-parser\">El organismo recaudador emitió la Resolución General que pone en marcha el nuevo régimen destinado a financiar las indemnizaciones por despido.</p>",
     "link": "https://www.ambito.com/economia/arca-reglamento-el-fal-las-claves-del-nuevo-regimen-que-entra-vigencia-el-1ro-noviembre-n6328828",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-10-01",
-    "titulo": "Qué es el FAL y cómo funcionará el fondo para pagar indemnizaciones",
-    "resumen": "<p id=\"p-1790857730191-12232\" class=\"ignore-parser\">El Gobierno reglamentó el Fondo de Asistencia Laboral , un mecanismo previsto en la ley de Modernización Laboral 27.802 para financiar resarcimientos y otros pagos derivados de la finalización de relaciones laborales. ARCA de...",
-    "link": "https://www.ambito.com/que-es-el-fal-y-como-funcionara-el-fondo-pagar-indemnizaciones-n6328817",
     "fuente": "ambito"
   },
   {
