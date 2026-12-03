@@ -1,5 +1,117 @@
 [
   {
+    "fecha": "2026-12-03",
+    "titulo": "El riesgo país da otro salto y supera los 1.000 puntos básicos en la apertura de los mercados",
+    "resumen": "El indicador elaborado por JP Morgan vuelve al alza, tras haber registrado 996 unidades al cierre de las operaciones de ayer",
+    "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "La Bolsa de San Pablo cayó un 1,15% tras el dato de contracción del PIB brasileño",
+    "resumen": "El índice de referencia latinoamericano cerró en 172.625 puntos, afectado por una economía que se encogió un 0,4% en el tercer trimestre, su primera caída desde 2021",
+    "link": "https://www.infobae.com/america/america-latina/2026/12/03/la-bolsa-de-san-pablo-cayo-un-115-tras-el-dato-de-contraccion-del-pib-brasileno/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "El Bitcoin cayó a su menor precio en más de dos años: por qué el mensaje de un CEO encendió la alarma",
+    "resumen": "El derrumbe de la principal criptomoneda se produjo tras una advertencia conjunta de las grandes tecnológicas de IA y un tuit de alerta del CEO de una de ellas. La ironía de Elon Musk",
+    "link": "https://www.infobae.com/economia/2026/12/03/el-bitcoin-cayo-a-su-menor-precio-en-mas-de-dos-anos-por-que-el-mensaje-de-un-ceo-encendio-la-alarma/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "ANSES: cuándo cobro en diciembre 2026 si mi DNI termina en 2",
+    "resumen": "Los haberes y las prestaciones subirán 2,17% este mes. El cronograma oficial fija las fechas según el último dígito del documento y detalla los nuevos montos para jubilaciones, AUH, asignaciones familiares y más beneficios",
+    "link": "https://www.infobae.com/economia/2026/12/03/anses-cuando-cobro-en-dciembre-2026-si-mi-dni-termina-en-2/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Mercado Pago se convierte en banco: las dudas del sector financiero y las denuncias cruzadas que aún debe resolver el Gobierno",
+    "resumen": "La decisión de habilitar a la empresa que fundó Marcos Galperin a operar como banco reaviva la disputa con las entidades tradicionales, que alertaban por eventuales ventajas regulatorias",
+    "link": "https://www.infobae.com/economia/2026/12/03/mercado-pago-se-convierte-en-banco-las-dudas-del-sector-financiero-y-las-denuncias-cruzadas-que-aun-debe-resolver-el-gobierno/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Inteligencia artificial en las finanzas: de la velocidad de respuesta a la claridad para decidir",
+    "resumen": "La IA acelera el acceso al crédito al reducir la búsqueda a segundos, pero el verdadero desafío del sector financiero está en ganar confianza y claridad para que el usuario sepa elegir",
+    "link": "https://www.infobae.com/opinion/2026/12/03/inteligencia-artificial-en-las-finanzas-de-la-velocidad-de-respuesta-a-la-claridad-para-decidir/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Vicuña aprobó una inversión de USD 8.700 millones para arrancar su proyecto RIGI minero en San Juan",
+    "resumen": "La decisión final de inversión fue anunciada por BHP y Lundin Mining. El proyecto, que cuenta con la aprobación del RIGI, prevé comenzar las obras a gran escala en el primer trimestre de 2027",
+    "link": "https://www.infobae.com/economia/2026/12/03/vicuna-aprobo-una-inversion-de-usd-8700-millones-para-arrancar-su-proyecto-rigi-minero-en-san-juan/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Empleadas domésticas: cuánto vale la hora de limpieza en diciembre 2026 y cómo se calcula el aguinaldo",
+    "resumen": "El último tramo del esquema vigente suma un 1,6% a los básicos. Los valores por hora y por mes, el plus por zona desfavorable y la liquidación proporcional para períodos incompletos",
+    "link": "https://www.infobae.com/economia/2026/12/03/empleadas-domesticas-cuanto-vale-la-hora-de-limpieza-en-diciembre-2026-y-como-se-calcula-el-aguinaldo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Cuánto vale tu auto usado: todos los precios actualizados de diciembre 2026, modelo por modelo",
+    "resumen": "Entre los diez vehículos de segunda mano más vendidos, las cotizaciones de referencia van desde $10,3 millones hasta $22,4 millones",
+    "link": "https://www.infobae.com/economia/2026/12/03/cuanto-vale-tu-auto-usado-todos-los-precios-actualizados-de-diciembre-2026-modelo-por-modelo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Un motor clave de la economía siguió sin mostrar señales de repunte en noviembre y complica la velocidad de la reactivación",
+    "resumen": "El mayor dinamismo se da en líneas para financiar capital de trabajo de las empresas y en préstamos hipotecarios. Los bancos siguen muy cautelosos a la hora de prestarle a las familias, luego del pico de morosidad. El impacto de los impuestos sobre las tasas",
+    "link": "https://www.infobae.com/economia/2026/12/03/un-motor-clave-de-la-economia-siguio-sin-mostrar-senales-de-repunte-en-noviembre-y-complica-la-velocidad-de-la-reactivacion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "El detrás de escena del evento RIGI: el pedido a las petroleras, el almuerzo que no fue y la certeza de que “Vaca Muerta derrama”",
+    "resumen": "Más de 3.000 personas se reunieron en San Isidro para la segunda edición del encuentro organizado por el Ministerio de Economía, donde el sector petrolero dejó en claro que considera al RIGI una política irreversible",
+    "link": "https://www.infobae.com/economia/2026/12/03/el-detras-de-escena-del-evento-rigi-el-pedido-a-las-petroleras-el-almuerzo-que-no-fue-y-la-certeza-de-que-vaca-muerta-derrama/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "El Gobierno ultima la letra chica de una medida para aliviar a las empresas, pero aún no define cuándo la habilitará",
+    "resumen": "El ministro de Economía, Luis Caputo, anunció el computo de saldo a favor de IVA contra deudas aduaneras a principios de noviembre. En ARCA aseguran que trabajan en su reglamentación, pero no pueden dar fecha",
+    "link": "https://www.infobae.com/economia/2026/12/03/el-gobierno-ultima-la-letra-chica-de-una-medida-para-aliviar-a-las-empresas-pero-aun-no-define-cuando-la-habilitara/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Mercados volátiles: se complica el escenario internacional para la Argentina y dificulta la baja del riesgo país",
+    "resumen": "Los elevados retornos en Estados Unidos presionan sobre los bonos emergentes, mientras datos locales favorables y la expectativa de respaldo financiero sostienen las expectativas para 2027",
+    "link": "https://www.infobae.com/economia/2026/12/03/mercados-volatiles-se-complica-el-escenario-internacional-para-la-argentina-y-dificulta-la-baja-del-riesgo-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Más dólares en los bancos: los depósitos en moneda extranjera tocaron un nuevo máximo en la era Milei",
+    "resumen": "En la última semana las tendencias en moneda estadounidense de los argentinos en los bancos aumentaron más de USD 1.000 millones. Cuánto crecieron desde la salida del cepo y lo que hay debajo del colchón",
+    "link": "https://www.infobae.com/economia/2026/12/03/mas-dolares-en-los-bancos-los-depositos-en-moneda-extranjera-tocaron-un-nuevo-maximo-en-la-era-milei/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Milei reconoció a los gobernadores por las inversiones en las provincias y proyectó una expansión minera en el país",
+    "resumen": "“Entendieron el cambio de paradigma”, dijo el Presidente sobre los mandatarios provinciales. A su vez, destacó el despegue que tuvo el cobre y el litio, tras remarcar que aportarán empleo y autonomía a cada región",
+    "link": "https://www.infobae.com/economia/2026/12/03/milei-reconocio-a-los-gobernadores-por-las-inversiones-en-las-provincias-y-proyecto-una-expansion-minera-en-el-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Alivio parcial para las familias: la mora cayó en octubre y ya se refinanció un cuarto de la deuda con atrasos de pago",
+    "resumen": "La morosidad de los hogares se ubicó en 11,7% durante el mes previo, medio punto porcentual menos que en septiembre. Parte de la mejora responde a un pase de la cartera morosa fuera de los balances bancarios",
+    "link": "https://www.infobae.com/economia/2026/12/02/alivio-parcial-para-las-familias-la-mora-cayo-en-octubre-y-ya-se-refinancio-un-cuarto-de-la-deuda-con-atrasos-de-pago/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-12-02",
     "titulo": "El Gobierno despeja el horizonte de vencimientos de deuda y todas las dudas se concentran a partir del 2028",
     "resumen": "Las garantías que aportará el BID permitirán colocar deuda a tasas bajas, que se suma a otros organismos que otorgarán financiamiento y el swap chino. Los bonos en dólares volvieron a caer, más allá de la leve baja del riesgo país",
@@ -22,7 +134,7 @@
   },
   {
     "fecha": "2026-12-02",
-    "titulo": "El próximo gran negocio de YPF: tras lanzar Argentina LNG, ya negocia venderle energía a los data centers que podrían llegar al país",
+    "titulo": "El CEO de YPF reveló que negocia vender energía a datacenters en Argentina",
     "resumen": "Tras cerrar el mayor proyecto de inversión privada de la historia del país, Horacio Marín reveló ante la industria que negocia con gigantes tecnológicos para proveerles energía en la Argentina",
     "link": "https://www.infobae.com/economia/2026/12/02/el-proximo-gran-negocio-de-ypf-tras-lanzar-argentina-lng-ya-negocia-venderle-energia-a-los-data-centers-que-podrian-llegar-al-pais/",
     "fuente": "infobae"
@@ -60,6 +172,216 @@
     "titulo": "Horacio Marín: “YPF va a ganar cuatro veces más y el año que viene vamos a pagar USD 2.000 millones de impuestos”",
     "resumen": "En una entrevista con Infobae en Vivo, el presidente de la petrolera defendió el RIGI, detalló el financiamiento récord para el proyecto de GNL y proyectó que Argentina pasará a ser “un país petrolero” con exportaciones por unos USD 55.000 millones hacia 2031",
     "link": "https://www.infobae.com/economia/2026/12/02/horacio-marin-ypf-va-a-ganar-cuatro-veces-mas-y-el-ano-que-viene-vamos-a-pagar-usd-2000-millones-de-impuestos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "De cuánto es la Asignación Universal por Hijo de ANSES en diciembre 2026",
+    "resumen": "El organismo previsional aplicará una actualización mensual basada en la inflación y modificará los valores de sus principales prestaciones sociales",
+    "link": "https://www.infobae.com/economia/2026/12/01/de-cuanto-es-la-asignacion-universal-por-hijo-de-anses-en-diciembre-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Juicio por YPF: la Argentina le solicitó a la Corte Suprema de EEUU que desestime el pedido de Burford para revisar el fallo",
+    "resumen": "A través de un escrito presentado en la Corte, el Gobierno sostiene que la disputa se rige exclusivamente por derecho argentino y que los demandantes introdujeron planteos que no habían presentado en las instancias anteriores",
+    "link": "https://www.infobae.com/economia/2026/12/02/juicio-por-ypf-la-argentina-le-solicito-a-la-corte-suprema-de-eeuu-que-desestime-el-pedido-de-burford-de-revisar-el-fallo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Según la UCA la pobreza afecta al 38% de los argentinos: por qué da más alto que el Indec y cómo lo mide",
+    "resumen": "La casa de estudios no solo mide la pobreza por ingresos, sino también desde una perspectiva multidimensional. Es decir, además de los recursos monetarios, releva el acceso a derechos. Al medirla exclusivamente por ingresos, supera el 43%",
+    "link": "https://www.infobae.com/economia/2026/12/02/segun-la-uca-la-pobreza-afecta-al-38-de-los-argentinos-por-que-da-mas-alto-que-el-indec-y-como-lo-mide/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El día que Galperin habló 10 minutos con Warren Buffet sin saber quién era y cómo eso influyó en el nacimiento de Mercado Libre",
+    "resumen": "El empresario más rico de Argentina recuerda siempre la charla que tuvo con el “Oráculo de Omaha” en Stanford y cómo el encuentro posterior que le abrió la puerta a su primer inversor",
+    "link": "https://www.infobae.com/economia/2026/12/02/el-dia-que-galperin-hablo-10-minutos-con-warren-buffet-sin-saber-quien-era-y-como-eso-influyo-en-el-nacimiento-de-mercado-libre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El salto que necesitan las pymes de Vaca Muerta: cómo es el modelo que prueban YPF y bancos para impulsar el crédito",
+    "resumen": "En la segunda Ronda de Negocios RIGI, bancos, sociedades de garantía y el mercado de capitales presentaron un esquema para que los proveedores puedan financiarse contra órdenes de compra, sin esperar a cobrar",
+    "link": "https://www.infobae.com/economia/2026/12/02/el-salto-que-necesitan-las-pymes-de-vaca-muerta-como-es-el-modelo-que-prueban-ypf-y-bancos-para-impulsar-el-credito/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El riesgo país volvió a subir y rozó los 1.000 puntos",
+    "resumen": "El indicador avanzó 28 unidades, equivalente a 2,89%, en una rueda con pérdidas en el Merval y en la mayoría de los ADR. Los bonos globales operaron al alza",
+    "link": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-se-mantiene-cerca-de-los-1000-puntos-y-caen-las-acciones-argentinas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El riesgo país volvió a acercarse a los 1.000 puntos y las acciones argentinas operaron a la baja",
+    "resumen": "Los bonos soberanos registraron mejoras de precio, mientras los bancos concentraron las pérdidas en Buenos Aires y Wall Street. El dólar mayorista cedió dos pesos y el Banco Central retomó las compras de divisas",
+    "link": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-las-acciones-argentinas-operaron-a-la-baja/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "“Una política de Estado que vino para quedarse”: las petroleras explicaron por qué el RIGI las llevó a invertir más de lo previsto",
+    "resumen": "Los CEOs de Pampa Energía, Pluspetrol, Chevron y Tecpetrol coincidieron en que el régimen no solo aceleró sus proyectos sino que hizo viables inversiones que sin ese marco hubieran sido imposibles",
+    "link": "https://www.infobae.com/economia/2026/12/02/una-politica-de-estado-que-vino-para-quedarse-las-petroleras-explicaron-por-que-el-rigi-las-llevo-a-invertir-mas-de-lo-previsto/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El dólar tuvo una leve caída tras anotar tres subas consecutivas",
+    "resumen": "El tipo de cambio mayorista se ubicó en $1.615, mientras el billete se negoció sin cambios en $1.640 en el Banco Nación",
+    "link": "https://www.infobae.com/economia/2026/12/02/el-dolar-oficial-subio-por-tercer-dia-consecutivo-y-marco-un-nuevo-maximo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "“La diferencia no está en la eficiencia, sino en los impuestos”:  la UIA reclamó los beneficios del RIGI para las empresas locales",
+    "resumen": "Martín Rappallini, titular de la entidad fabril, pidió en la segunda Ronda de Negocios RIGI que los Vehículos de Proyecto Único trasladen sus ventajas fiscales y aduaneras a las pymes argentinas que abastecen los megaproyectos energéticos",
+    "link": "https://www.infobae.com/economia/2026/12/02/la-diferencia-no-esta-en-la-eficiencia-sino-en-los-impuestos-la-uia-reclamo-los-beneficios-del-rigi-para-las-empresas-locales/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Un nuevo auto compacto 100% eléctrico llegará al mercado en 2027: cuál es y contra quiénes competirá",
+    "resumen": "General Motors lo anunció durante el Next 2026, el evento en el que se presentaron la Captiva PHEV brasileña, que será más cara que la importada de China en Argentina. El nuevo modelo eléctrico será el tercero de la marca en la región.",
+    "link": "https://www.infobae.com/economia/2026/12/02/un-nuevo-auto-compacto-100-electrico-llegara-al-mercado-en-2027-cual-es-y-contra-quienes-competira/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Una voz alternativa en el círculo rojo: quiénes están detrás del nuevo grupo empresario que busca influir en el rumbo del país",
+    "resumen": "Se trata de Argentina Innova, un espacio apartidario surgido tras meses de reuniones privadas. Sus integrantes cuestionan la representación tradicional y buscan instalar una agenda de desarrollo con foco productivo, innovación e inclusión social",
+    "link": "https://www.infobae.com/economia/2026/12/02/una-voz-alternativa-en-el-circulo-rojo-quienes-estan-detras-del-nuevo-grupo-empresario-que-busca-influir-en-el-rumbo-del-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Mercado Pago será un banco digital: cuatro claves para entender su estrategia y su desafío al sistema financiero tradicional",
+    "resumen": "Con la habilitación para pagar sueldos y jubilaciones, el gigante fintech ya no tendrá limitaciones para operar en todos los segmentos del negocio financiero. El peso de su marca y las claves de la regulación",
+    "link": "https://www.infobae.com/economia/2026/12/02/mercado-pago-sera-un-banco-digital-cuatro-claves-para-entender-su-estrategia-y-su-desafio-al-sistema-financiero-tradicional/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Nuevo préstamo del BID: cómo beneficia al programa financiero 2027 y qué efecto puede tener sobre el riesgo país",
+    "resumen": "El organismo internacional anunció USD 4.000 millones para operaciones con garantía entre Nación y las provincias. En el mercado aseguran que el Gobierno busca mostrar una mayor oferta de dólares y bajar la demanda por cobertura",
+    "link": "https://www.infobae.com/economia/2026/12/02/nuevo-prestamo-del-bid-como-beneficia-al-programa-financiero-2027-y-que-efecto-puede-tener-sobre-el-riesgo-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Impacto en el mundo de las startups tecnológicas argentinas: una empresa que nació en el país se vendió en EEUU por USD 525 millones",
+    "resumen": "La compañía, que tiene foco en Datos e IA, nació en 2007 como Datalytics y el año pasado se fusionó con Lovelytics una tech estadounidense. El comprador es el gigante CDW. El 40% del equipo trabaja desde el país",
+    "link": "https://www.infobae.com/economia/2026/12/02/impacto-en-el-mundo-de-las-startups-tecnologicas-argentinas-una-empresa-que-nacio-en-el-pais-se-vendio-en-eeuu-por-usd-525-millones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Standard & Poor’s mantuvo en BBB- con perspectiva estable la calificación de Paraguay",
+    "resumen": "La agencia destacó la estabilidad macroeconómica del país pese a la crisis desatada por el caso Ueno Bank y la destitución del expresidente Santiago Peña, aunque advirtió que podría rebajar la nota si crece la incertidumbre",
+    "link": "https://www.infobae.com/america/america-latina/2026/12/02/standard-poors-mantuvo-en-bbb-con-perspectiva-estable-la-calificacion-de-paraguay/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Venezuela otorgó a una filial de la compañía británica BP una nueva licencia de exploración y explotación de gas en el mar",
+    "resumen": "El permiso habilita a la empresa a operar en unos 2.900 kilómetros cuadrados de la plataforma Deltana y se suma a un acuerdo previo firmado en agosto junto a empresas de Emiratos Árabes Unidos y Qatar",
+    "link": "https://www.infobae.com/venezuela/2026/12/02/venezuela-otorgo-a-una-filial-de-la-compania-britanica-bp-una-nueva-licencia-de-exploracion-y-explotacion-de-gas-en-el-mar/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El Gobierno de Uruguay reconoció que el país crecerá menos de lo previsto en 2026",
+    "resumen": "El Ministerio de Economía y Finanzas había estimado un aumento del PIB del 1,6% pero el titular de la cartera, Gabriel Oddone, estimó que la cifra será de entre 1,3% y 1,4%. Las exportaciones se incrementaron en noviembre",
+    "link": "https://www.infobae.com/america/america-latina/2026/12/02/el-gobierno-de-uruguay-reconocio-que-el-pais-crecera-menos-de-lo-previsto-en-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Generación inquilina: cuántos años de ingresos necesita un joven para comprar un departamento en CABA",
+    "resumen": "Un estudio del Consejo Económico y Social porteño reveló que siete de cada diez hogares jóvenes alquilan y que, para la mitad, ese gasto representa casi el 45% de sus recursos mensuales",
+    "link": "https://www.infobae.com/economia/2026/12/02/generacion-inquilina-cuantos-anos-de-ingresos-necesita-un-joven-para-comprar-un-departamento-en-caba/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "“La economía no se desaceleró, cayó”: el diagnóstico de un economista sobre la actividad y el riesgo país",
+    "resumen": "El economista Martín Polo analizó en Infobae A las Nueve el impacto de los controles cambiarios sobre los bonos, explicó las causas de la suba del riesgo país y advirtió sobre el estancamiento de la actividad económica",
+    "link": "https://www.infobae.com/economia/2026/12/02/la-economia-no-se-desacelero-cayo-el-diagnostico-de-un-economista-sobre-la-actividad-y-el-riesgo-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Caputo defendió el derrame del RIGI en las empresas argentinas: “El 82% de la inversión ejecutada corresponde a compra local”",
+    "resumen": "El ministro de Economía expuso cifras de la segunda Ronda de Negocios del régimen y vinculó el nivel de compras a proveedores del país con la estrategia oficial para atraer capitales. También pidió a las grandes compañías que acompañen a las pymes",
+    "link": "https://www.infobae.com/economia/2026/12/02/caputo-defendio-el-derrame-del-rigi-en-las-empresas-argentinas-el-82-de-la-inversion-ejecutada-corresponde-a-compra-local/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El crédito al agro alcanzó el segundo registro más alto desde 2002 y el financiamiento en dólares marcó un récord",
+    "resumen": "Los préstamos bancarios al sector crecieron 15,9% interanual en términos reales hasta septiembre, frente al 3,3% del conjunto del crédito privado",
+    "link": "https://www.infobae.com/economia/2026/12/02/el-credito-al-agro-alcanzo-el-segundo-registro-mas-alto-desde-2002-y-el-financiamiento-en-dolares-marco-un-record/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Volkswagen Argentina llama a revisión a más de 27 mil vehículos por una falla: qué modelos están involucrados",
+    "resumen": "La campaña alcanza a unidades 2026 de Nivus, Polo, T-Cross, Tera y Virtus fabricadas en Brasil, aunque no a todas. La revisión y el eventual reemplazo de la pieza se realizan sin costo. Cómo identificar a los vehículos",
+    "link": "https://www.infobae.com/economia/2026/12/02/volkswagen-argentina-llama-a-revision-a-mas-de-27-mil-vehiculos-por-una-falla-que-modelos-estan-involucrados/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "“Paciencia y persistencia”: la recomendación del presidente del BID a la Argentina para bajar la inflación",
+    "resumen": "Ilan Goldfajn destacó los avances del Gobierno en materia fiscal, pero advirtió que reducir el índice inflacionario desde los niveles actuales demanda más tiempo",
+    "link": "https://www.infobae.com/economia/2026/12/02/paciencia-y-persistencia-la-recomendacion-del-presidente-del-bid-a-la-argentina-para-bajar-la-inflacion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Changuito federal: cuánto cuesta llenar el carrito del supermercado en cada provincia",
+    "resumen": "Los valores más altos se concentran en el sur, pero los movimientos del último mes y la relación con los salarios cuentan una historia distinta",
+    "link": "https://www.infobae.com/economia/2026/12/02/changuito-federal-cuanto-cuesta-llenar-el-carrito-del-supermercado-en-cada-provincia/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Riesgo cambiario: cómo pueden las pymes proteger su rentabilidad frente a las fluctuaciones del dólar",
+    "resumen": "Las compañías con pagos o cobros en moneda extranjera enfrentan variaciones desde que asumen compromisos, por lo que deben evaluar importes, plazos y efectos sobre costos e ingresos antes de operar",
+    "link": "https://www.infobae.com/opinion/2026/12/02/riesgo-cambiario-como-pueden-las-pymes-proteger-su-rentabilidad-frente-a-las-fluctuaciones-del-dolar/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El futuro ministro de Hacienda de Brasil prometió restablecer la confianza fiscal pero la bolsa de San Pablo cayó un 2,08%",
+    "resumen": "En su primera aparición pública, Luiz Carlos Trabuco se comprometió ante los banqueros a cumplir las metas fiscales. Sin embargo, el mercado respondió con un descenso del Ibovespa hasta los 174.631 puntos",
+    "link": "https://www.infobae.com/america/america-latina/2026/12/02/el-futuro-ministro-de-hacienda-de-brasil-prometio-restablecer-la-confianza-fiscal-pero-la-bolsa-de-san-pablo-ignoro-su-discurso-y-cayo-un-208/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "A cuánto puede subir el dólar en diciembre sin que intervenga el Gobierno, según la nueva banda cambiaria",
+    "resumen": "El ajuste diario de los límites del esquema seguirá la inflación de octubre y definirá hasta dónde podrá avanzar la cotización mayorista antes de que el Banco Central deba actuar",
+    "link": "https://www.infobae.com/economia/2026/12/02/a-cuanto-puede-subir-el-dolar-en-diciembre-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "El Gobierno de Delcy Rodríguez hizo alarde de la menor inflación mensual en Venezuela desde septiembre de 2024: 3,7 por ciento",
+    "resumen": "La presidenta encargada atribuyó la desaceleración a la disciplina fiscal y a intervenciones cambiarias financiadas con recursos venezolanos custodiados por Washington",
+    "link": "https://www.infobae.com/venezuela/2026/12/02/el-gobierno-de-delcy-rodriguez-hizo-alarde-de-la-menor-inflacion-mensual-en-venezuela-desde-septiembre-de-2024-37-por-ciento/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "ANSES: cuándo cobro en diciembre 2026 si mi DNI termina en 1",
+    "resumen": "Los haberes y las prestaciones subirán 2,17% este mes. El cronograma oficial fija las fechas según el último dígito del documento y detalla los nuevos montos para jubilaciones, AUH, asignaciones familiares y más beneficios",
+    "link": "https://www.infobae.com/economia/2026/12/02/anses-cuando-cobro-en-diciembre-2026-si-mi-dni-termina-en-1/",
     "fuente": "infobae"
   },
   {
@@ -284,13 +606,6 @@
     "titulo": "¿Cuándo se cobra el aguinaldo de diciembre 2026?",
     "resumen": "La segunda cuota del Sueldo Anual Complementario debe ser abonada por los empleadores dentro de cuatro días hábiles posteriores a la fecha límite",
     "link": "https://www.infobae.com/economia/2026/12/01/cuando-se-cobra-el-aguinaldo-de-diciembre-2026/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-12-01",
-    "titulo": "De cuánto es la Asignación Universal por Hijo de ANSES en diciembre 2026",
-    "resumen": "El organismo previsional aplicará una actualización mensual basada en la inflación y modificará los valores de sus principales prestaciones sociales",
-    "link": "https://www.infobae.com/economia/2026/12/01/de-cuanto-es-la-asignacion-universal-por-hijo-de-anses-en-diciembre-2026/",
     "fuente": "infobae"
   },
   {
