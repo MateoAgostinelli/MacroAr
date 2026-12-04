@@ -1,8 +1,225 @@
 [
   {
+    "fecha": "2026-12-04",
+    "titulo": "Consumo inteligente: cómo impactará la IA en las compras de Navidad",
+    "resumen": "Según una encuesta, casi ocho de cada diez argentinos aceptarían que un agente digital compare precios, aunque la mayoría pone reparos a la hora de delegar el pago. Ahorro, seguridad y productos del exterior, las otras claves",
+    "link": "https://www.infobae.com/economia/2026/12/04/consumo-inteligente-como-impactara-la-ia-en-las-compras-de-navidad/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Federico Domínguez: “Si Milei sostiene el rumbo, Argentina puede ser un país desarrollado en diez años”",
+    "resumen": "En diálogo con Infobae al Regreso, el analista económico defendió la continuidad del programa de Javier Milei, proyectó exportaciones por USD 130.000 millones para 2027 y explicó qué condiciones considera necesarias para sostener el crecimiento",
+    "link": "https://www.infobae.com/economia/2026/12/04/federico-dominguez-si-milei-sostiene-el-rumbo-argentina-puede-ser-un-pais-desarrollado-en-diez-anos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Con el dólar estable, el riesgo país cae fuerte y se aleja de los 1.000 puntos",
+    "resumen": "Las acciones locales perdían impulso mientras los bonos mostraban mejoras. Las compras semanales del Banco Central y el retroceso internacional del petróleo completan el panorama",
+    "link": "https://www.infobae.com/economia/2026/12/04/con-el-dolar-estable-el-riesgo-pais-arranco-la-jornada-en-baja-y-se-aleja-de-los-1000-puntos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Agustín Salvia, de la UCA, habló sobre la medición de pobreza: “Si la encuesta del Indec está desactualizada, pierde realismo”",
+    "resumen": "El director del Observatorio de la Deuda Social de la UCA advirtió que la canasta utilizada para calcular la pobreza no refleja los cambios en los hábitos de consumo ni en los precios relativos y reclamó una actualización de la metodología oficial",
+    "link": "https://www.infobae.com/economia/2026/12/04/agustin-salvia-de-la-uca-hablo-sobre-la-medicion-de-pobreza-si-la-encuesta-del-indec-esta-desactualizada-pierde-realismo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "El desencanto industrial: dos de cada tres empresarios creen que el país está peor que hace un año y cae la confianza para 2027",
+    "resumen": "Hace doce meses, el 65% de las compañías esperaba una mejora de la economía nacional, pero apenas el 14% la percibió. Una nueva encuesta de la UIA reveló que persisten las dificultades en materia de ventas, producción, empleo y financiamiento",
+    "link": "https://www.infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Combustible y peajes: cuánto se gasta para hacer un viaje entre la ciudad de Buenos Aires y la Costa Atlántica",
+    "resumen": "El fin de semana de cuatro días permitirá a muchas familias hacer unos 400 km y descansar en los principales destinos turisticos bonaerenses. Más allá del alojamiento y comidas, cuánto se debe contemplar para el viaje en auto o pickup",
+    "link": "https://www.infobae.com/economia/2026/12/04/combustible-y-peajes-cuanto-se-gasta-para-hacer-un-viaje-entre-la-ciudad-de-buenos-aires-y-la-costa-atlantica/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Nvidia y otras acciones relacionadas con la IA arrastran a Wall Street a la baja en un creciente clima de volatilidad",
+    "resumen": "Los principales ínidices de Nueva York cotizan en rojo, mientras la compañía de Jensen Huang llegó a perder hasta 9% a mitad de la jornada, con el valor de la acción 100 dólares por debajo de su pico histórico de octubre",
+    "link": "https://www.infobae.com/estados-unidos/2026/12/04/nvidia-y-otras-acciones-relacionadas-con-la-ia-arrastran-a-wall-street-a-la-baja-en-un-creciente-clima-de-volatilidad/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "¿Ya no conviene usar Pix en en Brasil?: cómo la brecha impacta en el método de pago preferido para las vacaciones",
+    "resumen": "La diferencia entre el dólar oficial y las cotizaciones alternativas obliga a analizar cuál será la mejor vía para pagar que usarán millones de turistas argentinos",
+    "link": "https://www.infobae.com/economia/2026/12/04/ya-no-conviene-usar-pix-en-en-brasil-como-la-brecha-impacta-en-el-metodo-de-pago-preferido-para-las-vacaciones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La inteligencia artificial cambiará casi la mitad de las habilidades que demandan las empresas hacia 2032: cuáles son",
+    "resumen": "El Foro Económico Mundial (WEF) analizó las perspectivas del mercado laboral local, las áreas profesionales que concentrarán nuevas oportunidades y las estrategias que deberán adoptar las compañías para aprovechar el avance de la tecnología",
+    "link": "https://www.infobae.com/economia/2026/12/04/la-inteligencia-artificial-cambiara-casi-la-mitad-de-las-habilidades-que-demandan-las-empresas-hacia-2032-cuales-son/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Aguinaldo 2026: hasta cuándo me lo pueden pagar y cómo calcularlo",
+    "resumen": "La Ley de Contrato de Trabajo establece plazos precisos para el pago de la segunda cuota del Sueldo Anual Complementario en diciembre.",
+    "link": "https://www.infobae.com/economia/2026/12/04/aguinaldo-2026-hasta-cuando-me-lo-pueden-pagar-y-como-calcularlo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Lula da Silva criticó a los socios del Mercosur y dijo que Brasil negociará por su cuenta con terceros países: “Se está cruzando una línea roja”",
+    "resumen": "El mandatario advirtió en Montevideo que los acuerdos particulares que Argentina y Uruguay gestionan con otros bloques “violan la letra y el espíritu” de la unión aduanera de Sudamérica",
+    "link": "https://www.infobae.com/america/america-latina/2026/12/04/lula-da-silva-critico-a-los-socios-del-mercosur-y-dijo-que-brasil-negociara-por-su-cuenta-con-terceros-paises-se-esta-cruzando-una-linea-roja/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Cortes de luz en el verano: los planes de las distribuidoras del AMBA para enfrentar un nuevo récord de demanda eléctrica",
+    "resumen": "Edenor y Edesur presentaron sus programas ante el organismo regulador. Cammesa proyectó un pico histórico de 32.000 MW, mientras que el fenómeno de El Niño podría provocar lluvias más frecuentes",
+    "link": "https://www.infobae.com/economia/2026/12/04/cortes-de-luz-en-el-verano-los-planes-de-las-distribuidoras-del-amba-para-enfrentar-un-nuevo-record-de-demanda-electrica/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Estados Unidos redujo 6.000 puestos de trabajo en noviembre y el crecimiento salarial fue débil",
+    "resumen": "El Departamento de Trabajo informó también el viernes que, tras realizar revisiones, se eliminaron 78.000 puestos de trabajo de las cifras publicadas en septiembre y octubre. El desempleo quedó en el 4%",
+    "link": "https://www.infobae.com/estados-unidos/2026/12/04/estados-unidos-redujo-6000-puestos-de-trabajo-en-noviembre-y-el-crecimiento-salarial-fue-debil/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La industria argentina tuvo la quinta peor caída del mundo desde 2023 y lidera el retroceso entre los países del G20",
+    "resumen": "La producción manufacturera acumuló una contracción del 10,7%, con un deterioro más pronunciado en las actividades relacionadas con la inversión, la construcción y la demanda interna, según un informe privado",
+    "link": "https://www.infobae.com/economia/2026/12/04/la-industria-argentina-tuvo-la-quinta-peor-caida-del-mundo-desde-2023-y-lidera-el-retroceso-entre-los-paises-del-g20/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La Unión Europea impuso aranceles a las importaciones de neumáticos y otros productos procedentes de China",
+    "resumen": "El bloque comunitario profundizó su respuesta a las prácticas desleales de Pekín con gravámenes que buscan proteger a sus fabricantes y que se extienden al mercado de vehículos híbridos",
+    "link": "https://www.infobae.com/america/mundo/2026/12/04/la-union-europea-impuso-aranceles-a-las-importaciones-de-neumaticos-y-otros-productos-procedentes-de-china/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "El estrés económico volvió a crecer y solo uno de cada diez hogares tiene capacidad de ahorro, según la UCA",
+    "resumen": "El indicador pasó del 43% al 46,7% en un año, mientras que la proporción de hogares que logra ahorrar se mantuvo prácticamente estancada. El deterioro también alcanzó a los sectores medios",
+    "link": "https://www.infobae.com/economia/2026/12/04/el-estres-economico-volvio-a-crecer-y-solo-uno-de-cada-diez-hogares-tiene-capacidad-de-ahorro-segun-la-uca/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Con una caída de producción y exportaciones, la industria automotriz registró una leve mejora en las ventas de noviembre",
+    "resumen": "Por segunda vez en el año, se vendieron más autos entre las fábricas y los concesionarios que el total de patentamientos del mercado. Es una buena señal parcial, que contrasta con los números en rojo de ventas externas",
+    "link": "https://www.infobae.com/economia/2026/12/04/con-una-caida-de-produccion-y-exportaciones-la-industria-automotriz-registro-una-leve-mejora-en-las-ventas-de-noviembre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "El Gobierno acelera el crédito hipotecario: subió el monto de la licitación de la Anses para fondear a los bancos",
+    "resumen": "La cuarta subasta de plazos fijos del FGS será de $250.000 millones, superior a las anteriores en $50.000 millones. Las entidades financieras tendrán 90 días para colocar los préstamos al público",
+    "link": "https://www.infobae.com/economia/2026/12/04/el-gobierno-acelera-el-credito-hipotecario-subio-el-monto-de-la-licitacion-de-la-anses-para-fondear-a-los-bancos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Del metaverso a los juegos de mesa: por qué el entretenimiento mundial vuelve a apostar por las experiencias reales",
+    "resumen": "El encuentro de Orlando reunió a 39.550 asistentes y mostró que las propuestas presenciales, desde arcades hasta competencias grupales, ganan espacio junto a las innovaciones digitales del sector a nivel global",
+    "link": "https://www.infobae.com/opinion/2026/12/04/del-metaverso-a-los-juegos-de-mesa-por-que-el-entretenimiento-mundial-vuelve-a-apostar-por-las-experiencias-reales/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La OCDE indicó que la economía mundial soporta el choque energético pero advirtió que la resistencia se erosiona",
+    "resumen": "El organismo elevó sus proyecciones de expansión global al 3,2% para 2026, pero advirtió que los “amortiguadores” que sostuvieron el crecimiento se están agotando",
+    "link": "https://www.infobae.com/america/mundo/2026/12/04/la-ocde-indico-que-la-economia-mundial-soporta-el-choque-energetico-pero-advirtio-que-la-resistencia-se-erosiona/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Quiénes pueden pedir la ayuda económica de Anses para personas sin trabajo y cómo realizar el trámite",
+    "resumen": "El beneficio cubre a empleados formales desvinculados de su puesto, con montos y plazos definidos por los aportes previos y la modalidad de contratación",
+    "link": "https://www.infobae.com/economia/2026/12/04/quienes-pueden-pedir-la-ayuda-economica-de-anses-para-personas-sin-trabajo-y-como-realizar-el-tramite/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Todo lo que hay que saber sobre el aguinaldo: cómo calcularlo, quiénes lo cobran y hasta qué fecha se puede pagar",
+    "resumen": "Qué descuentos se aplican sobre el monto bruto, qué ocurre si no se trabajó el semestre completo y cómo reclamar ante una demora de la empresa",
+    "link": "https://www.infobae.com/economia/2026/12/04/todo-lo-que-hay-que-saber-sobre-el-aguinaldo-como-calcularlo-quienes-lo-cobran-y-hasta-que-fecha-se-puede-pagar/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Bolivia calcula el precio del diésel en base a ocho componentes: así es la fórmula que genera polémica",
+    "resumen": "El país enfrenta protestas de choferes en rechazo al mecanismo para establecer el costo del combustible. El Ministerio de Hidrocarburos explicó cómo se realiza el cálculo",
+    "link": "https://www.infobae.com/america/america-latina/2026/12/04/bolivia-calcula-el-precio-del-diesel-en-base-a-ocho-componentes-asi-es-la-formula-que-genera-polemica/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "ANSES: cuándo cobro en diciembre 2026 si mi DNI termina en 4",
+    "resumen": "Los haberes y las prestaciones subirán 2,17% este mes. El cronograma oficial fija las fechas según el último dígito del documento y detalla los nuevos montos",
+    "link": "https://www.infobae.com/economia/2026/12/04/anses-cuando-cobro-en-diciembre-2026-si-mi-dni-termina-en-4/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "PNC de ANSES: de cuánto es el monto de las Pensiones No Contributivas en diciembre 2026",
+    "resumen": "Los pagos incorporan la actualización mensual, el bono extraordinario y el medio aguinaldo, con importes que dependen de cada categoría",
+    "link": "https://www.infobae.com/economia/2026/12/04/pnc-de-anses-de-cuanto-es-el-monto-de-las-pensiones-no-contributivas-en-diciembre-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "El Gobierno empezó a usar su “bazuca” para contener el dólar y el aumento de la brecha cambiaria",
+    "resumen": "En las últimas jornadas se intensificaron las ventas de futuros de tipo de cambio y de bonos ajustados al tipo de cambio oficial para enfrentar la mayor presión dolarizadora. La diferencia entre el oficial y el MEP volvió a ser inferior al 1%",
+    "link": "https://www.infobae.com/economia/2026/12/04/el-gobierno-empezo-a-usar-su-bazuca-para-contener-el-dolar-y-el-aumento-de-la-brecha-cambiaria/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La “bazuca” del Gobierno: cuánto de los USD 125.000 millones ya tiene respaldo y qué montos siguen en duda",
+    "resumen": "El equipo económico afirmó que cuenta con los dólares necesarios en caso de enfrentar presiones cambiarias en 2027. El Gobierno presentó nuevas fuentes de financiamiento en la última semana, aunque el mercado cuestiona la viabilidad de algunas de esas alternativas",
+    "link": "https://www.infobae.com/economia/2026/12/04/la-bazuca-del-gobierno-cuanto-de-los-usd-125000-millones-ya-tiene-respaldo-y-que-montos-siguen-en-duda/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Entre el dólar y la inflación: cuánto aumentaron los autos 0 km en diciembre y qué modelo bajó de precio",
+    "resumen": "Solo una marca decidió mantener sus precios con ajustes mínimos, mientras otras aplicaron subas de hasta 7% en algunos modelos. El detalle de cada una.",
+    "link": "https://www.infobae.com/economia/2026/12/04/entre-el-dolar-y-la-inflacion-cuanto-aumentaron-los-autos-0-km-en-diciembre-y-que-modelo-bajo-de-precio/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Por el boom de Vaca Muerta, la Argentina se acerca a una cifra histórica en producción de petróleo",
+    "resumen": "El auge del yacimiento neuquino se refleja en las ventas externas y en el saldo comercial del sector energético, mientras la infraestructura plantea desafíos para sostener la expansión",
+    "link": "https://www.infobae.com/economia/2026/12/04/por-el-boom-de-vaca-muerta-la-argentina-se-acerca-a-una-cifra-historica-en-produccion-de-petroleo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Casas más baratas, departamentos más caros: cómo evolucionan los precios de las propiedades en CABA y cuánto cuestan en dólares",
+    "resumen": "La brecha entre ambos segmentos se amplió en los últimos tres años. Qué barrios encabezan los rankings, dónde hubo bajas interanuales y cómo difiere la oferta del interés de quienes buscan comprar",
+    "link": "https://www.infobae.com/economia/2026/12/04/casas-mas-baratas-departamentos-mas-caros-como-evolucionan-los-precios-de-las-propiedades-en-caba-y-cuanto-cuestan-en-dolares/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Las elecciones de 2027 condicionan el riesgo país: la fuerte brecha entre dos bonos que expone el temor de los inversores",
+    "resumen": "Los rendimientos de la deuda con vencimientos previos y posteriores a los comicios muestran la cautela del mercado ante la continuidad del programa económico, en una jornada marcada por la volatilidad global",
+    "link": "https://www.infobae.com/economia/2026/12/04/las-elecciones-de-2027-condicionan-el-riesgo-pais-la-fuerte-brecha-entre-dos-bonos-que-expone-el-temor-de-los-inversores/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-12-03",
-    "titulo": "El riesgo país da otro salto y supera los 1.000 puntos básicos en la apertura de los mercados",
-    "resumen": "El indicador elaborado por JP Morgan vuelve al alza, tras haber registrado 996 unidades al cierre de las operaciones de ayer",
+    "titulo": "El riesgo país dejó atrás una suba inicial y retrocedió frente al cierre del día previo",
+    "resumen": "El indicador de JPMorgan se ubicó en 984 unidades, 12 puntos por debajo del cierre previo; el Merval perdió 2,7% y el dólar mayorista subió a $1.618",
     "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
     "fuente": "infobae"
   },
@@ -109,6 +326,167 @@
     "titulo": "Alivio parcial para las familias: la mora cayó en octubre y ya se refinanció un cuarto de la deuda con atrasos de pago",
     "resumen": "La morosidad de los hogares se ubicó en 11,7% durante el mes previo, medio punto porcentual menos que en septiembre. Parte de la mejora responde a un pase de la cartera morosa fuera de los balances bancarios",
     "link": "https://www.infobae.com/economia/2026/12/02/alivio-parcial-para-las-familias-la-mora-cayo-en-octubre-y-ya-se-refinancio-un-cuarto-de-la-deuda-con-atrasos-de-pago/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "“Elijo creer”, el mensaje del embajador de Estados Unidos sobre el acuerdo comercial, las reformas y las inversiones en Argentina",
+    "resumen": "En el encuentro de fin de año de AmCham, Peter Lamelas pidió reglas claras y seguridad jurídica, repasó el acuerdo comercial firmado en febrero y ubicó a Vaca Muerta, el litio y el cobre entre las áreas con mayor potencial",
+    "link": "https://www.infobae.com/economia/2026/12/03/elijo-creer-el-mensaje-del-embajador-de-estados-unidos-sobre-el-acuerdo-comercial-las-reformas-y-las-inversiones-en-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "El dólar retomó la suba y marcó su nivel más alto de 2026",
+    "resumen": "Tanto el tipo de cambio mayorista como el oficial en el Banco Nación avanzaron cinco pesos. También subieron el CCL y el MEP, mientras que el blue anotó una baja",
+    "link": "https://www.infobae.com/economia/2026/12/03/el-dolar-retomo-la-suba-y-marco-su-nivel-mas-alto-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Jornada financiera: el riesgo país se alejó de los 1.000 puntos y las acciones argentinas cayeron hasta 6% en Wall Street",
+    "resumen": "El indicador elaborado por JP Morgan se contrajo doce unidades hasta los 984 puntos básicos. La Bolsa local cedió 2,7%, el dólar tocó un nuevo récord nominal y el BCRA compró USD 61 millones en el mercado",
+    "link": "https://www.infobae.com/economia/2026/12/03/jornada-financiera-el-riesgo-pais-se-alejo-de-los-1000-puntos-y-las-acciones-argentinas-cayeron-hasta-6-en-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Ley del Ticket: el Gobierno dio un paso clave para transparentar el peso de los impuestos en los precios",
+    "resumen": "La administración libertaria creó un consejo asesor para medir la carga tributaria acumulada en toda la cadena productiva. Los comercios de distritos no adheridos podrán usar el resultado como referencia",
+    "link": "https://www.infobae.com/economia/2026/12/03/ley-del-ticket-el-gobierno-dio-un-paso-clave-para-transparentar-el-peso-de-los-impuestos-en-los-precios/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Los datos de la pobreza en la Argentina: el Gobierno cuestionó la medición de la UCA y ratificó la metodología del Indec",
+    "resumen": "El Ministerio de Capital Humano realizó un informe en el que objetó el relevamiento del Observatorio de la Deuda Social, y advirtió que su estimación del 43,4% no resulta equiparable con la serie estatal",
+    "link": "https://www.infobae.com/economia/2026/12/03/los-datos-de-la-pobreza-en-la-argentina-el-gobierno-cuestiono-la-medicion-de-la-uca-y-ratifico-la-metodologia-del-indec/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Cuánto bajarán las patentes y el ABL en la Ciudad de Buenos Aires tras la aprobación del Presupuesto 2027",
+    "resumen": "La Legislatura porteña aprobó la ley de leyes con 38 votos a favor. El 60% de los vehículos pagará menos patente y la bonificación de ABL alcanzará a 1,5 millón de viviendas",
+    "link": "https://www.infobae.com/economia/2026/12/03/cuanto-bajaran-las-patentes-y-el-abl-en-la-ciudad-de-buenos-aires-tras-la-aprobacion-del-presupuesto-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Con Milei en Zárate, Toyota puso en marcha la producción de la nueva Hilux y reforzó su apuesta exportadora",
+    "resumen": "La automotriz invirtió USD 400 millones para renovar su pick up y fabricar versiones eléctrica e híbrida suave. Prevé un récord de más de 131.000 unidades este año y proyecta una segunda planta para producir la Tacoma híbrida",
+    "link": "https://www.infobae.com/economia/2026/12/03/con-milei-en-zarate-toyota-puso-en-marcha-la-produccion-de-la-nueva-hilux-y-reforzo-su-apuesta-exportadora/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Jorge Brito, presidente de Genneia, inauguró un nuevo parque solar en San Rafael: se invirtieron USD 180 millones",
+    "resumen": "Con 180 MW de potencia instalada, el complejo fotovoltaico lleva a 450 MW la capacidad solar de la empresa en Mendoza y supera los USD 430 millones acumulados en la provincia",
+    "link": "https://www.infobae.com/economia/2026/12/03/genneia-inauguro-un-nuevo-parque-solar-en-san-rafael-invirtio-usd-180-millones-para-abastecer-la-industria-y-la-mineria-mendocina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "El directorio del FMI definirá a mediados de diciembre el desembolso de USD 900 millones para la Argentina",
+    "resumen": "Fuentes oficiales del Fondo confirmaron que a mitad del mes corriente el Board tratará la tercera revisión del acuerdo firmado en 2025. De cuánto es el pago pendiente y para qué utilizaría los dólares Economía",
+    "link": "https://www.infobae.com/economia/2026/12/03/el-directorio-del-fmi-definira-a-mediados-de-diciembre-el-desembolso-de-usd-900-millones-para-la-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "De fabricar cocinas y calefones a importar productos “Tesla”: cómo se transformó una histórica fábrica de electrodomésticos",
+    "resumen": "La compañía firmó un convenio de distribución exclusiva con Comtrade Distribution, dueña de la marca serbia de electrónica y electrodomésticos",
+    "link": "https://www.infobae.com/economia/2026/12/03/de-fabricar-cocinas-y-calefones-a-importar-productos-tesla-como-se-transformo-una-historica-fabrica-de-electrodomesticos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "“El dinero es suyo, sigue estando ahí”: a 25 años del corralito, así anunciaba Cavallo las medidas que sentenciaron al 1 a 1",
+    "resumen": "El 3 de diciembre de 2001 comenzó a regir el límite de $250 semanales para retirar efectivo. Un video del anuncio de Domingo Cavallo revive la explicación oficial de una decisión que anticipó el final de la Convertibilidad",
+    "link": "https://www.infobae.com/economia/2026/12/03/el-dinero-es-suyo-sigue-estando-ahi-a-25-anos-del-corralito-asi-anunciaba-cavallo-las-medidas-que-sentenciaron-al-1-a-1/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Ilan Goldfajn, presidente del BID: “La estabilidad tiene que generar crecimiento y empleo”",
+    "resumen": "Durante una charla con periodistas, el titular del organismo defendió los avances macroeconómicos de la Argentina, repitió su pedido de \"paciencia y persistencia” para las reformas y explicó el alcance del programa de financiamiento previsto para 2027",
+    "link": "https://www.infobae.com/economia/2026/12/03/ilan-goldfajn-presidente-del-bid-la-estabilidad-tiene-que-generar-crecimiento-y-empleo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "La venta de combustibles cerró octubre en rojo y la nafta lleva nueve meses consecutivos a la baja",
+    "resumen": "El combustible que usa la mayoría de los autos particulares representa más de la mitad del mercado y cayó casi 4% interanual. El gasoil subió, pero no alcanzó para evitar que el acumulado del año sea el más bajo desde 2021",
+    "link": "https://www.infobae.com/economia/2026/12/03/la-venta-de-combustibles-cerro-octubre-en-rojo-y-la-nafta-lleva-nueve-meses-consecutivos-a-la-baja/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "ANSES: cuándo cobro en diciembre 2026 si mi DNI termina en 3",
+    "resumen": "Los haberes suben 2,17%, con bono extraordinario y medio aguinaldo para jubilados y pensionados",
+    "link": "https://www.infobae.com/economia/2026/12/03/anses-cuando-cobro-en-diciembre-2026-si-mi-dni-termina-en-3/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Cuánto cuesta alquilar en la Costa y cómo vienen las reservas para el fin de semana largo de diciembre",
+    "resumen": "La Costa se prepara para recibir a los turistas durante el último fin de semana largo del año, con precios dispares y una demanda que empieza a tomar impulso",
+    "link": "https://www.infobae.com/economia/2026/12/03/cuanto-cuesta-alquilar-en-la-costa-y-como-vienen-las-reservas-para-el-fin-de-semana-largo-de-diciembre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Con respaldo y concesiones a LLA, Jorge Macri se encamina a aprobar el Presupuesto 2027",
+    "resumen": "El paquete económico se trata en la Legislatura porteña. Se prevé que la sesión se extienda hasta la noche",
+    "link": "https://www.infobae.com/politica/2026/12/03/con-respaldo-y-concesiones-a-lla-jorge-macri-se-encamina-a-aprobar-el-presupuesto-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Tras la suba del dólar, cuáles son y cuánto cuestan los 10 autos 0 km más baratos en diciembre",
+    "resumen": "El Renault Kwid bajó de precio con su nueva versión y recuperó el primer puesto del ranking. Los modelos importados en dólares reordenaron los precios y entró un nuevo modelo a la lista de los más accesibles del mercado argentino",
+    "link": "https://www.infobae.com/economia/2026/12/03/tras-la-suba-del-dolar-cuales-son-y-cuanto-cuestan-los-10-autos-0-km-mas-baratos-en-diciembre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Alertan que la apreciación del dólar dificultó la compra de reservas necesaria para enfrentar los vencimientos de deuda",
+    "resumen": "Un informe de la Facultad de Ciencias Económicas de la UBA advierte que el menor ritmo de adquisiciones del BCRA de los últimos meses puede complicar el programa financiero. Los riesgos de priorizar la desaceleración de la inflación sobre otros objetivos",
+    "link": "https://www.infobae.com/economia/2026/12/03/alertan-que-la-apreciacion-del-dolar-dificulto-la-compra-de-reservas-necesaria-para-enfrentar-los-vencimientos-de-deuda/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Cuánto cuesta armar la mesa navideña este año y cuáles son los productos que más aumentaron",
+    "resumen": "Un relevamiento privado ubicó el valor de la canasta tradicional en $115.853, con una suba interanual del 21%. Las bebidas alcohólicas lideraron los incrementos, mientras. Los consumidores priorizan las promociones y los descuentos",
+    "link": "https://www.infobae.com/economia/2026/12/03/cuanto-cuesta-armar-la-mesa-navidena-este-ano-y-cuales-son-los-productos-que-mas-aumentaron/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "¿Dólar, plazo fijo o bonos?: cuál fue la mejor inversión para el ahorrista en noviembre",
+    "resumen": "Cómo le fue a un ahorrista con $1 millón según dónde decidió colocarlo, cuánto incidió la elección del banco y qué ocurrió con las acciones en el último mes",
+    "link": "https://www.infobae.com/economia/2026/12/03/dolar-plazo-fijo-o-bonos-cual-fue-la-mejor-inversion-para-el-ahorrista-en-noviembre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Burnout laboral: el 67% de los trabajadores argentinos se siente agotado",
+    "resumen": "Si bien disminuyó la cantidad de personas que se autoperciben con síndrome de burnout, todavía el 84% asegura sentirse más cansado que en 2025, según un informe privado",
+    "link": "https://www.infobae.com/economia/2026/12/03/burnout-laboral-el-67-de-los-trabajadores-argentinos-se-siente-agotado/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "YPF consiguió un préstamo internacional de USD 1.700 millones para financiar su expansión y el desarrollo de Vaca Muerta",
+    "resumen": "El financiamiento, otorgado por un consorcio de 12 bancos internacionales, es el mayor préstamo corporativo obtenido por una empresa argentina",
+    "link": "https://www.infobae.com/economia/2026/12/03/ypf-consiguio-un-prestamo-internacional-de-usd-1700-millones-para-financiar-su-expansion-y-el-desarrollo-de-vaca-muerta/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "¿Subsidios para que los jóvenes alquilen?: qué dicen las experiencias internacionales y el efecto inesperado sobre los precios",
+    "resumen": "Tras una propuesta de replicar los incentivos habitacionales que se aplican en otros países, un repaso por los modelos globales muestra cómo operan las transferencias directas, las garantías estatales y qué ocurre con los precios cuando la oferta de viviendas es rígida",
+    "link": "https://www.infobae.com/economia/2026/12/03/subsidios-para-que-los-jovenes-alquilen-que-dicen-las-experiencias-internacionales-y-el-efecto-inesperado-sobre-los-precios/",
     "fuente": "infobae"
   },
   {

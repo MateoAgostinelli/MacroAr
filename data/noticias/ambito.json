@@ -1,5 +1,124 @@
 [
   {
+    "fecha": "2026-12-04",
+    "titulo": "El petróleo bajó luego del aumento de las reservas de crudo",
+    "resumen": "Los operadores se concentran en las perspectivas de un excedente de oferta para 2027 en lugar de la crisis de Medio Oriente, que alcanzó una nueva normalidad.",
+    "link": "https://www.ambito.com/uruguay/el-petroleo-luego-del-aumento-las-reservas-crudo-n6352478",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "El dólar global cayó tras el informe de empleo de Estados Unidos",
+    "resumen": "La divisa estadounidense sigue impulsada por la incertidumbre en torno a la IA y las perspectivas de una Reserva Federal más restrictiva.",
+    "link": "https://www.ambito.com/uruguay/el-dolar-global-cayo-el-informe-empleo-estados-unidos-n6352473",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La OCDE mejoró su estimación de crecimiento para 2026 a pesar de la guerra en Medio Oriente",
+    "resumen": "La organización subrayó que si bien la economía global se comportó mejor de lo esperado pese a la fuerte suba en los costos de la energía, el riesgo no desapareció. \"El próximo impacto podría ser más difícil de absorbe\", señalaron.",
+    "link": "https://www.ambito.com/economia/la-ocde-mejoro-su-estimacion-crecimiento-2026-pesar-la-guerra-medio-oriente-n6352719",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Baja el ABL y las patentes en CABA: cuánto se reduce el costo y qué trámite tengo que hacer",
+    "resumen": "Los cambios empiezan a regir en enero y alcanzarán a más de 1,5 millones de propiedades y a unos 980.000 vehículos radicados en la Ciudad.",
+    "link": "https://www.ambito.com/economia/baja-el-abl-y-las-patentes-caba-cuanto-se-reduce-el-costo-y-que-tramite-tengo-que-hacer-n6352723",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La OCDE recortó su pronóstico de crecimiento para Argentina: prevé una suba menor al 1% en 2026",
+    "resumen": "El organismo estima 0,8% de crecimiento para este año, disminuyendo del 1,8% que preveía en septiembre. Además, estipuló una inflación de 33% este año, la más alta entre los países que releva. Los detalles, en la nota.",
+    "link": "https://www.ambito.com/economia/la-ocde-recorto-su-pronostico-crecimiento-argentina-preve-una-suba-menor-al-1-2026-n6352697",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Cayó el empleo en EEUU y sorprendió al mercado, pero no cambian las expectativas de suba de tasas de la Fed",
+    "resumen": "La decisión se conoce a pocos días de que la Reserva Federal (Fed) se reuna para decidir si subirá la tasa una última vez antes de que termine el año.",
+    "link": "https://www.ambito.com/economia/cayo-el-empleo-eeuu-y-sorprendio-al-mercado-pero-no-cambian-las-expectativas-suba-tasas-la-fed-n6352601",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "4 días sin bancos en la Argentina: qué trámites pueden realizarse por home banking y cómo retirar dinero",
+    "resumen": "Por el fin de semana XXL de diciembre, los bancos públicos y privados de todo el país suspenderán la atención presencial.",
+    "link": "https://www.ambito.com/economia/4-dias-bancos-la-argentina-que-tramites-pueden-realizarse-home-banking-y-como-retirar-dinero-n6352623",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Martín Redrado advirtió sobre la tensión financiera y la caída de la economía: \"El equipo tiene fatiga de materiales\"",
+    "resumen": "El economista hizo foco en los instrumentos que tiene a disposición el gobierno e instó a que el BCRA incorpore nuevas herramientas. Señaló que el gobierno libertario pagará la deuda, pero que persisten interrogantes entre los inversores por los próximos vencimientos.",
+    "link": "https://www.ambito.com/economia/martin-redrado-advirtio-la-tension-financiera-y-la-caida-la-el-equipo-tiene-fatiga-materiales-n6352576",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Uruguay estrecha lazos con Corea del Sur, en medio de las tensiones regionales",
+    "resumen": "El canciller Mario Lubetkin se reunió de forma bilateral con el ministro coreano de Comercio, Park Jung-sung, en la previa de la cumbre del Mercosur.",
+    "link": "https://www.ambito.com/uruguay/estrecha-lazos-corea-del-sur-medio-las-tensiones-regionales-n6352563",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "El Gobierno creará un consejo para medir la incidencia de los impuestos en los precios",
+    "resumen": "Funcionará en el ambito de la Subsecretaría de Defensa del Consumidor. En Argentina se pagan al menos 21 impuestos por año. Solo 5 provincias discriminan impuestos en las facturas.",
+    "link": "https://www.ambito.com/economia/el-gobierno-creara-un-consejo-medir-la-incidencia-los-impuestos-los-precios-n6352513",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Colapso del Ueno Bank: comienza en Paraguay la segunda etapa de devolución de fondos a los afectados",
+    "resumen": "Se transferirán depósitos de hasta 250 millones de guaraníes (u$s40.000) por persona en esta etapa. El escándalo sin precedentes derivó en la imputación del expresidente Santiago Peña por supuesta corrupción.",
+    "link": "https://www.ambito.com/economia/colapso-del-ueno-bank-comienza-paraguay-la-segunda-etapa-devolucion-fondos-los-afectados-n6352542",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Cuánto sale la hora de limpieza en diciembre 2026 con el aumento y cómo se calcula el aguinaldo para empleadas domésticas",
+    "resumen": "Los mínimos del último mes del año surgen de la Resolución 7/2026, que rectificó errores de la 6/2026. Conocé los montos.",
+    "link": "https://www.ambito.com/economia/cuanto-sale-la-hora-limpieza-diciembre-2026-el-aumento-diciembre-y-como-se-calcula-el-aguinaldo-empleadas-domesticas-n6352234",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "La OCDE mejoró su pronóstico de crecimiento mundial, pero advirtió sobre las amenazas de la IA y la guerra",
+    "resumen": "El organismo alerta por los ahorros de los hogares, las reservas de energía y las cuentas públicas. En América Latina, el fenómeno de El Niño y la crisis energética podrían frenar a las mayores economías.",
+    "link": "https://www.ambito.com/economia/la-ocde-mejoro-su-pronostico-crecimiento-mundial-pero-advirtio-las-amenazas-la-ia-y-la-guerra-n6352486",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Verano 2027: cuánto cuesta vacacionar 5 noches en familia en Mar del Plata, Bariloche y Río de Janeiro",
+    "resumen": "Con las reservas de enero activas, los operadores detectan estadías más cortas y una fuerte competencia entre la Costa Atlántica, la Patagonia y Brasil.",
+    "link": "https://www.ambito.com/economia/verano-2027-cuanto-cuesta-vacacionar-5-noches-familia-mar-del-plata-bariloche-y-rio-janeiro-n6351703",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Aguinaldo y deudas: qué conviene pagar primero ante el deterioro de las finanzas familiares",
+    "resumen": "En el segundo trimestre del año, casi la mitad de los hogares debió recurrir a sus ahorros, vender pertenencias o endeudarse con familiares o entidades financieras para llegar a fin de mes. Ante el cobro del aguinaldo, los economistas explican cuándo conviene cancelar deudas y...",
+    "link": "https://www.ambito.com/economia/aguinaldo-y-deudas-que-conviene-pagar-primero-el-deterioro-las-finanzas-familiares-n6352355",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Inflación, dólar y PBI: los gurúes de la city renuevan pronósticos para 2026 y 2027 en medio de la presión cambiaria",
+    "resumen": "El Banco Central difundirá este viernes el REM de noviembre. Tras la suba del 5% del dólar oficial durante el último mes, la atención estará puesta en las nuevas proyecciones cambiarias, la dinámica de los precios y las perspectivas del PBI para los próximos meses.",
+    "link": "https://www.ambito.com/economia/inflacion-dolar-y-pbi-los-gurues-la-city-renuevan-pronosticos-2026-y-2027-medio-la-presion-cambiaria-n6352415",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Lo que se dice en las mesas: el desafiante dilema que enfrenta el BCRA en 2027",
+    "resumen": "Las mesas miran las reservas, los vencimientos en dólares y el riesgo electoral. Las alternativas de financiamiento y sus costos para la economía.",
+    "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-desafiante-dilema-que-enfrenta-el-bcra-2027-n6352424",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-03",
     "titulo": "EEUU no invitará a los titulares del FMI y del Banco Mundial a la cumbre del G20 en Miami",
     "resumen": "<p id=\"p-1796298838593-47348\" data-pm-slice=\"1 1 []\" class=\"ignore-parser\">El Gobierno de Trump critica a ambas entidades que vuelvan a sus funciones centrales. El Banco Mundial asegura que aún no tiene invitación.</p>",
@@ -25,6 +144,27 @@
     "titulo": "Diálogos de Wall Street: se afianza el rebote del mercado, pero la Fed amenaza con aguar la fiesta",
     "resumen": "<p id=\"p-1796252825743-62994\" class=\"ignore-parser\">¿Se acabó la corrección? ¿Dónde están las amenazas que acechan a la Bolsa, Gordon Gekko? ¿Puede equivocarse la Fed y exagerar con sus intenciones de volver a subir las tasas, como afirma el secretario Bessent? Los bancos está...",
     "link": "https://www.ambito.com/economia/dialogos-wall-street-se-afianza-el-rebote-del-mercado-mientras-la-fed-analiza-una-suba-tasas-n6351941",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Mercosur y UE ratificaron su alianza comercial, pero persisten los reclamos por barreras europeas",
+    "resumen": "El bloque sudamericano expresó su preocupación por medidas que afectan al acero y al agro. Ambas partes se comprometieron a respetar lo pactado.",
+    "link": "https://www.ambito.com/economia/mercosur-y-ue-ratificaron-su-alianza-comercial-pero-persisten-los-reclamos-barreras-europeas-n6352421",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Dólar bajo presión y poco margen para bajar las tasas: qué anticipan los bancos para 2027",
+    "resumen": "El sector financiero anticipa tensiones cambiarias de cara a las elecciones presidenciales, aunque confía en que el mayor ingreso de dólares por energía y minería contribuya a moderar la volatilidad. La incertidumbre electoral, la elevada presión impositiva y la morosidad limi...",
+    "link": "https://www.ambito.com/economia/dolar-presion-y-poco-margen-bajar-las-tasas-que-anticipan-los-bancos-2027-n6352362",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "La producción automotriz cayó 17,8% interanual en noviembre y acumula un retroceso del 15,7% en 2026",
+    "resumen": "El informe de ADEFA señala que las exportaciones cayeron de forma similar a la producción, pero en la comparación anual las ventas al exterior caen más de 31%.",
+    "link": "https://www.ambito.com/economia/la-produccion-automotriz-cayo-178-interanual-noviembre-y-acumula-un-retroceso-del-157-2026-n6352413",
     "fuente": "ambito"
   },
   {
