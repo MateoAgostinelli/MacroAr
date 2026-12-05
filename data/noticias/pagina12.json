@@ -1,9 +1,44 @@
 [
   {
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "titulo": "Se desplomó la producción automotriz",
     "resumen": "Cayó 17,8 por ciento interanual en noviembre",
     "link": "https://www.pagina12.com.ar/2026/12/04/se-desplomo-la-produccion-automotriz/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Fuerte desmejora de expectativas empresarias",
+    "resumen": "\"El sector sigue estancado y lejos de sus niveles previos\", dice la UIA",
+    "link": "https://www.pagina12.com.ar/2026/12/04/fuerte-desmejora-de-expectativas-empresarias/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "El escenario pesimista gana posiciones",
+    "resumen": "La compra de dólares actual supera las expectativas más negativas que había hace seis meses",
+    "link": "https://www.pagina12.com.ar/2026/12/05/el-escenario-pesimista-gana-posiciones/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Más inflación, menos crecimiento",
+    "resumen": "Relevamiento de expectativas del Banco Central",
+    "link": "https://www.pagina12.com.ar/2026/12/05/mas-inflacion-menos-crecimiento/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Se espera más inflación y menos actividad",
+    "resumen": "Estimaciones del REM del BCRA y de la OCDE",
+    "link": "https://www.pagina12.com.ar/2026/12/04/se-espera-mas-inflacion-y-menos-actividad/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Cada vez más “stress económico”",
+    "resumen": "El impacto del modelo libertario en los sectores medios",
+    "link": "https://www.pagina12.com.ar/2026/12/04/cada-vez-mas-stress-economico/",
     "fuente": "pagina12"
   },
   {
