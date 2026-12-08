@@ -1,5 +1,68 @@
 [
   {
+    "fecha": "2026-12-07",
+    "titulo": "La masa de ingresos se estancó con la llegada de Javier Milei y depende cada vez más del trabajo informal",
+    "resumen": "<p id=\"p-1796670214100-35589\" class=\"ignore-parser\">La pérdida de poder adquisitivo y el cambio en la composición del empleo, con mayor informalidad, explican el estancamiento de los ingresos en Argentina.</p>",
+    "link": "https://www.ambito.com/economia/la-masa-ingresos-se-estanco-la-llegada-javier-milei-y-depende-cada-vez-mas-del-trabajo-informal-n6353451",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Deudas, vacaciones e inversiones: en qué gastarán el aguinaldo los argentinos este año",
+    "resumen": "<p id=\"p-1796664277172-79222\" class=\"ignore-parser\">La cancelación de pasivos fue la opción con mayor cantidad de respuestas en una encuesta realizada por una consultora privada. El pago de vacaciones fue la segunda opción en importancia, registrando un importante crecimiento ...",
+    "link": "https://www.ambito.com/economia/deudas-vacaciones-e-inversiones-que-gastaran-el-aguinaldo-los-argentinos-n6353407",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Taiwán anunció controles de exportación de semiconductores avanzados, en medio del escándalo de Nvidia",
+    "resumen": "<p id=\"p-1796651885272-71\" class=\"ignore-parser\">La sospecha de que chips avanzados de Nvidia llegaron a China sacude a los mercados de Taiwán. Las empresas locales de semiconductores sufrieron ventas tras el anuncio de la revisión.</p> <p id=\"p-1796650818280-8803\" class=\"igno...",
+    "link": "https://www.ambito.com/economia/taiwan-anuncio-controles-exportacion-semiconductores-avanzados-medio-del-escandalo-nvidia-n6353303",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "El comercio entre Argentina y Brasil creció 1,4% interanual en noviembre, pero las exportaciones volvieron a caer",
+    "resumen": "<p id=\"p-1796649412059-29609\" class=\"ignore-parser\">El comercio bilateral sumó u$s2.346 millones el mes pasado, pero cayó 15,9% frente a octubre. Las exportaciones argentinas se redujeron por menores ventas de vehículos, petróleo y alcoholes.</p>",
+    "link": "https://www.ambito.com/economia/el-comercio-argentina-y-brasil-crecio-14-interanual-noviembre-pero-las-exportaciones-volvieron-caer-n6353278",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Javier Milei garantizó que tiene los dólares para enfrentar turbulencias económicas en 2027",
+    "resumen": "<p id=\"p-1796651431573-52167\" class=\"ignore-parser\">El Presidente afirmó que tiene el financiamiento cerrado y una “batería enorme” de divisas para afrontar eventuales complicaciones durante el año electoral.</p>",
+    "link": "https://www.ambito.com/economia/javier-milei-garantizo-que-tiene-los-dolares-enfrentar-turbulencias-economicas-2027-n6353297",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Tras las recientes caídas del yen, Japón y EEUU se coordinarán con \"un alto sentido de urgencia\"",
+    "resumen": "<p id=\"p-1796646107269-79096\" class=\"ignore-parser\">Un yen débil favorece las exportaciones de las empresas japonesas, pero también presiona la inflación al encarecer las importaciones. Los dos países ya intervinieron juntos para comprar yenes el 31 de julio.</p>",
+    "link": "https://www.ambito.com/economia/tras-las-recientes-caidas-del-yen-japon-y-eeuu-se-coordinaran-un-alto-sentido-urgencia-n6353249",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Desde que asumió Javier Milei, la recaudación de las provincias no logra recuperarse y sigue 10% debajo de 2023",
+    "resumen": "<p id=\"p-1796643260313-78230\" class=\"ignore-parser\">Los recursos propios de las provincias acumularon una caída real del 4,2% en los primeros diez meses del año.</p>",
+    "link": "https://www.ambito.com/economia/desde-que-asumio-javier-milei-la-recaudacion-las-provincias-no-logra-recuperarse-y-sigue-10-debajo-2023-n6353221",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Franco Santángelo, titular de cámara avícola: \"El consumo de pollo está en los niveles más altos de la historia\"",
+    "resumen": "<p id=\"p-1796605584926-96860\" class=\"ignore-parser\">El presidente del Centro de Empresas Procesadoras Avícolas advierte sobre el impacto de la presión impositiva y el atraso frente a Brasil, mientras el consumo interno de pollo alcanza los 50 kilos por habitante. Las negociaci...",
+    "link": "https://www.ambito.com/economia/franco-santangelo-titular-camara-avicola-el-consumo-pollo-esta-los-niveles-mas-altos-la-historia-n6353182",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Wall Street frenó su repunte, espantado por las tribulaciones de la IA y la Fed",
+    "resumen": "<p id=\"p-1796593037943-48113\" class=\"ignore-parser\">La Bolsa frenó su ritmo alcista. La espantaron los contratiempos de la IA (y el cabaret de Nvidia) y no la suba de tasas que hará la Fed.</p>",
+    "link": "https://www.ambito.com/economia/wall-street-freno-su-repunte-espantado-las-tribulaciones-la-ia-y-la-fed-n6353152",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-06",
     "titulo": "La industria textil cayó 18,6% en el año y las importaciones de indumentaria alcanzaron un récord histórico",
     "resumen": "<p id=\"p-1796581697539-44461\" class=\"ignore-parser\">La caída del consumo interno y la apertura comercial profundizaron el deterioro del sector, que opera con casi el 60% de su capacidad productiva ociosa.</p>",
@@ -49,6 +112,13 @@
     "fuente": "ambito"
   },
   {
+    "fecha": "2026-12-06",
+    "titulo": "Plazo fijo: ¿cuánto deberías colocar para ganar $100.000?",
+    "resumen": "<p id=\"p-1796405476766-65882\" class=\"ignore-parser\">Las entidades financieras ofrecen diferentes tasas durante diciembre. El capital necesario va a depender del rendimiento anual ofrecido.</p>",
+    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-deberias-colocar-ganar-100000-n6352714",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-05",
     "titulo": "Agustín Salvia cuestionó la metodología del INDEC y advirtió: \"No es autónomo, es como una secretaría\"",
     "resumen": "<p id=\"p-1796493763420-88794\" class=\"ignore-parser\">El director del Observatorio de la Deuda Social de la UCA criticó la falta de actualización de las estadísticas oficiales. Además, respondió a los cuestionamientos del Gobierno sobre su relevamiento.</p>",
@@ -65,7 +135,7 @@
   {
     "fecha": "2026-12-05",
     "titulo": "Dólares para 2027: el Gobierno anunció financiamiento e inversiones por u$s32.000 millones en las últimas 2 semanas",
-    "resumen": "<p id=\"p-1796412330220-69400\" class=\"ignore-parser\">Un informe de la consultora Analytica puso bajo la lupa la “bazooka” de dólares del Gobierno. Del total de los anuncios, identificó operaciones concretas por u$s8.040 millones, mientras que otros u$s24.300 millones presentan ...",
+    "resumen": "<p id=\"p-1796412330220-69400\" class=\"ignore-parser\">Un informe puso bajo la lupa la “bazooka” de dólares del Gobierno. Del total de los anuncios, identificó operaciones concretas por u$s8.040 millones, mientras que otros u$s24.300 millones presentan un menor grado de precisión...",
     "link": "https://www.ambito.com/economia/dolares-2027-el-gobierno-anuncio-financiamiento-e-inversiones-us32000-millones-las-ultimas-2-semanas-n6352763",
     "fuente": "ambito"
   },
