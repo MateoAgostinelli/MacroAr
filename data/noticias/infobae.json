@@ -1,16 +1,268 @@
 [
   {
-    "fecha": "2026-12-08",
-    "titulo": "Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país",
-    "resumen": "Milei planteó la posibilidad de rescatar bonos si siguen cayendo. Los cálculos de mercado muestran que una operación selectiva podría aliviar vencimientos, aunque su efecto depende del financiamiento y de la respuesta de los inversores",
-    "link": "https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/",
+    "fecha": "2026-12-09",
+    "titulo": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
+    "resumen": "Con el mercado local cerrado por el feriado, los bonos soberanos operan en el exterior con sustanciales subas. Los ADR de empresas argentinas, revierten bajas iniciales y ahora muestran mayoría de alzas",
+    "link": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Polémica por la pobreza: lanzan una campaña de apoyo para respaldar a Agustín Salvia tras las críticas de Milei",
+    "resumen": "El director del Observatorio de la Deuda Social de la UCA fue cuestionado durante la semana por su medición de la pobreza. El Presidente lo calificó de “delincuente”",
+    "link": "https://www.infobae.com/economia/2026/12/09/polemica-por-la-pobreza-lanzan-una-campana-de-apoyo-para-respaldar-a-agustin-salvia-tras-las-criticas-de-milei/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "“En dosis”: cómo planea el Gobierno activar el swap con China si no consigue USD 5.000 millones en el mercado local",
+    "resumen": "Federico Furiase afirmó que los vencimientos externos de 2027 están garantizados con créditos multilaterales y acuerdos bilaterales, y explicó que el acuerdo de monedas con Beijing operaría como resguardo ante una eventual falta de fondos",
+    "link": "https://www.infobae.com/economia/2026/12/09/en-dosis-como-planea-el-gobierno-activar-el-swap-con-china-si-no-consigue-usd-5000-millones-en-el-mercado-local/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El detalle de la indumentaria del CEO de Vicuña en el anunció de la inversión de USD 8.700 millones en Casa Rosada",
+    "resumen": "Ron Hochstein se reunió con el presidente Javier Milei y el ministro de Economía, Luis Caputo, días después de que BHP y Lundin Mining aprobaran la construcción del mayor proyecto minero de la historia argentina",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-detalle-de-la-indumentaria-del-ceo-de-vicuna-en-el-anuncio-de-la-inversion-de-usd-8700-millones-en-casa-rosada/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Cuenta DNI ya permite pagar con QR en Brasil, Perú y Bolivia: cómo funciona y qué hay que tener en cuenta",
+    "resumen": "La billetera digital del Banco Provincia incorporó una herramienta para abonar compras presenciales en el exterior",
+    "link": "https://www.infobae.com/economia/2026/12/09/cuenta-dni-ya-permite-pagar-con-qr-en-brasil-peru-y-bolivia-como-funciona-y-que-hay-que-tener-en-cuenta/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Qué decía el cartel que fue modificado por el kirchnerismo y bajó Milei del hall del Banco Central",
+    "resumen": "El Presidente encabezará un acto frente a la sede del banco para promulgar la reforma de su Carta Orgánica y reemplazar la placa de ingreso. La norma limita el financiamiento al Tesoro y refuerza la autonomía de la entidad",
+    "link": "https://www.infobae.com/economia/2026/12/09/que-dice-el-cartel-que-fue-modificado-por-el-kirchnerismo-y-bajara-milei-del-hall-del-banco-central/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El riesgo país volvió a subir y las acciones locales avanzaron tras la decisión de tasas de la Fed",
+    "resumen": "El indicador de JP Morgan cerró en 911 unidades, mientras que el panel líder porteño avanzó 2,3% y el dólar mayorista alcanzó un nuevo máximo nominal de $1.625",
+    "link": "https://www.infobae.com/economia/2026/12/09/suben-el-riesgo-pais-de-argentina-y-las-acciones-locales-mientras-el-mercado-espera-por-la-fed/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El riesgo país volvió a superar los 900 puntos y las acciones argentinas subieron tras el aumento de tasas de la Fed",
+    "resumen": "El índice de JP Morgan trepó a 911 unidades por la postura restrictiva de la banca central estadounidense, mientras que el panel líder porteño avanzó 2,3% y el dólar mayorista tocó un valor récord de 1.625 pesos",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "La Fed subió las tasas: cómo impacta en la Argentina el endurecimiento de la política monetaria de EEUU",
+    "resumen": "La Reserva Federal elevó su tasa al 4%-4,25% y anticipó que podría volver a aumentarla en 2027. Por qué esa señal repercute en el dólar, las acciones, el riesgo país y el acceso al financiamiento argentino",
+    "link": "https://www.infobae.com/economia/2026/12/09/la-fed-subio-las-tasas-como-impacta-en-la-argentina-el-endurecimiento-de-la-politica-monetaria-de-eeuu/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "La industria y la construcción siguen registrando caídas interanuales: cómo le fue a cada rubro en octubre",
+    "resumen": "La actividad de las fábricas lleva tres meses consecutivos de mejora, pero se mantiene en terreno negativo en el acumulado del 2026. Los “ladrillos” mostraron una baja mensual desestacionalizada del 4,3% en octubre y en 12 meses de 3,2%",
+    "link": "https://www.infobae.com/economia/2026/12/09/la-industria-y-la-construccion-siguen-registrando-caidas-interanuales-como-le-fue-a-cada-rubro/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Una “reina de los cielos” VIP llega a Ezeiza: cómo es el exclusivo avión de una familia real árabe que vuelve al país",
+    "resumen": "El Boeing 747-400 de la familia real de Dubái tiene prevista una breve escala en la Argentina antes de retomar una ruta bajo reserva. Su llegada podría dejar una imagen poco frecuente en la pista de Ezeiza",
+    "link": "https://www.infobae.com/economia/2026/12/09/una-reina-de-los-cielos-vip-llega-a-ezeiza-como-es-el-exclusivo-avion-de-una-familia-real-arabe-que-vuelve-al-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El dólar retomó la suba tras el feriado y alcanzó un nuevo máximo",
+    "resumen": "Las cotizaciones oficial y mayorista cerraron con nuevos aumentos, mientras el mercado proyectó una aceleración gradual durante los próximos meses",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-dolar-retomo-la-suba-tras-el-feriado-y-alcanzo-un-nuevo-maximo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Más litros, menos dólares: la paradoja detrás de la recuperación de las exportaciones argentinas de vino",
+    "resumen": "Los envíos al exterior crecieron 19,1% en noviembre, impulsados por el vino a granel, que registró un salto del 45,6%. En los primeros once meses del año, el volumen exportado aumentó 6,5%, pero la facturación cayó 1,1%",
+    "link": "https://www.infobae.com/economia/2026/12/09/mas-litros-menos-dolares-la-paradoja-detras-de-la-recuperacion-de-las-exportaciones-argentinas-de-vino/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Radiografía de los accidentes de tránsito en la Argentina: los datos que encienden las alarmas antes del verano",
+    "resumen": "Con cifras preliminares de nueve meses del año, la Agencia Nacional de Seguridad Vial publicó su informe de siniestros fatales en el país con algunos valores sorprendentes y una baja de fallecimientos del 8,5%",
+    "link": "https://www.infobae.com/economia/2026/12/09/radiografia-de-los-accidentes-de-transito-en-la-argentina-los-datos-que-encienden-las-alarmas-antes-del-verano/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Fue al local insignia de una reconocida cadena premium de Zona Norte y pidió un almuerzo para 5 personas: el ticket que compartió",
+    "resumen": "Una reseña reciente permite observar la vigencia de Kansas en Acassuso, su propuesta gastronómica y el contexto que atraviesa a los restaurantes del Área Metropolitana de Buenos Aires",
+    "link": "https://www.infobae.com/economia/2026/12/09/fue-al-local-insignia-de-una-reconocida-cadena-premium-de-zona-norte-y-pidio-un-almuerzo-para-5-personas-el-ticket-que-compartio/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Argentina y Brasil producían la misma cantidad de granos hace 20 años, pero hoy el país vecino casi triplica su volumen: qué explica la brecha",
+    "resumen": "El economista Iván Ordóñez analizó las diferencias entre los modelos agropecuarios de ambos países y señaló el impacto de las retenciones, el cepo y las restricciones a las exportaciones",
+    "link": "https://www.infobae.com/economia/2026/12/09/argentina-y-brasil-producian-la-misma-cantidad-de-granos-hace-20-anos-pero-hoy-el-pais-vecino-casi-triplica-su-volumen-que-explica-la-brecha/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Milei volvió a criticar a la UCA por sus investigaciones sobre el índice de pobreza: el video que difundió",
+    "resumen": "El Presidente cuestionó nuevamente los datos publicados por el Observatorio de la Deuda Social Argentina y a su director, Agustín Salvia",
+    "link": "https://www.infobae.com/economia/2026/12/09/milei-volvio-a-criticar-a-la-uca-por-sus-investigaciones-sobre-el-indice-de-pobreza-el-video-que-difundio/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El Gobierno reglamentó una medida en favor de las pymes que Caputo había anunciado ante la UIA: cómo funcionará",
+    "resumen": "Desde el próximo 11 de enero los exportadores van a poder solicitar que las devoluciones de IVA se acrediten en el sistema Malvina y con ello, pagar ciertos impuestos por importaciones. Cuáles son las condiciones y qué aprobación de ARCA se necesita",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-gobierno-reglamento-una-medida-en-favor-de-las-pymes-que-caputo-habia-anunciado-ante-la-uia-como-funcionara/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Giro en la crisis de Celulosa Argentina: la Justicia frenó la quiebra de su forestal y abrió la puerta a un salvataje",
+    "resumen": "Un grupo inversor propuso desembolsar casi USD 10 millones para poner nuevamente en marcha las operaciones de la compañía, que tiene unos 400 trabajadores sin cobrar sus salarios desde marzo",
+    "link": "https://www.infobae.com/economia/2026/12/09/giro-en-la-crisis-de-celulosa-argentina-la-justicia-freno-la-quiebra-de-su-forestal-y-abrio-la-puerta-a-un-salvataje/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Venezuela llamó a los empresarios brasileños a invertir: “Todo el mundo es bienvenido”",
+    "resumen": "El embajador Manuel Vadell encabezó un seminario en San Pablo donde destacó las reformas en hidrocarburos, electricidad y minería, y prometió condiciones favorables para el capital extranjero",
+    "link": "https://www.infobae.com/venezuela/2026/12/09/venezuela-llamo-a-los-empresarios-brasilenos-a-invertir-todo-el-mundo-es-bienvenido/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Un conocido economista se arrepintió de haber firmado la carta contra Agustín Salvia, de la UCA: \"Pensé que no era para eso\"",
+    "resumen": "Orlando Ferreres dijo que creyó estar apoyando una reunión de diálogo metodológico entre el investigador y las autoridades universitarias, no un conflicto político. También analizó la brecha entre las mediciones del Indec y el ODSA, y proyectó crecimiento e inflación a la baja...",
+    "link": "https://www.infobae.com/economia/2026/12/09/un-conocido-economista-se-arrepintio-de-haber-firmado-la-carta-contra-agustin-salvia-de-la-uca-pense-que-no-era-para-eso/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Un mercado laboral a dos velocidades: qué sectores lideran los planes de contratación para 2027 y cuáles siguen estancados",
+    "resumen": "Los planes de incorporación de trabajadores retrocedieron respecto del trimestre anterior, aunque crecieron versus el año pasado. Un relevamiento entre más de 700 empleadores reflejó fuertes contrastes entre las actividades económicas y las regiones del país",
+    "link": "https://www.infobae.com/economia/2026/12/09/un-mercado-laboral-a-dos-velocidades-que-sectores-lideran-los-planes-de-contratacion-para-2027-y-cuales-siguen-estancados/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "“Letra por letra”: cómo será el acto para cambiar el cartel del acceso al BCRA con el mandato de la entidad",
+    "resumen": "Con la presencia del Presidente y su gabinete, el Gobierno celebrará la modificación de la Carta Orgánica del Banco Central y retirará el objetivo de la reforma del kirchnerismo",
+    "link": "https://www.infobae.com/economia/2026/12/09/letra-por-letra-como-sera-el-acto-para-cambiar-el-cartel-del-acceso-al-bcra-con-el-mandato-de-la-entidad/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Nueve provincias aumentaron sus ingresos en los últimos tres años y otras 15 quedaron rezagadas: qué explica la brecha",
+    "resumen": "Mientras las provincias vinculadas al petróleo, el gas y la minería mostraron una mejor evolución, los distritos industriales registraron retrocesos en sus ingresos y niveles de empleo formal",
+    "link": "https://www.infobae.com/economia/2026/12/09/nueve-provincias-aumentaron-sus-ingresos-en-los-ultimos-tres-anos-y-otras-15-quedaron-rezagadas-que-explica-la-brecha/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Para el viceministro José Luis Daza, “es difícil encontrar un país con una macroeconomía más ordenada” que la Argentina",
+    "resumen": "El funcionario comparó el programa de estabilización fiscal de Javier Milei con experiencias aplicadas en Grecia, España, Portugal, Polonia, Bulgaria y Chile durante las últimas cinco décadas",
+    "link": "https://www.infobae.com/economia/2026/12/09/para-el-viceministro-jose-luis-daza-es-dificil-encontrar-un-pais-con-una-macroeconomia-mas-ordenada-que-la-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Proveedores no financieros de crédito: el BCRA elevó el piso de inscripción y refuerza los controles sobre quienes prestan",
+    "resumen": "La Comunicación A 8513 actualiza un parámetro vigente desde 2020 y exige el registro a firmas con financiaciones superiores a unos $15.500 millones, según su último balance anual presentado ante el organismo",
+    "link": "https://www.infobae.com/opinion/2026/12/09/proveedores-no-financieros-de-credito-el-bcra-elevo-el-piso-de-inscripcion-y-refuerza-los-controles-sobre-quienes-prestan/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El Gobierno llamó a licitación para renovar la Terminal de Retiro: qué condiciones se fijarán para la nueva concesión",
+    "resumen": "El proyecto contempla la remodelación integral de las instalaciones, la ampliación de la superficie y la incorporación de nuevos servicios",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-gobierno-llamo-a-licitacion-para-renovar-la-terminal-de-retiro-que-condiciones-se-fijaran-para-la-nueva-concesion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El Gobierno promulgó la reforma de la Carta Orgánica del BCRA: que cambia en las reservas y el financiamiento al Tesoro",
+    "resumen": "Tras su aprobación en el Congreso, la Ley N° 27.833 fortalecerá las restricciones sobre el sector público e incorporará exigencias contables y auditorías externas. Además, modificará las reglas para designar o remover a las autoridades",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-banco-central-que-cambiara-en-las-reservas-y-el-financiamiento/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Bienes Personales 2026: qué hacer con los dólares antes de fin de año para pagar menos impuestos",
+    "resumen": "El patrimonio declarado al 31 de diciembre define el monto imponible. Qué bienes tributan, cuáles quedan exceptuados y por qué no siempre conviene hacer los habituales cambios en los últimos días de diciembre",
+    "link": "https://www.infobae.com/economia/2026/12/09/bienes-personales-2026-que-hacer-con-los-dolares-antes-de-fin-de-ano-para-pagar-menos-impuestos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "De cuánto es la Tarjeta Alimentar de ANSES en diciembre 2026",
+    "resumen": "Los beneficiarios recibirán el monto total en la fecha definida por la terminación del DNI y el tipo de asignación, siempre que conserven el derecho vigente y los datos registrados correctamente",
+    "link": "https://www.infobae.com/economia/2026/12/09/de-cuanto-es-la-tarjeta-alimentar-de-anses-en-diciembre-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "ANSES: cuándo cobro en diciembre 2026 si mi DNI termina en 8",
+    "resumen": "El cronograma oficial fija las fechas según el último dígito del documento para jubilaciones, pensiones y asignaciones",
+    "link": "https://www.infobae.com/economia/2026/12/09/anses-cuando-cobro-en-diciembre-2026-si-mi-dni-termina-en-8/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El Gobierno busca ponerle un techo al riesgo país para que no contagie al dólar durante 2027",
+    "resumen": "Javier Milei planteó como “hipótesis” la posibilidad de recomprar bonos para frenar la caída de las cotizaciones. La preocupación pasa, en realidad, por el comportamiento del mercado cambiario",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-gobierno-busca-ponerle-un-techo-al-riesgo-pais-para-que-no-contagie-al-dolar-durante-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "El anuncio de recompra de deuda ató el escenario externo y el interno",
+    "resumen": "Una operación exitosa podría aumentar las chances de reelección de Javier Milei. El riesgo país puede seguir bajando",
+    "link": "https://www.infobae.com/economia/2026/12/09/el-anuncio-de-recompra-de-deuda-ato-el-escenario-externo-y-el-interno/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "En qué invertir el aguinaldo para proteger los ahorros, ganarle a la inflación y generar ganancias",
+    "resumen": "Aunque muchos trabajadores esperan el ingreso extra para pagar deudas, muchos otros buscan opciones para generar rendimientos. Qué recomiendan los expertos",
+    "link": "https://www.infobae.com/economia/2026/12/09/en-que-invertir-el-aguinaldo-para-proteger-los-ahorros-ganarle-a-la-inflacion-y-generar-ganancias/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "A poco del cierre de año: cómo terminan las ventas de autos 0 Km en 2026, quiénes son los ganadores y quienes los perdedores",
+    "resumen": "La suba de las ventas de noviembre permite imaginar un nivel de patentamientos mejor al esperado durante los últimos meses. Quedan algunas batallas por librar entre las marcas del Top 10",
+    "link": "https://www.infobae.com/economia/2026/12/09/a-poco-del-cierre-de-ano-como-terminan-las-ventas-de-autos-0-km-en-2026-quienes-son-los-ganadores-y-quienes-los-perdedores/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Supermiércoles de tasas: la Reserva Federal de EEUU y el Banco Central de Brasil darán hoy señales clave para la Argentina",
+    "resumen": "El mercado prevé un alza de 25 puntos básicos en Estados Unidos y una pausa de la Selic en 13,75%. Las definiciones pueden incidir sobre el tipo de cambio local, ante un escenario externo más exigente",
+    "link": "https://www.infobae.com/economia/2026/12/09/supermiercoles-de-tasas-la-reserva-federal-de-eeuu-y-el-banco-central-de-brasil-daran-hoy-senales-clave-para-la-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Anses apura los pagos de diciembre para que lleguen antes de las fiestas: cuándo se cobran haberes y aguinaldos",
+    "resumen": "El cronograma cierra una semana antes de lo habitual y termina antes de Navidad. Cuánto cobra cada beneficiario y cómo se calcula el SAC",
+    "link": "https://www.infobae.com/economia/2026/12/09/anses-apura-los-pagos-de-diciembre-para-que-lleguen-antes-de-las-fiestas-cuando-se-cobran-haberes-y-aguinaldos/",
     "fuente": "infobae"
   },
   {
     "fecha": "2026-12-08",
-    "titulo": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
-    "resumen": "Con el mercado local cerrado por el feriado, los bonos soberanos operan en el exterior con sustanciales subas. Los ADR de empresas argentinas, mientras tanto, muestran mayoría de bajas en Wall Street",
-    "link": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/",
+    "titulo": "Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país",
+    "resumen": "Milei planteó la posibilidad de rescatar bonos si siguen cayendo. Los cálculos de mercado muestran que una operación selectiva podría aliviar vencimientos, aunque su efecto depende del financiamiento y de la respuesta de los inversores",
+    "link": "https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/",
     "fuente": "infobae"
   },
   {
