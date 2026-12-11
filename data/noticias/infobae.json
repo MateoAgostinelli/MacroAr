@@ -1,5 +1,236 @@
 [
   {
+    "fecha": "2026-12-10",
+    "titulo": "El desafío de conseguir trabajo después de los 45: claves para superar los prejuicios y volver al mercado laboral",
+    "resumen": "La especialista Sofi Jobs analizó las barreras que enfrentan los trabajadores mayores de 45 años y destacó el valor de su experiencia, la capacitación y la adaptación a las nuevas herramientas para volver a insertarse en el mercado laboral",
+    "link": "https://www.infobae.com/economia/2026/11/17/el-desafio-de-conseguir-trabajo-despues-de-los-45-claves-para-superar-los-prejuicios-y-volver-al-mercado-laboral/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Pampa Energía construirá un data center para IA en la Patagonia: la inversión rondaría los USD 10.000 millones",
+    "resumen": "El grupo de Marcelo Mindlin y el fondo de inversión Kaszek, argetino y uno de los más importantes de la región en tecnología, levantarán un complejo de procesamiento de datos en el sur del país. Podrían tener financiamiento parcial de entidades de Estados Unidos",
+    "link": "https://www.infobae.com/economia/2026/12/10/pampa-energia-construira-un-data-center-para-ia-en-la-patagonia-la-inversion-rondaria-los-usd-10000-millones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Jornada financiera: el riesgo país volvió a subir y las acciones argentinas resistieron el desplome de Wall Street",
+    "resumen": "Los bonos perdieron impulso, los papeles bancarios sostuvieron al panel líder y el tipo de cambio oficial volvió a marcar un récord nominal. El Merval avanzó en pesos, aunque retrocedió en su medición en dólares, en un contexto externo adverso",
+    "link": "https://www.infobae.com/economia/2026/12/10/jornada-financiera-el-riesgo-pais-volvio-a-subir-y-las-acciones-argentinas-resistieron-el-desplome-de-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El Gobierno aceleró la licitación de fondos de Anses para impulsar el crédito hipotecario: quiénes pueden acceder",
+    "resumen": "Con más fondos del Anses, 12 bancos se quedaron con los $250.000 millones. El ministro de Economía, Luis Caputo, aseguró que fue un éxito y destacó que ya se entraron más de 850.000 millones de pesos",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-gobierno-acelero-la-licitacion-de-fondos-de-anses-para-impulsar-el-credito-hipotecario-quienes-pueden-acceder/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires",
+    "resumen": "El informe oficial de Idecba actualizó los umbrales de pobreza, indigencia y sectores acomodados para los hogares porteños según su composición y situación habitacional",
+    "link": "https://www.infobae.com/economia/2026/12/10/cuanto-hay-que-ganar-para-ser-de-clase-media-en-la-ciudad-de-buenos-aires/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El dólar subió por cuarto día consecutivo: qué espera el mercado para los primeros meses de 2027",
+    "resumen": "El tipo de cambio mayorista avanzó a $1.628 mientras que el billete se negoció a $1.655 en el Banco Nación. Las proyecciones de las consultoras para el año que viene",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-dolar-subio-por-cuarto-dia-consecutivo-que-espera-el-mercado-para-los-primeros-meses-de-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El mercado inmobiliario muestra un cambio de tendencia: crecen las búsquedas para comprar y cae el interés por alquilar",
+    "resumen": "La demanda de propiedades en venta alcanzó en octubre el 48% del total, nueve puntos porcentuales por encima de enero y su máximo histórico",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-mercado-inmobiliario-muestra-un-cambio-de-tendencia-crecen-las-busquedas-para-comprar-y-cae-el-interes-por-alquilar/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Sube la Bolsa porteña pese a la fuerte caída de Wall Street y el riesgo país se mantiene estable",
+    "resumen": "Las acciones argentinas avanzan a contramano de los índices estadounidenses, mientras el peso vuelve a ceder, el Banco Central compra divisas y el mercado sigue de cerca una licitación del Tesoro",
+    "link": "https://www.infobae.com/economia/2026/12/10/sube-la-bolsa-portena-pese-a-la-fuerte-caida-de-wall-street-y-el-riesgo-pais-se-mantiene-estable/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "La debacle de Plus Ultra, la aerolínea que dejó de volar a Buenos Aires 6 meses después de su lanzamiento: 25.000 pasajeros afectados",
+    "resumen": "La empresa española suspendió la ruta Buenos Aires-Madrid en noviembre en medio de pérdidas millonarias y un desborde en sus costos de combustible",
+    "link": "https://www.infobae.com/economia/2026/12/10/la-debacle-de-plus-ultra-la-aerolinea-que-dejo-de-volar-a-buenos-aires-6-meses-despues-de-su-lanzamiento-25000-pasajeros-afectados/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El crédito gana terreno en un mercado automotor en caída: casi seis de cada diez 0 km se compran con financiación",
+    "resumen": "El mercado automotor anotó 31.624 contratos prendarios en noviembre, lo que implicó caída de 14,1% respecto de octubre, pero crecimiento del 38,4% versus el mismo mes del año pasado",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-credito-gana-terreno-en-un-mercado-automotor-en-caida-casi-seis-de-cada-diez-autos-0-km-se-compran-con-financiacion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Profertil presentó al RIGI su plan de expansión: invertirá USD 1.800 millones para duplicar su producción de urea",
+    "resumen": "La empresa controlada por Adecoagro busca elevar la producción en Bahía Blanca de 1,3 a 2,8 millones de toneladas anuales, con gas de Vaca Muerta como materia prima y Brasil como principal destino exportador",
+    "link": "https://www.infobae.com/economia/2026/12/10/profertil-presento-al-rigi-su-plan-de-expansion-invertira-usd-1800-millones-para-duplicar-su-produccion-de-urea/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El FMI reiteró su apoyo al plan de ajuste económico, pero insistió con la necesidad de “impulsar el empleo y el crecimiento”",
+    "resumen": "El directorio del Fondo se reunirá la semana próximo para aprobar la tercera revisión del programa con la Argentina, y autorizará un desembolso de 900 millones de dólares que fortalecerán las reservas del Banco Central",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-fmi-reitero-su-apoyo-al-plan-de-ajuste-economico-pero-insistio-con-la-necesidad-de-impulsar-el-empleo-y-el-crecimiento/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Cuánto cuesta cargar nafta en Brasil: los precios del verano y la comparación con Argentina",
+    "resumen": "Los valores de Numbeo y Global Petrol Prices permiten estimar el gasto por litro y el costo de llenar los tanques del auto y la pickup más vendidos en ambos países",
+    "link": "https://www.infobae.com/economia/2026/12/10/cuanto-cuesta-cargar-nafta-en-brasil-los-precios-del-verano-y-la-comparacion-con-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Cuál es el salario mínimo en diciembre 2026 y cuánto aumentó en el último año",
+    "resumen": "La actualización fue dispuesta por el Gobierno mediante un esquema de subas escalonadas que también establece los valores que regirán durante los primeros meses de 2027",
+    "link": "https://www.infobae.com/economia/2026/12/10/cual-es-el-salario-minimo-en-diciembre-2026-y-cuanto-aumento-en-el-ultimo-ano/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Marina Dal Poggetto: “El programa económico depende de que Milei gane la elección”",
+    "resumen": "La economista advirtió que la falta de acceso al crédito y las dificultades para refinanciar los vencimientos de deuda dejan al Gobierno con un horizonte financiero más acotado",
+    "link": "https://www.infobae.com/economia/2026/12/10/marina-dal-poggetto-el-programa-economico-depende-de-que-milei-gane-la-eleccion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El otro gran negocio de Vaca Muerta: USD 32.500 millones en insumos y una advertencia de la industria sobre el peligro de China",
+    "resumen": "Durante el seminario ProPymes, directivos del Grupo Techint plantearon que la expansión petrolera y minera necesita una industria local que la abastezca",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-otro-gran-negocio-de-vaca-muerta-usd-32500-millones-en-insumos-y-una-advertencia-de-la-industria-sobre-el-peligro-de-china/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años",
+    "resumen": "Un estudio de Cippec y Accenture estimó que la tecnología podría liberar el equivalente al trabajo de 1,6 millones de personas hacia 2036. Los perfiles administrativos serían los más afectados, mientras que crecería la necesidad de profesionales y trabajadores de oficios",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-empleo-en-la-era-de-la-inteligencia-artificial-que-trabajadores-podrian-sobrar-y-cuales-faltaran-en-la-argentina-en-diez-anos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El déficit habitacional en Argentina: 4,3 millones de hogares necesitan refacciones para mejorar sus viviendas",
+    "resumen": "La cifra representa el 29,5% de los hogares urbanos e incluye viviendas con filtraciones, materiales deteriorados, baños incompletos y problemas de hacinamiento",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-deficit-habitacional-en-argentina-43-millones-de-hogares-necesitan-refacciones-para-mejorar-sus-viviendas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "La inflación en la Ciudad de Buenos Aires fue de 1,6% en noviembre y acumuló un 31,5% en los últimos doce meses",
+    "resumen": "El índice porteño desaceleró frente al 1,9% de octubre. Expensas, transporte, salud, servicio doméstico y restaurantes explicaron la mayor parte de la suba mensual",
+    "link": "https://www.infobae.com/economia/2026/12/10/la-inflacion-en-la-ciudad-de-buenos-aires-fue-de-16-en-noviembre-y-acumulo-un-315-en-los-ultimos-doce-meses/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "“Trump y el gobierno de EEUU respaldan el rumbo de este gobierno argentino, no otro”, dijo el embajador Peter Lamelas",
+    "resumen": "El diplomático estadounidense reafirmó el apoyo de Washington al gobierno de Milei y defendió la integración de las pymes argentinas en la cadena de valor de las inversiones estadounidenses en energía y minería. Fue duro con la “competencia desleal” por parte de China y el imp...",
+    "link": "https://www.infobae.com/economia/2026/12/10/trump-y-el-gobierno-de-eeuu-respaldan-el-rumbo-de-este-gobierno-argentino-no-otro-dijo-el-embajador-peter-lamelas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "“No está funcionando nada”: el video viral de la emprendedora que contó entre lágrimas por qué tuvo que cerrar su negocio",
+    "resumen": "La dueña de un local de ropa en Mar del Plata anunció el cierre de su comercio tras meses de intentar sostenerlo en medio de la caída del consumo. “Es muy triste todo lo que está pasando”, dijo",
+    "link": "https://www.infobae.com/economia/2026/12/10/no-esta-funcionando-nada-el-video-viral-de-la-emprendedora-que-conto-entre-lagrimas-por-que-tuvo-que-cerrar-su-negocio/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Se cumplen tres años desde la asunción de Milei: las 10 variables clave que muestran cómo cambió el mapa económico del país",
+    "resumen": "Los avances fiscales y financieros convivieron con una recuperación económica irregular y deterioros en el mercado laboral formal. Cómo evolucionaron la inflación, el dólar, las cuentas públicas, la actividad, la pobreza, los salarios, el comercio exterior y el riesgo país",
+    "link": "https://www.infobae.com/economia/2026/12/10/se-cumplen-tres-anos-desde-la-asuncion-de-milei-las-10-variables-clave-que-muestran-como-cambio-el-mapa-economico-del-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Compras con tarjeta en el exterior: cómo es el trámite para pedir a ARCA la devolución del 30% retenido",
+    "resumen": "El recargo que figura en el resumen mensual no es un impuesto definitivo para quienes no tributan Ganancias ni Bienes Personales. Quiénes pueden reclamarlo, qué documentación hay que tener a mano y a partir de cuándo puede hacerse",
+    "link": "https://www.infobae.com/economia/2026/12/10/compras-con-tarjeta-en-el-exterior-como-es-el-tramite-para-pedir-a-arca-la-devolucion-del-30-retenido/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "La economía de la estafa: un mecanismo de engaño que prolifera ante la lentitud judicial y la ausencia de riesgo de sanción",
+    "resumen": "La baja expectativa de sanción permite la repetición de maniobras, suma damnificados y agrava los perjuicios económicos y sociales, mientras las actuaciones no registran avances significativos",
+    "link": "https://www.infobae.com/opinion/2026/12/10/la-economia-de-la-estafa-un-mecanismo-de-engano-que-prolifera-ante-la-lentitud-judicial-y-la-ausencia-de-riesgo-de-sancion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El mayor legado de Vicuña puede no ser el cobre",
+    "resumen": "El proyecto prevé producir cobre durante décadas y abre una fase medida también por exportaciones y empleo, mientras la definición de su red de contratistas puede ampliar el impacto productivo provincial",
+    "link": "https://www.infobae.com/opinion/2026/12/10/el-mayor-legado-de-vicuna-puede-no-ser-el-cobre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "No se venderán combustibles en Navidad y Año Nuevo: en qué horario estarán cerradas las estaciones de servicio",
+    "resumen": "Solo se mantendrán guardias para atender a vehículos de emergencia. Qué recomendaron desde el sector ante el mayor movimiento turístico",
+    "link": "https://www.infobae.com/economia/2026/12/10/no-se-venderan-combustibles-en-navidad-y-ano-nuevo-en-que-horario-estaran-cerradas-las-estaciones-de-servicio/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "ANSES: cuándo cobro en diciembre 2026 si mi DNI termina en 9",
+    "resumen": "La actualización mensual se complementa este mes con un bono extraordinario y medio aguinaldo",
+    "link": "https://www.infobae.com/economia/2026/12/10/anses-cuando-cobro-en-diciembre-2026-si-mi-dni-termina-en-9/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "ANSES: quiénes cobran hoy, jueves 10 de diciembre de 2026",
+    "resumen": "Jubilados con haberes mínimos, titulares de Pensiones No Contributivas y beneficiarias de la Asignación por Embarazo reciben sus pagos según la terminación del DNI",
+    "link": "https://www.infobae.com/economia/2026/12/10/anses-quienes-cobran-hoy-jueves-10-de-diciembre-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El cartel que bajó Milei: el nuevo mandato único del BCRA, el candado a la emisión y un mensaje en clave electoral",
+    "resumen": "El Presidente celebró la promulgación de la nueva Carta Orgánica del Central. Habló en la puerta de la entidad y reafirmó el objetivo de “erradicar la inflación”",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-cartel-que-bajo-milei-el-nuevo-mandato-unico-del-bcra-el-candado-a-la-emision-y-un-mensaje-en-clave-electoral/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El Gobierno enfrenta la última licitación de deuda del año por más de $14 billones: qué le ofrece al mercado",
+    "resumen": "Ocho instrumentos en pesos, con tres emisiones nuevas, buscan refinanciar los pagos del viernes que viene. Cuatro vencen antes de las elecciones y solo dos se extiendan a 2028 y 2029",
+    "link": "https://www.infobae.com/economia/2026/12/10/el-gobierno-enfrenta-la-ultima-licitacion-de-deuda-del-ano-por-mas-de-14-billones-que-le-ofrece-al-mercado/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Solo tres de cada diez autos 0 km que se venden en la Argentina son nacionales: cómo quedó el mapa por marcas",
+    "resumen": "Entre enero y noviembre de 2026 se patentaron 153.577 vehículos de producción local. El reparto entre modelos nacionales e importados varía según cada marca, pero varias tienen casi la mitad de sus ventas de industria nacional",
+    "link": "https://www.infobae.com/economia/2026/12/10/solo-tres-de-cada-diez-autos-0-km-que-se-venden-en-la-argentina-son-nacionales-como-quedo-el-mapa-por-marcas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Por el boom del petróleo y el litio, la minería marcó un nuevo récord en octubre y nueve meses consecutivos de crecimiento",
+    "resumen": "El índice de producción minero alcanzó en octubre el nivel más alto desde que se mide la serie. El crudo, por la producción no convencional en Vaca Muerta, y el litio impulsaron el crecimiento",
+    "link": "https://www.infobae.com/economia/2026/12/10/por-el-boom-del-petroleo-y-el-litio-la-mineria-marco-un-nuevo-record-en-octubre-y-nueve-meses-consecutivos-de-crecimiento/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Más tasa, menos euforia en la IA: por qué los bonos argentinos resistieron a la decisión de la Reserva Federal",
+    "resumen": "El endurecimiento monetario en Estados Unidos elevó la tensión sobre las empresas tecnológicas endeudadas y reavivó las dudas sobre la inflación. El riesgo país avanzó a 911 puntos y el dólar mostró pocos cambios",
+    "link": "https://www.infobae.com/economia/2026/12/10/mas-tasa-menos-euforia-en-la-ia-por-que-los-bonos-argentinos-resistieron-a-la-decision-de-la-reserva-federal/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-12-09",
     "titulo": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
     "resumen": "Con el mercado local cerrado por el feriado, los bonos soberanos operan en el exterior con sustanciales subas. Los ADR de empresas argentinas, revierten bajas iniciales y ahora muestran mayoría de alzas",
@@ -4925,13 +5156,6 @@
     "titulo": "Los datos de pobreza en Argentina: el Gobierno ratificó que los datos del Indec son la única referencia para medirla",
     "resumen": "El Ejecutivo fijó su posición sobre la evolución del indicador luego de que la universidad advirtiera que la mejora de la pobreza habría sido sobreestimada",
     "link": "https://www.infobae.com/economia/2026/11/17/los-datos-de-pobreza-en-argentina-el-gobierno-ratifico-que-los-datos-del-indec-son-la-unica-referencia-para-medirla/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-11-17",
-    "titulo": "El desafío de conseguir trabajo después de los 45: claves para superar los prejuicios y volver al mercado laboral",
-    "resumen": "La especialista Sofi Jobs analizó las barreras que enfrentan los trabajadores mayores de 45 años y destacó el valor de su experiencia, la capacitación y la adaptación a las nuevas herramientas para volver a insertarse en el mercado laboral",
-    "link": "https://www.infobae.com/economia/2026/11/17/el-desafio-de-conseguir-trabajo-despues-de-los-45-claves-para-superar-los-prejuicios-y-volver-al-mercado-laboral/",
     "fuente": "infobae"
   },
   {

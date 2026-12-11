@@ -1,5 +1,47 @@
 [
   {
+    "fecha": "2026-12-11",
+    "titulo": "Menos inflación en CABA",
+    "resumen": "Los servicios regulados siguen traccionando los precios",
+    "link": "https://www.pagina12.com.ar/2026/12/11/menos-inflacion-en-caba/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "Promesa de acuerdo del FMI para otro desembolso",
+    "resumen": "La próxima semana será analizado por el Directorio",
+    "link": "https://www.pagina12.com.ar/2026/12/10/promesa-de-acuerdo-del-fmi-para-otro-desembolso/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "Crisis de endeudamiento",
+    "resumen": "Efectivo Sí pidió su baja del sistema financiero",
+    "link": "https://www.pagina12.com.ar/2026/12/10/crisis-de-endeudamiento/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "La UCA confirmó a Salvia y le respondió fuerte a Milei",
+    "resumen": "Fracasó el intento oficial para que la Iglesia despida a quien elabora el índice de pobreza",
+    "link": "https://www.pagina12.com.ar/2026/12/11/la-uca-confirmo-a-salvia-y-le-respondio-fuerte-a-milei/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "Ajuste en el INTA",
+    "resumen": "Liquidación de inmuebles",
+    "link": "https://www.pagina12.com.ar/2026/12/10/ajuste-en-el-inta/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "Leve alza del dólar y del riesgo país",
+    "resumen": "El dólar mayorista cotizó en 1628 pesos",
+    "link": "https://www.pagina12.com.ar/2026/12/10/leve-alza-del-dolar-y-del-riesgo-pais/",
+    "fuente": "pagina12"
+  },
+  {
     "fecha": "2026-12-10",
     "titulo": "En vez de cerrar el Banco Central, bajó un cartel",
     "resumen": "Milei repite el esquema de la reforma financiera de la dictadura militar",
@@ -14,6 +56,62 @@
     "fuente": "pagina12"
   },
   {
+    "fecha": "2026-12-10",
+    "titulo": "El FMI contra la recompra de deuda",
+    "resumen": "Ante una eventual maniobra, el organismo insistió con acumular reservas",
+    "link": "https://www.pagina12.com.ar/2026/12/09/el-fmi-contra-la-recompra-de-deuda/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "EE. UU. subió la tasa",
+    "resumen": "Entre el 4 y 4,25",
+    "link": "https://www.pagina12.com.ar/2026/12/09/ee-uu-subio-la-tasa/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "La economía real, en penumbras",
+    "resumen": "Según Indec, la industria cayó 2,7 y la construcción 3,2",
+    "link": "https://www.pagina12.com.ar/2026/12/09/la-economia-real-en-penumbras/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Consecuencias de la concentración",
+    "resumen": "Manifiesto de París contra la oligarquía internacional",
+    "link": "https://www.pagina12.com.ar/2026/12/09/consecuencias-de-la-concentracion/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Los socios del silencio",
+    "resumen": "Ni una palabra del Círculo Rojo ante los ataques de Milei a la UCA",
+    "link": "https://www.pagina12.com.ar/2026/12/10/los-socios-del-silencio/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "El FMI respaldó el ajuste de Milei, pero advirtió por la caída de la actividad económica",
+    "resumen": "De cara a la tercera revisión del programa",
+    "link": "https://www.pagina12.com.ar/2026/12/10/el-fmi-respaldo-el-ajuste-de-milei-pero-advirtio-por-la-caida-de-la-actividad-economica/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "La inflación en CABA fue del 1,6% en noviembre: los rubros con mayores aumentos",
+    "resumen": "Tuvo una variación interanual del 31,5%",
+    "link": "https://www.pagina12.com.ar/2026/12/10/la-inflacion-en-caba-fue-del-16-en-noviembre-los-rubros-con-mayores-aumentos/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el martes 10 de diciembre de 2026",
+    "resumen": "La cotización del dólar para la compra y para la venta",
+    "link": "https://www.pagina12.com.ar/2026/12/10/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-martes-10-de-diciembre-de-2026/",
+    "fuente": "pagina12"
+  },
+  {
     "fecha": "2026-12-09",
     "titulo": "Más turistas, menos gastos",
     "resumen": "El finde largo mostró el ajuste de las familias",
@@ -25,34 +123,6 @@
     "titulo": "Motosierra a los ingresos y a la industria",
     "resumen": "De las promesas a las excusas: tres años de la gestión económica de Milei",
     "link": "https://www.pagina12.com.ar/2026/12/08/motosierra-a-los-ingresos-y-a-la-industria/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "El FMI contra la recompra de deuda",
-    "resumen": "Ante una eventual maniobra, el organismo insistió con acumular reservas",
-    "link": "https://www.pagina12.com.ar/2026/12/09/el-fmi-contra-la-recompra-de-deuda/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "EE. UU. subió la tasa",
-    "resumen": "Entre el 4 y 4,25",
-    "link": "https://www.pagina12.com.ar/2026/12/09/ee-uu-subio-la-tasa/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "La economía real, en penumbras",
-    "resumen": "Según Indec, la industria cayó 2,7 y la construcción 3,2",
-    "link": "https://www.pagina12.com.ar/2026/12/09/la-economia-real-en-penumbras/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "Consecuencias de la concentración",
-    "resumen": "Manifiesto de París contra la oligarquía internacional",
-    "link": "https://www.pagina12.com.ar/2026/12/09/consecuencias-de-la-concentracion/",
     "fuente": "pagina12"
   },
   {
