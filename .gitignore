@@ -3,3 +3,7 @@
 secrets.toml
 __pycache__/
 .gstack/
+
+# Pruebas locales de informes (no se usan en el sitio). Los archivos de
+# informes/ que ya estaban en git (README.md, editor.html, editor.js) siguen trackeados.
+informes/

@@ -92,6 +92,10 @@ Recorre `SERIES`, consulta la fuente real de cada indicador y falla (código 1) 
 - Por defecto se carga el historial completo; las series de mercado se acotan a su ventana con `ventana: true`.
 - Como los robots commitean seguido en `data/`, hacer `git pull --ff-only` antes de trabajar.
 
+## Pendientes
+
+`TODOS.md` tiene los pendientes del sitio con su contexto. **Leerlo al empezar una sesión**, sobre todo desde el celular o en la nube, que no tienen la memoria local.
+
 ## Agregar un nuevo indicador
 
 1. Agregarlo al array `SERIES` en `app.js` con su `fuente` correspondiente.
