@@ -1,16 +1,79 @@
 [
   {
-    "fecha": "2026-12-16",
-    "titulo": "Diálogos de Wall Street: el mercado no pudo zafar de la desconfianza de la Fed por el boom de la IA",
-    "resumen": "La Bolsa intentó zafar de la corrección, pero no pudo. Ya no es culpa de los bond vigilantes, sino del celo de la Fed (y de la profunda desconfianza que rodea al boom de la IA y que no termina de aclararse). ¿Qué cabe esperar, Gekko?",
-    "link": "https://www.ambito.com/economia/dialogos-wall-street-el-mercado-no-pudo-zafar-la-desconfianza-la-fed-el-boom-la-ia-n6356283",
+    "fecha": "2026-12-17",
+    "titulo": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
+    "resumen": "Las principales entidades financieras lanzaron paquetes especiales para diciembre con reintegros, compras sin tope y financiación en hasta 24 cuotas sin interés.",
+    "link": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Luis Caputo informó que en noviembre hubo un superávit fiscal primario de $2 billones",
+    "resumen": "En los primeros 11 meses del año el Sector Público Nacional (SPN) acumula un superavit del 1,5% en línea con las metas acordadas con el FMI. No obstante diciembre es un mes estacionalmente deficitiario.",
+    "link": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "La inflación se desaceleró en todo el país: qué provincias quedaron por encima del IPC nacional",
+    "resumen": "Detrás del bajo número hay diferencias fuertes entre rubros. Mientras los alimentos casi no se movieron, los servicios de la vivienda y la salud treparon con fuerza.",
+    "link": "https://www.ambito.com/economia/la-inflacion-se-desacelero-todo-el-pais-que-provincias-quedaron-encima-del-ipc-nacional-n6356998",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "El precio del asado rompe una tendencia de casi 10 años: por qué no se esperan fuertes subas durante las fiestas",
+    "resumen": "Un relevamiento de Ámbito sobre datos del INDEC muestra que el corte aumentó más que la inflación en todos los diciembres desde 2018. Sin embargo, este año se configura un escenario atípico.",
+    "link": "https://www.ambito.com/economia/el-precio-del-asado-rompe-una-tendencia-casi-10-anos-que-no-se-esperan-fuertes-subas-las-fiestas-n6356881",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Concluye la privatización de Aysa: el Tesoro recibe u$s340 millones y los usará para pagar vencimientos de deuda",
+    "resumen": "El Estado se retira de la compañía que presta el servicio en la Ciudad y 26 distritos del conurbano. El grupo ganador deberá cumplir metas de cobertura y un plan de obras hasta 2031.",
+    "link": "https://www.ambito.com/economia/concluye-la-privatizacion-aysa-el-tesoro-recibe-us340-millones-y-los-usara-pagar-vencimientos-deuda-n6356962",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Los precios de los medicamentos duplicaron a la inflación en noviembre y los de venta libre saltaron 3,3%",
+    "resumen": "Los medicamentos tuvieron 3% de aumento en promedio y mayores incrementos los de venta libre, según el SAFYB. Las críticas al \"esquema cerrado\" del gobierno y al papel de los laboratorios nacionales en el financiamiento político, en la nota.",
+    "link": "https://www.ambito.com/economia/los-precios-los-medicamentos-duplicaron-la-inflacion-noviembre-y-los-venta-libre-saltaron-33-n6356928",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "La UE firma un acuerdo comercial con India para bajar aranceles y duplicar el intercambio bilateral",
+    "resumen": "La presidenta de la Comisión Europea señaló que es \"la madre de todos los acuerdos\". Se busca reforzar el intercambio bilateral e incluye áreas como investigación, innovación, clima y defensa marítima.",
+    "link": "https://www.ambito.com/economia/la-ue-firma-un-acuerdo-comercial-india-bajar-aranceles-y-duplicar-el-intercambio-bilateral-n6356878",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Cena de Navidad 2026: cuánto cuesta para un trabajador informal y qué porción del sueldo se lleva",
+    "resumen": "Un informe relevó tres canastas festivas y cruzó sus valores con remuneraciones no registradas para medir el impacto real sobre los hogares.",
+    "link": "https://www.ambito.com/economia/cena-navidad-2026-cuanto-cuesta-un-trabajador-informal-y-que-porcion-del-sueldo-se-lleva-n6356398",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "La CNV cambió las reglas de los fideicomisos financieros: qué se modifica para los inversores en el mercado de capitales",
+    "resumen": "Amplía la autorización automática para proyectos productivos y permite suscribir títulos mediante canje. Rige desde este viernes.",
+    "link": "https://www.ambito.com/economia/la-cnv-cambio-las-reglas-los-fideicomisos-financieros-que-se-modifica-los-inversores-el-mercado-capitales-n6356799",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Oro: los inversores retiraron u$s1.600 millones de los ETF y pusieron fin a cuatro meses de compras",
+    "resumen": "Los inversores de EEUU y de Europa lideraron los retiros de los fondos ETF globales de oro físico el mes pasado. De todos modos, el balance del año sigue siendo muy positivo.",
+    "link": "https://www.ambito.com/economia/oro-salidas-fondos-etf-ponen-fin-la-racha-compradora-noviembre-n6356735",
     "fuente": "ambito"
   },
   {
     "fecha": "2026-12-16",
-    "titulo": "Compras de Navidad y Año Nuevo: los bancos ofrecen hasta 35% de descuento y 24 cuotas sin interés",
-    "resumen": "Las principales entidades financieras lanzaron paquetes especiales para diciembre con reintegros, compras sin tope y financiación en hasta 24 cuotas sin interés.",
-    "link": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
+    "titulo": "Diálogos de Wall Street: el mercado no pudo zafar de la desconfianza de la Fed por el boom de la IA",
+    "resumen": "La Bolsa intentó zafar de la corrección, pero no pudo. Ya no es culpa de los bond vigilantes, sino del celo de la Fed (y de la profunda desconfianza que rodea al boom de la IA y que no termina de aclararse). ¿Qué cabe esperar, Gekko?",
+    "link": "https://www.ambito.com/economia/dialogos-wall-street-el-mercado-no-pudo-zafar-la-desconfianza-la-fed-el-boom-la-ia-n6356283",
     "fuente": "ambito"
   },
   {
@@ -85,8 +148,8 @@
   },
   {
     "fecha": "2026-12-16",
-    "titulo": "Paro bancario el 21 de diciembre: cómo será la medida de fuerza y qué servicios afectará",
-    "resumen": "La Asociación Bancaria confirmó su adhesión a la medida de fuerza de cuatro horas. En la Ciudad de Buenos Aires, las sucursales dejarán de atender al público a partir de las 13.",
+    "titulo": "La CGT suma apoyos al paro de 4 horas: además de Bancarios, se suman camioneros y sindicatos del transporte y la industria",
+    "resumen": "Se ultiman detalles para el lunes. También adhieren estatales, UOCRA, Sanidad y las regionales de la central obrera, aunque tienen bajas importantes como la UTA y los gastronómicos de Luis Barrionuevo.",
     "link": "https://www.ambito.com/economia/paro-bancario-el-21-diciembre-como-sera-la-medida-fuerza-que-afectara-la-atencion-n6356460",
     "fuente": "ambito"
   },
@@ -109,6 +172,48 @@
     "titulo": "Alerta fiscal: advierten que la rebaja de impuestos podría llevar a la Argentina al déficit en 2027",
     "resumen": "La consultora británica advierte que la debilidad de la demanda interna y el escaso margen para profundizar el ajuste del gasto público complican las cuentas nacionales. Proyecta un desequilibrio financiero del 0,6% del PBI.",
     "link": "https://www.ambito.com/economia/alerta-fiscal-advierten-que-la-rebaja-impuestos-podria-llevar-la-argentina-al-deficit-2027-n6356101",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "La UOCRA cerró nuevos aumentos salariales para diciembre, enero y febrero: cómo quedan los sueldos",
+    "resumen": "El gremio de la construcción pactó tres incrementos acumulativos con las cámaras empresariales y volverá a negociar antes de marzo de 2027.",
+    "link": "https://www.ambito.com/economia/la-uocra-cerro-nuevos-aumentos-salariales-diciembre-enero-y-febrero-como-quedan-los-sueldos-n6356762",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Plazo fijo: cuánto ganás si invertís $500.000",
+    "resumen": "Las entidades financieras compiten por los depósitos en pesos con rendimientos diferenciados según el canal elegido y el tiempo de inmovilización del capital.",
+    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-ganas-si-invertis-500000-n6356438",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Kristalina Georgieva celebró los avances de Argentina tras la revisión del FMI",
+    "resumen": "La titular del organismo destacó la estabilización y las reformas del Gobierno. El Fondo aprobó un desembolso de u$s900 millones, aunque concedió una dispensa por el incumplimiento de la meta fiscal de junio.",
+    "link": "https://www.ambito.com/economia/kristalina-georgieva-celebro-los-avances-argentina-la-revision-del-fmi-n6356761",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Cómo el Grinch le robó el consumo a los chinos",
+    "resumen": "Las restricciones oficiales sobre las celebraciones de Navidad y Halloween se extienden a los centros comerciales, bares, espectáculos y contenidos digitales. Las medidas afectan actividades que generan ingresos y profundizan las dificultades para reactivar el consumo en China.",
+    "link": "https://www.ambito.com/economia/como-el-grinch-le-robo-el-consumo-los-chinos-n6356740",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "El empleo privado formal cayó por 16° mes seguido en septiembre: en ese lapso se perdieron casi 180.000 puestos",
+    "resumen": "La crisis del empleo golpea con mayor dureza a provincias como Tierra del Fuego, Santa Cruz y La Rioja, con caídas de entre 21% y 16% desde noviembre de 2023. El FMI pidió en la última revisión que las reformas se traduzcan en crecimiento y empleo.",
+    "link": "https://www.ambito.com/economia/el-empleo-privado-formal-cayo-16-mes-seguido-septiembre-ese-lapso-se-perdieron-casi-180000-puestos-n6356624",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "El jefe del BID respaldó a Javier Milei con otros u$s6.000 millones, pero advirtió por el crecimiento: \"Todavía no llegó\"",
+    "resumen": "Ilan Goldfajn, titular del Banco Interamericano de Desarrollo, destacó las reformas del mandatario libertario. Sin embargo, reconoció que aún no tuvieron un correlato positivo en el sector que más empleo genera en el país.",
+    "link": "https://www.ambito.com/economia/el-jefe-del-bid-respaldo-javier-milei-otros-us6000-millones-pero-advirtio-el-crecimiento-todavia-no-llego-n6356708",
     "fuente": "ambito"
   },
   {
