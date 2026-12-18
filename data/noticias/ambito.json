@@ -1,5 +1,40 @@
 [
   {
+    "fecha": "2026-12-18",
+    "titulo": "Se derrumbó 17% el ingreso disponible de los hogares desde el inicio del gobierno de Javier Milei",
+    "resumen": "La aceleración de la inflación en octubre afectó severamente a jubilados, empleados públicos y trabajadores del sector privado. Si los salarios mantienen su ritmo de crecimiento, el ingreso real podría recuperarse levemente en noviembre.",
+    "link": "https://www.ambito.com/economia/se-derrumbo-17-el-ingreso-disponible-los-hogares-el-inicio-del-gobierno-javier-milei-n6357405",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "El Banco de Japón subió la tasa a su nivel más alto en 31 años y se fortalece el yen",
+    "resumen": "La moneda japonesa rebotó frente al dólar tras la medida, aunque persiste la presión por el diferencial de tasas. El banco central reafirmó su estrategia restrictiva para combatir la inflación, alineándose con las políticas de otros bancos centrales.",
+    "link": "https://www.ambito.com/economia/el-banco-japon-subio-la-tasa-su-nivel-mas-alto-31-anos-y-se-fortalece-el-yen-n6357273",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "La industria metalúrgica volvió a caer en noviembre y acumula un desplome del 4,7% en 2026",
+    "resumen": "El uso de la capacidad instalada alcanzó el 42,4%, el registro más bajo para ese mes desde 2016. En ese marco, siete rubros registraron retrocesos, mientras que energía y minería fueron los únicos con desempeños positivos.",
+    "link": "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Fijan en 8% anual la tasa para evaluar los proyectos de inversión pública nacional",
+    "resumen": "El Gobierno actualizó un parámetro que no tenía valores nuevos desde hace 25 años y subió los montos que los organismos pueden aprobar por su cuenta. Ambas medidas rigen desde el 1 de enero de 2027.",
+    "link": "https://www.ambito.com/economia/fijan-8-anual-la-tasa-evaluar-los-proyectos-inversion-publica-nacional-n6357254",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Lo que se dice en las mesas: la bendición del FMI, el guiño de Scott Bessent y las suspicacias de la city",
+    "resumen": "El tío Scott renovó el descubierto al Toto y la tía Kristalina aprobó el desembolso de 900 palos. Mientras analistas locales recortan proyecciones, el exterior sostiene estimaciones optimistas alineadas al FMI. La divergencia alimenta especulaciones sobre el futuro crecimiento...",
+    "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-la-bendicion-del-fmi-el-guino-scott-bessent-y-las-suspicacias-la-city-n6357204",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-17",
     "titulo": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
     "resumen": "Las principales entidades financieras lanzaron paquetes especiales para diciembre con reintegros, compras sin tope y financiación en hasta 24 cuotas sin interés.",
@@ -9,7 +44,7 @@
   {
     "fecha": "2026-12-17",
     "titulo": "Luis Caputo informó que en noviembre hubo un superávit fiscal primario de $2 billones",
-    "resumen": "En los primeros 11 meses del año el Sector Público Nacional (SPN) acumula un superavit del 1,5% en línea con las metas acordadas con el FMI. No obstante diciembre es un mes estacionalmente deficitiario.",
+    "resumen": "En los primeros 11 meses del año el Sector Público Nacional (SPN) acumula un superavit del 1,5% en línea con las metas acordadas con el FMI. En lo que va del año está sobrecumpliendo la meta anual con el FMI por unos $824.000 millones. Como diciembre es estacionalmente déficit...",
     "link": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012",
     "fuente": "ambito"
   },
@@ -67,6 +102,62 @@
     "titulo": "Oro: los inversores retiraron u$s1.600 millones de los ETF y pusieron fin a cuatro meses de compras",
     "resumen": "Los inversores de EEUU y de Europa lideraron los retiros de los fondos ETF globales de oro físico el mes pasado. De todos modos, el balance del año sigue siendo muy positivo.",
     "link": "https://www.ambito.com/economia/oro-salidas-fondos-etf-ponen-fin-la-racha-compradora-noviembre-n6356735",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Los precios mayoristas cayeron en noviembre, por primera vez en un año y medio",
+    "resumen": "Desde mayo de 2025 que el IPIM del INDEC no daba variaciones negativas. Entre los hidrocarburos y los productos agropecuario más que compensaron las subas de precios en artículos manufacturados.",
+    "link": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Dólar: ingresaron u$s845 millones del FMI y las reservas tocaron máximos desde 2019",
+    "resumen": "Las arcas del BCRA avanzaron a u$s51.574 millones, récord desde septiembre de 2019. El dinero del FMI fue el principal motor, aunque también influyeron cambios en las cotizaciones y una compra de u$s36 millones en el MLC.",
+    "link": "https://www.ambito.com/economia/dolar-ingresaron-us845-millones-del-fmi-y-las-reservas-tocaron-maximos-2019-n6357136",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "La canasta de crianza subió hasta 1,9% en noviembre, por encima de la inflación",
+    "resumen": "El componente de cuidado, que incluye el tiempo teórico requerido de cuidado, fue el que más aumentó, con una suba de 2,5%, según informó INDEC.",
+    "link": "https://www.ambito.com/economia/la-canasta-crianza-subio-19-noviembre-encima-la-inflacion-n6357111",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Cuenta remunerada o plazo fijo: qué conviene hacer con los pesos y cuál paga más",
+    "resumen": "Con la posibilidad de generar intereses diarios desde el celular, cada vez más argentinos dejan sus ahorros en billeteras virtuales.",
+    "link": "https://www.ambito.com/economia/cuenta-remunerada-o-plazo-fijo-que-conviene-hacer-los-pesos-y-cual-paga-mas-n6356610",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "La UNINOR agradeció la aprobación de la ley de Biocombustibles",
+    "resumen": "La entidad que reúne a los industriales de las diez provinciales del norte argentino destacó la importancia de la norma, \"aporta previsibilidad y reglas claras a un sector que agrega valor en origen, promueve el arraigo, genera empleo genuino y fortalece las economías regionales\"",
+    "link": "https://www.ambito.com/economia/la-uninor-agradecio-la-aprobacion-la-ley-biocombustibles-n6357077",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "El costo de la construcción subió 2,1% en noviembre ante un salto de los gastos generales",
+    "resumen": "El aumento se explicó por el aumento de 3,3% en los gastos generales, un 2,2% en materiales y otro 1,8% en mano de obra, según informó INDEC. En términos interanuales, el costo de construir aumentó 30,9%.",
+    "link": "https://www.ambito.com/economia/el-costo-la-construccion-subio-21-noviembre-un-salto-los-gastos-generales-n6357088",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
+    "resumen": "Así lo aseguró el ministro, luego de la ratificación del apoyo financiero por parte de Scott Bessent, secretario del Tesoro de los EEUU.",
+    "link": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Salarios de bancarios: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
+    "resumen": "Los salarios del sector bancario continúan con el incremento que acompaña la inflación. Acumulan una importante mejora en lo que va de 2026 y de cara al año próximo.",
+    "link": "https://www.ambito.com/economia/salarios-bancarios-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6357047",
     "fuente": "ambito"
   },
   {
