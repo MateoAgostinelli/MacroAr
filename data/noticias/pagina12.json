@@ -1,5 +1,40 @@
 [
   {
+    "fecha": "2026-12-19",
+    "titulo": "El drama de la desocupación",
+    "resumen": "Alcanzó al 8,3 por ciento de la población económicamente activa",
+    "link": "https://www.pagina12.com.ar/2026/12/18/el-drama-de-la-desocupacion/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Gastan ahorros o toman deuda para sobrevivir",
+    "resumen": "La mitad de los hogares no llega a fin de mes",
+    "link": "https://www.pagina12.com.ar/2026/12/19/gastan-ahorros-o-toman-deuda-para-sobrevivir/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Los morosos incobrables, bajo la alfombra",
+    "resumen": "El Banco Central omite 2,5 millones de deudores en sus registros",
+    "link": "https://www.pagina12.com.ar/2026/12/18/los-morosos-incobrables-bajo-la-alfombra/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "La metalurgia se derrite",
+    "resumen": "La industria de industrias acumuló una baja del 4,7 por ciento en el año",
+    "link": "https://www.pagina12.com.ar/2026/12/18/la-metalurgia-se-derrite/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Riesgo país en baja, bonos en alza",
+    "resumen": "Tras el respaldo financiero de EE. UU.",
+    "link": "https://www.pagina12.com.ar/2026/12/18/riesgo-pais-en-baja-bonos-en-alza/",
+    "fuente": "pagina12"
+  },
+  {
     "fecha": "2026-12-18",
     "titulo": "El Banco Central suspendió a un banco salteño con pasivos por 32.000 millones de pesos",
     "resumen": "Masventas SA, que tiene cerca de 8 mil cuentas de clientes",
@@ -46,6 +81,27 @@
     "titulo": "Repunte en acciones y bonos",
     "resumen": "El índice de riesgo país bajó a 816 puntos",
     "link": "https://www.pagina12.com.ar/2026/12/17/repunte-en-acciones-y-bonos/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Baterías del AMBA, en funcionamiento",
+    "resumen": "La central fue desarrollada por YPF Luz",
+    "link": "https://www.pagina12.com.ar/2026/12/18/baterias-del-amba-en-funcionamiento/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Superávit comercial sin industria",
+    "resumen": "Alcanzó los 3.259 millones de dólares en noviembre",
+    "link": "https://www.pagina12.com.ar/2026/12/18/superavit-comercial-sin-industria/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "El desempleo aumentó en el tercer trimestre y trepó al 8,3%: hay 1,9 millones de desocupados",
+    "resumen": "El modelo de Milei suma otro fracaso",
+    "link": "https://www.pagina12.com.ar/2026/12/18/el-desempleo-aumento-en-el-tercer-trimestre-y-trepo-al-83-hay-12-millones-de-desocupados/",
     "fuente": "pagina12"
   },
   {

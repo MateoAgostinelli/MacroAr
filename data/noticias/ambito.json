@@ -1,5 +1,19 @@
 [
   {
+    "fecha": "2026-12-19",
+    "titulo": "Crisis de 2001: el día que la city se transformó en un set de \"The Walking Dead\"",
+    "resumen": "En pocas jornadas, la fisonomía del microcentro porteño fue mutando hacia algo desconocido. Lo que vino después es ya historia.",
+    "link": "https://www.ambito.com/economia/crisis-2001-el-dia-que-la-city-se-transformo-un-set-the-walking-dead-n6357587",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Cuál es el colchón de pesos que le queda a Luis Caputo para afrontar diciembre sin incumplir la meta fiscal",
+    "resumen": "El Gobierno debe cerrar el año con un superávit primario de $16,256 billones y en los primeros once meses acumuló $17,08 billones. Sin embargo, diciembre suele ser deficitario por el aumento estacional del gasto, asociado principalmente al pago de aguinaldos.",
+    "link": "https://www.ambito.com/economia/cual-es-el-colchon-pesos-que-le-queda-luis-caputo-afrontar-diciembre-incumplir-la-meta-fiscal-n6357532",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-18",
     "titulo": "Se derrumbó 17% el ingreso disponible de los hogares desde el inicio del gobierno de Javier Milei",
     "resumen": "La aceleración de la inflación en octubre afectó severamente a jubilados, empleados públicos y trabajadores del sector privado. Si los salarios mantienen su ritmo de crecimiento, el ingreso real podría recuperarse levemente en noviembre.",
@@ -32,6 +46,55 @@
     "titulo": "Lo que se dice en las mesas: la bendición del FMI, el guiño de Scott Bessent y las suspicacias de la city",
     "resumen": "El tío Scott renovó el descubierto al Toto y la tía Kristalina aprobó el desembolso de 900 palos. Mientras analistas locales recortan proyecciones, el exterior sostiene estimaciones optimistas alineadas al FMI. La divergencia alimenta especulaciones sobre el futuro crecimiento...",
     "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-la-bendicion-del-fmi-el-guino-scott-bessent-y-las-suspicacias-la-city-n6357204",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Ganancias y Monotributo: cómo quedarían las escalas en 2027 si la inflación de diciembre fuera del 1,5%",
+    "resumen": "Según una proyección del tributarista Sebastián Domínguez, si la inflación de diciembre repitiera el 1,5% de noviembre, un trabajador soltero y sin hijos comenzaría a tributar desde un sueldo neto de $3.241.380. También se actualizarían las cuotas mensuales del Monotributo.",
+    "link": "https://www.ambito.com/economia/ganancias-y-monotributo-como-quedarian-las-escalas-2027-si-la-inflacion-diciembre-fuera-del-15-n6357501",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Cuánto cuesta llenar el tanque de nafta y viajar en auto a la Costa o Brasil",
+    "resumen": "El valor de las naftas será uno de los principales gastos para quienes salgan a la ruta. Los precios cambian según el destino y pueden impactar en el presupuesto.",
+    "link": "https://www.ambito.com/economia/cuanto-cuesta-llenar-el-tanque-y-viajar-auto-la-costa-o-brasil-n6357452",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Desempleo en máximos desde la pandemia: los 5 centros urbanos más afectados y dónde ya supera el 13%",
+    "resumen": "Santa Rosa-Toay desplazó al Gran Rosario del primer puesto, mientras que el conurbano bonaerense explicó más del 60% del aumento de la cantidad de personas sin trabajo en el último año.",
+    "link": "https://www.ambito.com/economia/desempleo-maximos-la-pandemia-los-5-centros-urbanos-mas-afectados-y-donde-ya-supera-el-13-n6357582",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Precios de pan dulce artesanal en Argentina 2026: cuánto cuesta y qué opciones hay para las Fiestas",
+    "resumen": "El relevamiento de diciembre exhibe fuertes contrastes entre confiterías tradicionales, chocolaterías patagónicas y pasteleros mediáticos.",
+    "link": "https://www.ambito.com/economia/precios-pan-dulce-artesanal-argentina-2026-cuanto-cuesta-y-que-opciones-hay-las-fiestas-n6356859",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "El superávit comercial volvió a superar los u$s3.000 millones en noviembre, apoyado en efecto precio",
+    "resumen": "El saldo va camino a perforar los u$s30.000 millones en el acumulado de todo 2026. Las ventas a otros países superarían los u$s100.000 millones, ayudadas por el boom de precios internacionales.",
+    "link": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "El desempleo saltó a 8,3% en el tercer trimestre y afectó a 1,9 millones de argentinos",
+    "resumen": "Santa Rosa-Toay, Gran Córdoba, el conurbano bonaerense y Gran Rosario registraron las mayores tasas de desocupación, con niveles de hasta el 13,1%, según el INDEC. En paralelo, la informalidad laboral trepó al 44,1%.",
+    "link": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Carlos Melconian criticó la situación del empleo y los salarios: \"El pescado está sin vender todavía\"",
+    "resumen": "El economista advirtió sobre la escasez de reservas y la preferencia ciudadana por el dólar sobre el peso. Señaló la brecha entre el potencial exportador de Vaca Muerta y el impacto real en las provincias.",
+    "link": "https://www.ambito.com/economia/carlos-melconian-critico-la-situacion-del-empleo-y-los-salarios-el-pescado-esta-vender-todavia-n6357451",
     "fuente": "ambito"
   },
   {
