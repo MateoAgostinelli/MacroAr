@@ -1,9 +1,93 @@
 [
   {
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "titulo": "Paro de bancos: qué servicios estarán afectados, por cuánto tiempo y qué trámites se podrán realizar",
-    "resumen": "La Asociación Bancaria confirmó su adhesión a la medida de fuerza de la CGT con interrupciones en la atención presencial.",
+    "resumen": "La Asociación Bancaria se adhirió a la medida de fuerza de la CGT con interrupciones en la atención presencial.",
     "link": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El gobierno francés aprobó el presupuesto de 2027 con un fuerte ajuste fiscal de 58.000 millones de euros",
+    "resumen": "Sin mayoría propia, el primer ministro de Francia apeló a un recurso constitucional que le permitió esquivar el voto parlamentario. La meta es llevar el déficit público a 5% del PBI el año próximo.",
+    "link": "https://www.ambito.com/economia/el-gobierno-frances-aprobo-el-presupuesto-2027-un-fuerte-ajuste-fiscal-58000-millones-euros-n6358285",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "La economía encadenó su cuarta caída anual al hilo en octubre y el crecimiento de 2026 ya es menor a 1%",
+    "resumen": "En términos mensuales el EMAE no tuvo cambio alguno. De este modo, no pudo sostener el tibio rebote que había mostrado en los dos meses previos.",
+    "link": "https://www.ambito.com/economia/la-acumulo-su-cuarta-caida-anual-consecutiva-octubre-y-el-crecimiento-2026-ya-es-menor-1-n6358280",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El fenómeno de El Niño ya está perturbando los mercados globales",
+    "resumen": "Los precios de las anchoas han subido. Las ventas de abrigos de invierno han bajado. Los tipos de interés se han disparado. Y buena suerte encontrando un mango.",
+    "link": "https://www.ambito.com/economia/el-fenomeno-el-nino-ya-esta-perturbando-los-mercados-globales-n6358158",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Banco Nación lanza nuevas medidas de auxilio financiero para el sector vitivinícola",
+    "resumen": "La línea permite reprogramar los créditos de la cosecha y el acarreo 2026 con plazos de hasta 300 días. La asistencia puede alcanzar el 100% del capital pendiente.",
+    "link": "https://www.ambito.com/economia/el-banco-nacion-lanza-nuevas-medidas-auxilio-financiero-el-sector-vitivinicola-n6358121",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Belgrano Cargas: el Gobierno recibió cinco ofertas y avanza con la privatización",
+    "resumen": "Las propuestas corresponden a la infraestructura de las líneas Belgrano, Urquiza y San Martín. La adjudicación priorizará a quienes ofrezcan el menor costo por el uso de las vías.",
+    "link": "https://www.ambito.com/economia/belgrano-cargas-el-gobierno-recibio-cinco-ofertas-y-avanza-la-privatizacion-n6358130",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Crece la tensión en la cadena de pagos: los cheques rechazados saltaron casi 87% en noviembre",
+    "resumen": "Los incumplimientos se aceleraron en un contexto de creciente morosidad de las familias y las empresas. La Pampa, la Ciudad de Buenos Aires y Córdoba registraron las mayores tasas de cheques rechazados, mientras que la construcción encabeza el ranking de sectores con dificulta...",
+    "link": "https://www.ambito.com/economia/crece-la-tension-la-cadena-pagos-los-cheques-rechazados-saltaron-casi-87-noviembre-n6358080",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Consumo a dos velocidades: las ventas de electrodomésticos caen hasta 17% en el AMBA, pero resisten en el interior",
+    "resumen": "Todas las regiones relevadas registraron una caída en las ventas durante los primeros diez meses de 2026, aunque con marcadas diferencias geográficas.",
+    "link": "https://www.ambito.com/economia/consumo-dos-velocidades-las-ventas-electrodomesticos-caen-17-el-amba-pero-resisten-el-interior-n6358040",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Luis Caputo recibe a la UIA: pedido de medidas fiscales, preocupación por el Mercosur y el RIGI como trasfondo",
+    "resumen": "La conducción fabril trata de mantener un canal de diálogo con el Gobierno, en un contexto de continuo ajuste del sector. Las propuestas que llevarán los empresarios.",
+    "link": "https://www.ambito.com/economia/luis-caputo-recibe-la-uia-pedido-medidas-fiscales-preocupacion-el-mercosur-y-el-rigi-como-trasfondo-n6358030",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Ministerio de Salud usará una cartera de $426.000 millones para cubrir el déficit del Fondo Solidario de Redistribución",
+    "resumen": "Solo en diciembre, el Fondo terminaría con un saldo negativo de $48.021 millones, \"sin aportes del Tesoro Nacional previstos para cubrirlo\", según reconoce el texto oficial.",
+    "link": "https://www.ambito.com/economia/el-ministerio-salud-usara-una-cartera-426000-millones-cubrir-el-deficit-del-fondo-solidario-redistribucion-n6358002",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Senado de EEUU aprueba una ley de control de exportaciones de chips ante los temores por el caso Nvidia",
+    "resumen": "El Congreso estadounidense quiere cerrarle la puerta a China en la carrera por los chips y las miradas están puestas en la gigante de IA. Después de la aprobación en el Senado, la Cámara de Representantes define hoy si el paquete avanza.",
+    "link": "https://www.ambito.com/economia/el-senado-eeuu-aprueba-una-ley-control-exportaciones-chips-los-temores-el-caso-nvidia-n6358022",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El puerto de Bahía Blanca aumentará 5,53% sus tarifas en dólares desde enero",
+    "resumen": "La suba alcanza a las cargas, el uso de muelles y el almacenaje. A partir de ahora, los valores se actualizarán todos los años según la inflación de Estados Unidos.",
+    "link": "https://www.ambito.com/economia/el-puerto-bahia-blanca-aumentara-553-sus-tarifas-dolares-enero-n6358009",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Promulgan la ley que reduce el IVA a la fécula y la harina de mandioca",
+    "resumen": "La alícuota baja del 21% al 10,5% y alcanza también a panificados y galletitas. Se aplicará desde febrero.",
+    "link": "https://www.ambito.com/economia/promulgan-la-ley-que-reduce-el-iva-la-fecula-y-la-harina-mandioca-n6358007",
     "fuente": "ambito"
   },
   {
@@ -18,6 +102,41 @@
     "titulo": "Plazo fijo: cuánto podés ganar si invertís $1.500.000 en 30, 60 o 90 días",
     "resumen": "Los bancos ofrecen distintas tasas según el canal elegido. Qué diferencia hay entre invertir a 30 o 60 días por internet o por ventanilla.",
     "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-podes-ganar-si-invertis-1500000-30-60-o-90-dias-n6357333",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Swap con China: Luis Caputo confirmó que ya entraron u$s1.800 millones y anticipó cuándo llegará el resto",
+    "resumen": "Tras la renovación del swap con Estados Unidos, el ministro de Economía destacó las herramientas financieras y comerciales que, según sostuvo, permitirán afrontar el próximo año electoral sin una crisis.",
+    "link": "https://www.ambito.com/economia/luis-caputo-aseguro-que-hay-muchisimos-mas-seguros-las-elecciones-2027-n6357994",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Wall Street le cedió el paso a los toros, de la mano de la recuperación de las tecnológicas",
+    "resumen": "La saga del mercado bull continúa. Wall Street les cedió el paso a los toros (y Papá Noel debería sumarse).",
+    "link": "https://www.ambito.com/economia/wall-street-le-cedio-el-paso-los-toros-la-mano-la-recuperacion-las-tecnologicas-n6357936",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "La provincia de Buenos Aires redujo ingresos brutos para cinco sectores industriales: a quiénes aplica",
+    "resumen": "La Legislatura bonaerense aprobó una exención temporal para la producción textil, de indumentaria, cuero y calzado, además de una reducción de la carga tributaria para la fabricación de cerveza, papel y cartón. Las cámaras empresarias reclaman una reforma impositiva más amplia.",
+    "link": "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Bajó la carne en noviembre: cuánto cuesta hacer vitel toné para las Fiestas",
+    "resumen": "Con el mismo kilo de peceto, dos versiones del clásico navideño tienen precios distintos, la diferencia está en los ingredientes.",
+    "link": "https://www.ambito.com/economia/bajo-la-carne-noviembre-cuanto-cuesta-hacer-vitel-tone-las-fiestas-n6357468",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Economías regionales: pese a la mejora en 2026, cae el consumo y los productores pierden participación en el precio final",
+    "resumen": "Un informe reveló que varios sectores registran una caída del consumo respecto de 2023. El avance de las importaciones y la menor participación de los productores en el valor de venta condicionan la recuperación de la actividad.",
+    "link": "https://www.ambito.com/economia/s-regionales-pese-la-mejora-2026-cae-el-consumo-y-los-productores-pierden-participacion-el-precio-final-n6357862",
     "fuente": "ambito"
   },
   {

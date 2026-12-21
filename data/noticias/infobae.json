@@ -1,5 +1,222 @@
 [
   {
+    "fecha": "2026-12-21",
+    "titulo": "Subió el dólar: en medio de un escaso monto de operaciones en el mercado de cambios, la divisa cerró en $1.655 en el Banco Nación",
+    "resumen": "La divisa mayorista avanzó a $1.628 millones, con menos de USD 400 millones ofertados en la plaza de contado",
+    "link": "https://www.infobae.com/economia/2026/12/21/subio-el-dolar-con-un-escaso-monto-de-operaciones-en-el-mercado-de-cambios/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Actividad estancada: cuáles son los sectores que más cayeron en el último año",
+    "resumen": "El EMAE no mostró cambios frente a septiembre, pero la comparación interanual expuso retrocesos en 11 de las 15 ramas relevadas por el Indec, con fuertes diferencias entre rubros",
+    "link": "https://www.infobae.com/economia/2026/12/21/actividad-estancada-cuales-son-los-sectores-que-mas-cayeron-en-el-ultimo-ano/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Estancamiento: tras confirmarse la recesión técnica, el índice de actividad económica marcó 0% en octubre",
+    "resumen": "Según el Indec, el EMAE no mostró crecimiento ni caída, mientras que cayó 1,8% respecto al mismo mes del año anterior",
+    "link": "https://www.infobae.com/economia/2026/12/21/estancamiento-tras-confirmarse-la-recesion-tecnica-el-indice-de-actividad-economica-marco-0-en-octubre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Boom de las bicicletas eléctricas: cómo funcionan, cuánto cuestan y cuánto consumen",
+    "resumen": "La demanda de alternativas de transporte personal impulsa nuevos modelos, mientras la autonomía, el costo de carga y el servicio técnico definen la elección de los usuarios. Los precios van de $500.000 a USD 3.000",
+    "link": "https://www.infobae.com/economia/2026/12/21/boom-de-las-bicicletas-electricas-como-funcionan-cuanto-cuestan-y-cuanto-consumen/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Por diferentes vías Caputo junta dólares para pagar a los bonistas en enero",
+    "resumen": "El ministro de Economía anunció que se activó un tramo de casi USD 1.800 millones del swap con China y se concretó un nuevo crédito con CAF por USD 250 millones. El detalle de las operaciones que todavía faltan para pagar más de USD 4.500 el 9 de enero",
+    "link": "https://www.infobae.com/economia/2026/12/21/por-diferentes-vias-caputo-junta-dolares-para-pagar-a-los-bonistas-en-enero/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Las expensas subieron el doble que la inflación en noviembre: qué gastos explican el aumento y qué puede pasar este mes",
+    "resumen": "El gasto promedio de los consorcios volvió a aumentar durante el último mes, impulsado principalmente por los costos de personal, mantenimiento y servicios",
+    "link": "https://www.infobae.com/economia/2026/12/21/las-expensas-subieron-el-doble-que-la-inflacion-en-noviembre-que-gastos-explican-el-aumento-y-que-puede-pasar-este-mes/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Los bancos atenderán al público con normalidad el 24 de diciembre: cómo operarán durante las fiestas",
+    "resumen": "El MEP y las cámaras de compensación tendrán plazos especiales. Fondos comunes y BYMA suspenderán parte de su operatoria durante Navidad y Año Nuevo",
+    "link": "https://www.infobae.com/economia/2026/12/21/los-bancos-atenderan-al-publico-con-normalidad-el-24-de-diciembre-como-operaran-durante-las-fiestas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Caputo se reunió con la UIA: discutieron sobre bajas de impuestos, actividad y control a Shein y Temu",
+    "resumen": "El ministro de Economía recibió al presidente de la entidad industrial, Martín Rappallini. Se esperan avances en las propuestas a partir de marzo y el apoyo de gobernadores e intendentes al pacto fiscal federal",
+    "link": "https://www.infobae.com/economia/2026/12/21/caputo-se-reunio-con-la-uia-discutieron-sobre-bajas-de-impuestos-actividad-y-control-a-shein-y-temu/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Las acciones argentinas negocian con subas moderadas en una rueda positiva para Wall Street",
+    "resumen": "El índice MSCI Merval gana 0,7%, en su tercera suba consecutiva, mientras que los principales indicadores de Nueva York progresan un 0,3%",
+    "link": "https://www.infobae.com/economia/2026/12/21/las-acciones-argentinas-negocian-con-subas-moderadas-en-una-rueda-positiva-para-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "La desocupación también subió en CABA y alcanzó el 6,8% en el tercer trimestre",
+    "resumen": "La cantidad de personas sin trabajo llegó a 119.000, frente a las 110.500 registradas en el mismo período del año anterior",
+    "link": "https://www.infobae.com/economia/2026/12/21/la-desocupacion-tambien-subio-en-caba-y-alcanzo-el-68-en-el-tercer-trimestre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "La mitad de los hogares gastó ahorros, vendió pertenencias o pidió dinero prestado para llegar a fin de mes",
+    "resumen": "Un informe privado basado en datos del Indec reveló que el 50,1% de las familias recurrió a alguna de estas estrategias durante el segundo trimestre del año",
+    "link": "https://www.infobae.com/economia/2026/12/21/la-mitad-de-los-hogares-gasto-ahorros-vendio-pertenencias-o-pidio-dinero-prestado-para-llegar-a-fin-de-mes/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Las bolsas abren la semana de Navidad en alza por el rebote de las tecnológicas y la IA",
+    "resumen": "Tras semanas de ventas por las dudas sobre cuándo dará frutos el gasto billonario en esa tecnología, anuncios de Apple, Samsung y Nvidia devolvieron a los compradores. El Nasdaq sube cerca de 1%",
+    "link": "https://www.infobae.com/america/mundo/2026/12/21/las-bolsas-abren-la-semana-de-navidad-en-alza-por-el-rebote-de-las-tecnologicas-y-la-ia/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Gobierno aprobó dos nuevos proyectos bajo el RIGI que sumarán más de USD 6.000 millones en inversiones",
+    "resumen": "Vista Energy y Trafigura obtuvieron el visto bueno oficial para desarrollar iniciativas que van desde la explotación petrolera en Vaca Muerta hasta la instalación de una refinería en Bahía Blanca orientada casi en su totalidad a la exportación",
+    "link": "https://www.infobae.com/economia/2026/12/21/el-gobierno-aprobo-dos-nuevos-proyectos-bajo-el-rigi-que-sumaran-mas-de-usd-6000-millones-en-inversiones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Ciberataques a dos importantes cadenas de supermercados días antes de Navidad: webs caídas y suspensión de ventas",
+    "resumen": "Coto tiene caída su página desde el sábado y en La Anónima vulneraron una terminal de uno de sus frigoríficos. Las áreas de sistemas de las empresas del sector están online y trabajando en coordinación",
+    "link": "https://www.infobae.com/economia/2026/12/21/ciberataques-a-dos-importantes-cadenas-de-supermercados-dias-antes-de-navidad-webs-caidas-computadoras-afectadas-y-suspension-de-ventas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Vuelven a subir los bonos de la deuda argentina y el riesgo país cae debajo de los 800 puntos básicos",
+    "resumen": "Los títulos públicos en dólares ganan 0,7% en promedio, mientras que el indicador de JP Morgan cae a las 793 unidades. Día positivo para los mercados internacionales",
+    "link": "https://www.infobae.com/economia/2026/12/21/vuelven-a-subir-los-bonos-de-la-deuda-argentina-y-el-riesgo-pais-cae-debajo-de-los-800-puntos-basicos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Privatización del Belgrano Cargas: cuatro consorcios se presentaron para operar la red de carga más extensa del país",
+    "resumen": "Tras múltiples demoras y modificaciones al pliego, el Gobierno conoció este lunes quiénes quieren hacerse cargo de la red de trenes de carga más extensa del país. La licitación abarca 7.594 kilómetros de vías en 16 provincias",
+    "link": "https://www.infobae.com/economia/2026/12/21/privatizacion-del-belgrano-cargas-cuatro-consorcios-se-presentaron-para-operar-la-red-de-carga-mas-extensa-del-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Gobierno usará USD 1.788 millones del swap con China para pagarles a los bonistas en enero",
+    "resumen": "El Banco Central activó el acuerdo bilateral con China y acreditó el dinero en sus cuentas en el exterior. Los fondos reforzarán la disponibilidad de divisas antes del vencimiento de deuda soberana previsto para el 9 de enero",
+    "link": "https://www.infobae.com/economia/2026/12/21/el-gobierno-usara-usd-1788-millones-del-swap-con-china-para-pagarles-a-los-bonistas-en-enero/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El trabajo por cuenta propia ya no alcanza para compensar la destrucción de empleos asalariados",
+    "resumen": "El mercado de trabajo atraviesa un escenario de mayor deterioro, marcado por la reducción del empleo asalariado y una expansión del trabajo independiente que no logra absorber a quienes pierden su ocupación",
+    "link": "https://www.infobae.com/economia/2026/12/21/el-trabajo-por-cuenta-propia-ya-no-alcanza-para-compensar-la-destruccion-de-empleos-asalariados/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Del efectivo a los pagos inteligentes: cómo está evolucionando la forma de pagar en Argentina",
+    "resumen": "El informe de inclusión financiera del BCRA registró un alza interanual del 15% y señaló que siete de cada diez transacciones correspondieron a operaciones inmediatas, principalmente envíos de dinero y abonos por transferencia",
+    "link": "https://www.infobae.com/opinion/2026/12/21/del-efectivo-a-los-pagos-inteligentes-como-esta-evolucionando-la-forma-de-pagar-en-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Plazo fijo: cuánto pagan los principales bancos por depósitos de $1 millón",
+    "resumen": "Las tasas a 30 días van del 16% al 24,15% anual, según la entidad, y determinan cuánto rinde una inversión de $1 millón al vencimiento",
+    "link": "https://www.infobae.com/economia/2026/12/21/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Qué lugar ocupa la Argentina en el ranking petrolero global tras alcanzar el millón de barriles diarios de producción",
+    "resumen": "Impulsado por Vaca Muerta, el país mejoró su posición en el mercado mundial y la industria proyecta más crecimiento para los próximos años. Cuáles son los grandes protagonistas del negocio petrolero en el mundo",
+    "link": "https://www.infobae.com/economia/2026/12/21/que-lugar-ocupa-la-argentina-en-el-ranking-petrolero-global-tras-alcanzar-el-millon-de-barriles-diarios-de-produccion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre",
+    "resumen": "Las consultoras registraron aumentos moderados de Alimentos y bebidas hasta la tercera semana. Qué peso real tendrá el dato mayorista del mes pasado que festejó el Gobierno",
+    "link": "https://www.infobae.com/economia/2026/12/21/a-cuanto-llegara-la-inflacion-de-diciembre-y-como-impactara-el-0-de-los-precios-mayoristas-de-noviembre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Gobierno enfrenta esta semana el último vencimiento del año con el FMI: cuánto deberá pagar y cómo lo hará",
+    "resumen": "En los próximo días, el Gobierno tiene que pagarle USD 340 millones al organismo internacional. El ministro de Economía comenzó a sumar dólares al Tesoro por diferentes vías de cara al importante compromiso de enero por 4.400 millones de dólares",
+    "link": "https://www.infobae.com/economia/2026/12/21/el-gobierno-enfrenta-esta-semana-el-ultimo-vencimiento-del-ano-con-el-fmi-cuanto-debera-pagar-y-como-lo-hara/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Cómo funcionarán los bancos con el paro de la CGT y en qué horario atenderán al público las sucursales",
+    "resumen": "El gremio que conduce Sergio Palazzo realizará un cese de actividades limitado a las últimas cuatro horas de la jornada",
+    "link": "https://www.infobae.com/economia/2026/12/21/como-funcionaran-los-bancos-con-el-paro-de-la-cgt-y-en-que-horario-atenderan-al-publico-las-sucursales/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "ANSES: quiénes cobran hoy, lunes 21 de diciembre de 2026",
+    "resumen": "Los haberes y las prestaciones se actualizaron un 2,17% este mes. El cronograma oficial establece las fechas de cobro según el último dígito del DNI",
+    "link": "https://www.infobae.com/economia/2026/12/21/anses-quienes-cobran-hoy-lunes-21-de-diciembre-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Gobierno quiere terminar de vender Enarsa antes de que llegue el invierno: qué activos le quedan y por qué corre el tiempo",
+    "resumen": "El primer trimestre de 2027 será decisivo para la privatización total de la empresa estatal creada por Kirchner en 2004. Cuáles son los activos que aún no tienen dueño privado",
+    "link": "https://www.infobae.com/economia/2026/12/21/el-gobierno-quiere-terminar-de-vender-enarsa-antes-de-que-llegue-el-invierno-que-activos-le-quedan-y-por-que-corre-el-tiempo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Cuáles son las 10 “estrellas exportadoras” de Argentina y cuáles los 10 bienes cuyas ventas al exterior más crecieron en 2026",
+    "resumen": "El petróleo, el maíz, el oro y el litio sumaron más de USD 1.000 millones adicionales cada uno entre enero y octubre. Cómo incidieron los precios y cuáles mejoraron más en volumen",
+    "link": "https://www.infobae.com/economia/2026/12/21/cuales-son-las-10-estrellas-exportadoras-de-argentina-y-cuales-los-10-bienes-cuyas-ventas-al-exterior-mas-crecieron-en-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Luz, gas, agua y transporte: una familia del AMBA gasta casi $310.000 por mes y el costo más que duplicó la inflación del año",
+    "resumen": "Un informe de la UBA y el Conicet reveló que la canasta de servicios públicos subió 68% en los últimos 12 meses. El transporte, que concentra más de la mitad de ese gasto, fue el componente que más aumentó",
+    "link": "https://www.infobae.com/economia/2026/12/21/luz-gas-agua-y-transporte-una-familia-del-amba-gasta-casi-310000-por-mes-y-el-costo-mas-que-duplico-la-inflacion-del-ano/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Caputo confirmó la intención del Gobierno de hacer operaciones de deuda: “Si podemos recomprar a 65, lo vamos a hacer”",
+    "resumen": "El ministro de Economía aseguró que aún están evaluando por qué monto van a realizar la operación, pero que podría estar entre USD 4.000-8.000 millones. Confirmó que se activo un tramo del swap con China",
+    "link": "https://www.infobae.com/economia/2026/12/21/caputo-confirmo-la-intencion-del-gobierno-de-hacer-operaciones-de-deuda-si-podemos-recomprar-a-65-lo-vamos-a-hacer/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Las novedades de la semana pasada alejaron el pesimismo electoral de inversores",
+    "resumen": "Tal es el análisis de las consultoras económicas, en cuyos informes consideran que crecieron las probabilidades de reelección de Milei",
+    "link": "https://www.infobae.com/economia/2026/12/21/las-novedades-de-la-semana-pasada-alejaron-el-pesimismo-electoral-de-inversores/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Caputo advirtió que \"el Banco Central se va a defender si lo atacan\" y detalló el blindaje financiero para 2027",
+    "resumen": "El ministro de Economía describió los fondos disponibles para enfrentar los vencimientos del año electoral y descartó un cimbronazo cambiario",
+    "link": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-12-20",
     "titulo": "¿Fin de la estacionalidad de diciembre?: la inflación podría marcar su menor registro para ese mes en una década",
     "resumen": "Las consultoras anticipan un nivel general de precios moderado, pese a los factores estacionales que suelen presionar sobre los precios",
@@ -88,6 +305,41 @@
     "titulo": "El gobierno volvió a cuestionar los datos de pobreza de Agustín Salvia, el investigador de la UCA",
     "resumen": "Lo hizo Federico Sturzenegger de modo más técnico y respetuoso. Explicó que el método del Observatorio de Deuda Social no mide pobreza “sino que es una encuesta a los pobres”, y comparó sus muestras con las del Indec",
     "link": "https://www.infobae.com/economia/2026/12/19/el-gobierno-volvio-a-criticar-los-datos-de-pobreza-de-agustin-salvia-el-investigador-de-la-uca/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Según un Nobel de economía y un execonomista jefe del FMI, la IA aún no se ve en la productividad y puede provocar una recesión global",
+    "resumen": "Michael Spence y Kenneth Rogoff advierten que las ganancias económicas de esta tecnología pueden demorarse, pero los riesgos son inmediatos",
+    "link": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "El boom de la minería: las exportaciones podrían alcanzar un nuevo récord este año y quintuplicarse en la próxima década",
+    "resumen": "El crecimiento del sector estará impulsado inicialmente por los precios internacionales del oro y la expansión del litio, pero el gran salto llegaría a partir de 2030 con la puesta en marcha de los proyectos de cobre, según un informe privado",
+    "link": "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo",
+    "resumen": "La productividad de la formación neuquina, muy positiva para la exportación y la generación de nuevos negocios y cadenas de valor, tiene su contracara en otras cuencas",
+    "link": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "De la góndola a las urnas: los seis factores clave que pondrán a prueba la economía en 2027",
+    "resumen": "Los analistas coinciden en que el calendario electoral condicionará la inversión, el consumo y el financiamiento, pero discrepan sobre cuánto presionará al dólar y qué tan complicado será cumplir con los vencimientos de deuda",
+    "link": "https://www.infobae.com/economia/2026/12/20/de-las-urnas-a-la-gondola-los-seis-factores-clave-que-pondran-a-prueba-la-economia-en-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "¿Qué va a pasar con el dólar en 2027?: el superávit comercial y el swap con EEUU, dos barreras contra la presión cambiaria",
+    "resumen": "Mientras se espera un crecimiento de la demanda de divisas en el año electoral, los analistas prevén que el dólar se va a mantener dentro de las bandas del BCRA",
+    "link": "https://www.infobae.com/economia/2026/12/20/que-va-a-pasar-con-el-dolar-en-2027-el-superavit-comercial-y-el-swap-con-eeuu-dos-barreras-contra-la-presion-cambiaria/",
     "fuente": "infobae"
   },
   {
