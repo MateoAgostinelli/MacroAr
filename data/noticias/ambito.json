@@ -1,5 +1,54 @@
 [
   {
+    "fecha": "2026-12-22",
+    "titulo": "Salarios y paritarias de metalúrgicos: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
+    "resumen": "Los trabajadores recibirán una suba del 2% en enero y una nueva cuota del bono no remunerativo. Cuáles serán los salarios básicos por categoría y el ingreso mínimo garantizado.",
+    "link": "https://www.ambito.com/economia/salarios-y-paritarias-metalurgicos-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6358673",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El Reino Unido revisó a la baja su crecimiento económico: el PBI aumentó solo 0,6% en el tercer trimestre",
+    "resumen": "Pese al golpe de la energía, la economía británica fue la segunda del G7 que más creció en lo que va del año. Los servicios sostuvieron el avance, mientras la construcción cayó y el comercio exterior restó.",
+    "link": "https://www.ambito.com/economia/el-reino-unido-reviso-la-baja-su-crecimiento-economico-el-pbi-aumento-solo-06-el-tercer-trimestre-n6358579",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La confianza del consumidor repuntó en diciembre, pero cierra 2026 con una caída del 5,7%",
+    "resumen": "El indicador de la Universidad Torcuato Di Tella avanzó 4,8% mensual, impulsado por los hogares de mayores ingresos. Sin embargo, las expectativas económicas para los próximos doce meses acumularon un fuerte deterioro respecto de fines de 2025.",
+    "link": "https://www.ambito.com/la-confianza-del-consumidor-repunto-diciembre-pero-cerro-2026-una-caida-del-57-n6358550",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La economía no logra despegar y el mercado ya mira a noviembre: ¿hay señales de una recuperación?",
+    "resumen": "La actividad económica sufrió su cuarta caída interanual consecutiva en octubre y acumula un crecimiento de apenas 0,7% en 2026. Los indicadores adelantados muestran señales mixtas para noviembre, aunque el arrastre estadístico podría permitir una salida de la recesión técnica...",
+    "link": "https://www.ambito.com/economia/la-no-logra-despegar-y-el-mercado-ya-mira-noviembre-hay-senales-una-recuperacion-n6358517",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Deuda: el Gobierno aprobó un crédito de hasta u$s250 millones con la CAF",
+    "resumen": "Los fondos son de liquidez y apuntan a cubrir necesidades financieras del Estado. El Ministerio de Economía quedó autorizado a firmar el contrato.",
+    "link": "https://www.ambito.com/economia/el-gobierno-aprobo-un-prestamo-la-caf-us250-millones-n6358427",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "China amenaza con represalias a EEUU por las restricciones a la exportación de chips: ¿cómo podría responder?",
+    "resumen": "La ley que aprobó el Congreso ahora está en manos de Trump, que puede promulgarla o vetarla. Todo ocurre con la tregua comercial a pocas semanas de vencer. Los detalles, en la nota.",
+    "link": "https://www.ambito.com/economia/china-amenaza-represalias-eeuu-las-restricciones-la-exportacion-chips-como-podria-responder-n6358450",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Consumo deprimido: luego de otro año de caída en las ventas, los analistas no esperan un repunte en 2027",
+    "resumen": "La pérdida de poder adquisitivo, el deterioro del empleo y las dificultades para acceder al crédito condicionan la recuperación. Mientras los hogares ajustan sus compras, las empresas buscan adaptarse a un mercado más chico.",
+    "link": "https://www.ambito.com/economia/consumo-deprimido-luego-otro-ano-caida-las-ventas-los-analistas-no-esperan-un-repunte-2027-n6357078",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-21",
     "titulo": "Paro de bancos: qué servicios estarán afectados, por cuánto tiempo y qué trámites se podrán realizar",
     "resumen": "La Asociación Bancaria se adhirió a la medida de fuerza de la CGT con interrupciones en la atención presencial.",
@@ -16,7 +65,7 @@
   {
     "fecha": "2026-12-21",
     "titulo": "La economía encadenó su cuarta caída anual al hilo en octubre y el crecimiento de 2026 ya es menor a 1%",
-    "resumen": "En términos mensuales el EMAE no tuvo cambio alguno. De este modo, no pudo sostener el tibio rebote que había mostrado en los dos meses previos.",
+    "resumen": "En términos mensuales la actividad económica no tuvo cambio alguno. De este modo, no pudo sostener el tibio rebote que había mostrado en los dos meses previos.",
     "link": "https://www.ambito.com/economia/la-acumulo-su-cuarta-caida-anual-consecutiva-octubre-y-el-crecimiento-2026-ya-es-menor-1-n6358280",
     "fuente": "ambito"
   },
@@ -88,6 +137,34 @@
     "titulo": "Promulgan la ley que reduce el IVA a la fécula y la harina de mandioca",
     "resumen": "La alícuota baja del 21% al 10,5% y alcanza también a panificados y galletitas. Se aplicará desde febrero.",
     "link": "https://www.ambito.com/economia/promulgan-la-ley-que-reduce-el-iva-la-fecula-y-la-harina-mandioca-n6358007",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "La informalidad laboral llegó al 44,1% y afecta más a los jóvenes",
+    "resumen": "Un informe de la UBA advirtió que casi cuatro de cada diez trabajadores informales viven en hogares pobres. La tasa creció 0,8 puntos porcentuales interanuales.",
+    "link": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Aguinaldo 2026: por qué cancelar la tarjeta hoy rinde más que un plazo fijo",
+    "resumen": "Antes de invertir el aguinaldo, conviene revisar las deudas pendientes. La diferencia entre las tasas puede cambiar bastante las cuentas de fin de año.",
+    "link": "https://www.ambito.com/economia/aguinaldo-2026-que-cancelar-la-tarjeta-hoy-rinde-mas-que-un-plazo-fijo-n6358241",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Luis Caputo y la UIA avanzan en una propuesta para bajar impuestos a las pymes industriales: qué contempla",
+    "resumen": "Los industriales cierran el año con una mejora en el vínculo con el Gobierno. Entre las iniciativas que presentaron al Ministro de Economía, plantearon recuperar un esquema similar al del Decreto 814, que permitía computar parte de las contribuciones patronales a cuenta del IVA.",
+    "link": "https://www.ambito.com/economia/luis-caputo-y-la-uia-avanzan-una-propuesta-bajar-impuestos-las-pymes-industriales-que-contempla-n6358278",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Ingresos Brutos: la Ciudad firmó un acuerdo con Entre Ríos para compensar saldos a favor",
+    "resumen": "Los contribuyentes del Convenio Multilateral con actividad en ambas jurisdicciones podrán usar el sistema desde marzo de 2027. Un esquema similar con Santa Fe ya permitió compensar más de $1.723 millones.",
+    "link": "https://www.ambito.com/economia/ingresos-brutos-la-ciudad-firmo-un-acuerdo-rios-compensar-saldos-favor-n6358310",
     "fuente": "ambito"
   },
   {

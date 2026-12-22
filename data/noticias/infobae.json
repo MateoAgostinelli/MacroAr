@@ -1,8 +1,204 @@
 [
   {
+    "fecha": "2026-12-22",
+    "titulo": "El consumo masivo volvió a crecer, pero los supermercados siguen perdiendo terreno: dónde compran hoy los argentinos",
+    "resumen": "Según un relevamiento de Scentia, las ventas registraron una mejora interanual del 1,8% en noviembre, con fuertes diferencias entre canales comerciales. Pese al repunte, acumulan una caída del 1,9% en lo que va del año",
+    "link": "https://www.infobae.com/economia/2026/12/22/el-consumo-masivo-volvio-a-crecer-pero-los-supermercados-siguen-perdiendo-terreno-donde-compran-hoy-los-argentinos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El Gobierno prorrogó la gestión estatal de cuatro represas mendocinas mientras prepara una nueva privatización",
+    "resumen": "El Sistema Hidroeléctrico Los Nihuiles seguirá en manos de la empresa provincial hasta septiembre de 2027. Nación y Mendoza preparan una licitación que prevé entregar una concesión de 30 años y vender el 100% de la firma al sector privado",
+    "link": "https://www.infobae.com/economia/2026/12/22/el-gobierno-prorrogo-la-gestion-estatal-de-cuatro-represas-mendocinas-mientras-prepara-una-nueva-privatizacion/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Insólita pulseada por la atención en bancos el 24 de diciembre: el sindicato pidió al BCRA que se otorgue asueto",
+    "resumen": "Por primera vez en nueve años, en la víspera de Navidad los bancos van a trabajar en horario normal. En ese contexto, La Bancaria envió una nota a Santiago Bausili pidiendo que se respete la costumbre de mantener las entidades cerradas",
+    "link": "https://www.infobae.com/economia/2026/12/22/insolita-pulseada-por-la-atencion-en-bancos-el-24-de-diciembre-el-sindicato-pidio-al-bcra-que-se-otorgue-asueto/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Los ingresos de los jubilados fueron los únicos que le ganaron a la inflación en CABA en el último año",
+    "resumen": "Las jubilaciones y pensiones aumentaron 37% interanual, frente a una suba de precios del 33,1%. Los ingresos de los trabajadores quedaron por debajo, con fuertes diferencias según la categoría ocupacional",
+    "link": "https://www.infobae.com/economia/2026/12/22/los-ingresos-de-los-jubilados-fueron-los-unicos-que-le-ganaron-a-la-inflacion-en-caba-en-el-ultimo-ano/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Empezó el verano: todo lo que hay que saber sobre velocidades, radares y drones en la Ruta 2",
+    "resumen": "Los controles incluyen radares fijos y móviles, drones para detectar maniobras de riesgo y fiscalización del transporte de cargas. Las multas por excesos pueden superar los $2 millones",
+    "link": "https://www.infobae.com/economia/2026/12/22/empezo-el-verano-todo-lo-que-hay-que-saber-sobre-velocidades-radares-y-drones-en-la-ruta-2/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Wall Street cotiza a la baja por los chips: Nvidia cede tras la ley que endurece la venta de tecnología de IA a China",
+    "resumen": "Las acciones de fabricantes de semiconductores y de equipos para producirlos retrocedieron de forma generalizada, en un mercado que ya dudaba de la rentabilidad de la inteligencia artificial",
+    "link": "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Qué es el ARTI: los puntos clave del acuerdo comercial entre Argentina y los EEUU que trata hoy el Senado",
+    "resumen": "El entendimiento firmado en febrero prevé concesiones arancelarias y compromisos regulatorios e incluye aspectos que generan cuestionamientos por su relación con el Mercosur, las inversiones y la autonomía de control",
+    "link": "https://www.infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La Bolsa argentina sube por cuarta rueda seguida pese a la tendencia negativa del exterior",
+    "resumen": "El MSCI Merval gana 1% y alcanza un máximo en dos meses. Los bonos negocian dispares y el riesgo país sube a 788 puntos básicos",
+    "link": "https://www.infobae.com/economia/2026/12/22/la-bolsa-argentina-sube-por-cuarta-rueda-seguida-pese-a-la-tendencia-negativa-del-exterior/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La venta de inmuebles creció 23% en CABA y retrocedió en la Provincia: cuánto cuesta comprar un departamento en cada zona",
+    "resumen": "En la Ciudad las operaciones crecieron con fuerza en noviembre en la comparación interanual, mientras que en territorio bonaerense registraron una leve caída",
+    "link": "https://www.infobae.com/economia/2026/12/22/la-venta-de-inmuebles-crecio-23-en-caba-y-retrocedio-en-la-provincia-cuanto-cuesta-comprar-un-departamento-en-cada-zona/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El mapa salarial de la Argentina: en qué provincias y en qué sectores se pagan mejores sueldos",
+    "resumen": "Un relevamiento privado expuso las brechas salariales entre las provincias y las diferencias según la actividad económica",
+    "link": "https://www.infobae.com/economia/2026/12/22/el-mapa-salarial-de-la-argentina-en-que-provincias-y-en-que-sectores-se-pagan-mejores-sueldos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El índice de confianza del consumidor subió en diciembre impulsado por los hogares de altos ingresos",
+    "resumen": "La predisposición para adquirir bienes, la evaluación personal y las percepciones macroeconómicas mejoraron frente a noviembre, aunque el registro interanual mostró una caída de 5,70%",
+    "link": "https://www.infobae.com/economia/2026/12/22/el-indice-de-confianza-del-consumidor-subio-en-diciembre-impulsado-por-los-hogares-de-altos-ingresos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Nvidia se desploma otro 5% y el sector tecnológico vuelve a arrastrar a la baja a Wall Street",
+    "resumen": "El endurecimiento de los controles de exportación de Estados Unidos hacia China impacta en la cotización de la compañía, que perdió casi la mitad de su valor en menos de dos meses",
+    "link": "https://www.infobae.com/economia/2026/12/22/nvidia-se-desploma-otro-5-y-el-sector-tecnologico-vuelve-a-arrastrar-a-la-baja-a-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Burro Grande: cómo funciona el robot con IA que revoluciona el campo y fue elegido entre los mejores inventos de 2026",
+    "resumen": "Desarrollada por una empresa estadounidense, la máquina autónoma ya se comercializa y permite automatizar tareas agrícolas, reducir esfuerzos físicos y optimizar el uso de agroquímicos",
+    "link": "https://www.infobae.com/economia/2026/12/22/burro-grande-como-funciona-el-robot-con-ia-que-revoluciona-el-campo-y-fue-elegido-entre-los-mejores-inventos-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Uno de cada cuatro trabajadores argentinos vive en un hogar pobre, según un informe de la UBA",
+    "resumen": "La investigación muestra una marcada brecha entre trabajadores registrados y no registrados, tanto en los ingresos como en las condiciones de vida de sus hogares",
+    "link": "https://www.infobae.com/economia/2026/12/22/uno-de-cada-cuatro-trabajadores-argentinos-vive-en-un-hogar-pobre-segun-un-informe-de-la-uba/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Cómo se cargarán los autos eléctricos e híbridos en los edificios con cocheras: qué dice una nueva ley porteña",
+    "resumen": "La expansión de esta movilidad exige adaptar tableros, gestionar la potencia disponible y asegurar una distribución transparente de los consumos. La legislatura porteña avanza en la reglamentación de las instalaciones",
+    "link": "https://www.infobae.com/economia/2026/12/22/como-se-cargaran-los-autos-electricos-e-hibridos-en-los-edificios-con-cocheras-que-dice-una-nueva-ley-portena/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El consumidor argentino cambió: el desafío de la industria alimenticia para seguir creciendo",
+    "resumen": "Las compañías del sector enfrentan el reto de adaptar sus propuestas a hogares que comparan precios, buscan ahorrar tiempo y exigen calidad, en un contexto económico, tecnológico y cultural que redefine los hábitos de compra",
+    "link": "https://www.infobae.com/opinion/2026/12/22/el-consumidor-argentino-cambio-el-desafio-de-la-industria-alimenticia-para-seguir-creciendo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Qué va a pasar con el precio del Bitcoin: cayó 50% este año y borró las ganancias desde el debut de los fondos cripto en Wall Street",
+    "resumen": "La criptomoneda se encamina a registrar pérdidas anuales consecutivas por primera vez en casi dos décadas, mientras los fondos estadounidenses anotan retiros netos por unos USD 7.400 millones en lo que va de 2026",
+    "link": "https://www.infobae.com/economia/2026/12/22/que-va-a-pasar-con-el-precio-del-bitcoin-cayo-50-este-ano-y-borro-las-ganancias-desde-el-debut-de-los-fondos-cripto-en-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Uno de los organismos del Estado que mejores sueldos paga busca trabajadores: qué puestos ofrece y cómo postularse",
+    "resumen": "El Banco Central habilitó una inscripción digital para sumar hasta 100 graduados recientes, sin exigir antecedentes laborales y con vacantes en áreas técnicas, financieras y de seguridad",
+    "link": "https://www.infobae.com/economia/2026/12/22/uno-de-los-organismos-del-estado-que-mejores-sueldos-paga-busca-trabajadores-que-puestos-ofrece-y-como-postularse/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Venezuela anunció la reducción de los aranceles europeos a su cacao, café y productos de mar",
+    "resumen": "Caracas espera que sus ventas externas no petroleras pasen de 7.800 millones de dólares el año pasado a 8.400 millones este año y a 12.800 millones en 2031. El Ejecutivo comunitario debe votar la medida en febrero, pero el beneficio regiría desde el 1 de enero",
+    "link": "https://www.infobae.com/venezuela/2026/12/22/venezuela-anuncio-la-reduccion-de-los-aranceles-europeos-a-su-cacao-cafe-y-productos-de-mar/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "ANSES: quiénes cobran hoy, martes 22 de diciembre de 2026",
+    "resumen": "El cronograma oficial establece las fechas de cobro según el último dígito del DNI. Los haberes y las prestaciones se actualizaron un 2,17% este mes.",
+    "link": "https://www.infobae.com/economia/2026/12/22/anses-quienes-cobran-hoy-martes-22-de-diciembre-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El Gobierno activó su plan B para garantizar el pago de la deuda en 2027 y bajar el riesgo país",
+    "resumen": "El índice de JP Morgan cerró en 785 puntos ayer, reflejando otra jornada favorable para los bonos. También subieron las acciones del sector financiero. Sigue latente la posibilidad de recompra de deuda",
+    "link": "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Actividad económica: el indicador favorito del Gobierno registró siete meses consecutivos de caídas",
+    "resumen": "Cuando los números de actividad empezaron a ser negativos, desde el Ejecutivo se propuso ignorar datos intermensuales para seguir el índice “tendencia-ciclo”. Pero hoy, hasta esa medida muestra contracciones mensuales durante la mayor parte del año",
+    "link": "https://www.infobae.com/economia/2026/12/22/actividad-economica-el-indicador-favorito-del-gobierno-registro-siete-meses-consecutivos-de-caidas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El uso del swap con China ayudó a bajar el riesgo país: qué hace falta para que siga cayendo",
+    "resumen": "El Gobierno anunció recursos del swap con China y un crédito de CAF para cubrir vencimientos de enero. El indicador bajó a 791 puntos, aunque analistas advierten que siguen pendientes desafíos financieros y cambiarios",
+    "link": "https://www.infobae.com/economia/2026/12/22/el-uso-del-swap-con-china-ayudo-a-bajar-el-riesgo-pais-que-hace-falta-para-que-siga-cayendo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Inocencia Fiscal: le plantearon a Caputo trabas para comprar autos con los dólares del colchón",
+    "resumen": "Le advirtieron al ministro de Economía sobre pedidos de justificación de los fondos a contribuyentes. Más de 550.000 se adhirieron a Ganancias Simplificada, pero los depósitos en dólares solo subieron a cerca de USD 44.700 millones",
+    "link": "https://www.infobae.com/economia/2026/12/22/inocencia-fiscal-le-plantearon-a-caputo-trabas-para-comprar-autos-con-los-dolares-del-colchon/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Qué va a pasar con los precios de los autos 0 km el año que viene",
+    "resumen": "La contracción de ventas obligó a cuidar los aumentos durante todo el año, pero la suba del dólar movió el mercado más de lo esperado en el último bimestre. El cupo de autos eléctricos ya generó dos bajas de precio de modelos importados",
+    "link": "https://www.infobae.com/economia/2026/12/22/que-va-a-pasar-con-los-precios-de-los-autos-0-km-el-ano-que-viene/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La nueva ley de biocombustibles abre una oportunidad para el campo: cuánto crecería la demanda de biodiesel y bioetanol",
+    "resumen": "Un informe privado analizó el escenario que abre la nueva norma: los cortes obligatorios subirán a 10% en el gasoil y a 15% en las naftas. El régimen regirá por 15 años y los precios se definirán en un mercado de subastas, pero aun faltan la promulgación y la reglamentación po...",
+    "link": "https://www.infobae.com/economia/2026/12/22/la-nueva-ley-de-biocombustibles-abre-una-oportunidad-para-el-campo-cuanto-creceria-la-demanda-de-biodiesel-y-bioetanol/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El swap con China libera margen de maniobra para el Banco Central antes de un vencimiento de deuda clave",
+    "resumen": "La extensión del acuerdo por USD 1.788 millones mejoró el clima de los mercados: facilitaría la cobertura de compromisos de enero y la acumulación de reservas, sin recurrir a una suba de tasas",
+    "link": "https://www.infobae.com/economia/2026/12/22/el-swap-con-china-libera-margen-de-maniobra-para-el-banco-central-antes-de-un-vencimiento-de-deuda-clave/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Para crecer no alcanza con tener superávit fiscal",
+    "resumen": "La volatilidad electoral argentina puede revertir las políticas vigentes y plantea acuerdos institucionales capaces de conservar una estrategia económica más allá de los cambios partidarios",
+    "link": "https://www.infobae.com/opinion/2026/12/22/para-crecer-no-alcanza-con-tener-superavit-fiscal/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-12-21",
     "titulo": "Subió el dólar: en medio de un escaso monto de operaciones en el mercado de cambios, la divisa cerró en $1.655 en el Banco Nación",
-    "resumen": "La divisa mayorista avanzó a $1.628 millones, con menos de USD 400 millones ofertados en la plaza de contado",
+    "resumen": "La divisa mayorista avanzó a $1.628, con menos de USD 400 millones ofertados en la plaza de contado",
     "link": "https://www.infobae.com/economia/2026/12/21/subio-el-dolar-con-un-escaso-monto-de-operaciones-en-el-mercado-de-cambios/",
     "fuente": "infobae"
   },
@@ -57,8 +253,8 @@
   },
   {
     "fecha": "2026-12-21",
-    "titulo": "Las acciones argentinas negocian con subas moderadas en una rueda positiva para Wall Street",
-    "resumen": "El índice MSCI Merval gana 0,7%, en su tercera suba consecutiva, mientras que los principales indicadores de Nueva York progresan un 0,3%",
+    "titulo": "Las acciones argentinas negociaron con subas generalizadas en una rueda positiva para Wall Street",
+    "resumen": "El índice MSCI Merval ganó 2,4%, en su tercera suba consecutiva, mientras que los principales indicadores de Nueva York progresaron entre 0,5% y 0,7%",
     "link": "https://www.infobae.com/economia/2026/12/21/las-acciones-argentinas-negocian-con-subas-moderadas-en-una-rueda-positiva-para-wall-street/",
     "fuente": "infobae"
   },
@@ -99,8 +295,8 @@
   },
   {
     "fecha": "2026-12-21",
-    "titulo": "Vuelven a subir los bonos de la deuda argentina y el riesgo país cae debajo de los 800 puntos básicos",
-    "resumen": "Los títulos públicos en dólares ganan 0,7% en promedio, mientras que el indicador de JP Morgan cae a las 793 unidades. Día positivo para los mercados internacionales",
+    "titulo": "Volvieron a subir los bonos de la deuda argentina y el riesgo país cayó debajo de los 800 puntos básicos",
+    "resumen": "Los títulos públicos en dólares ganaron 0,8% en promedio, mientras que el indicador de JP Morgan cedió a las 785 unidades. Día positivo para los mercados internacionales",
     "link": "https://www.infobae.com/economia/2026/12/21/vuelven-a-subir-los-bonos-de-la-deuda-argentina-y-el-riesgo-pais-cae-debajo-de-los-800-puntos-basicos/",
     "fuente": "infobae"
   },
@@ -214,6 +410,34 @@
     "titulo": "Caputo advirtió que \"el Banco Central se va a defender si lo atacan\" y detalló el blindaje financiero para 2027",
     "resumen": "El ministro de Economía describió los fondos disponibles para enfrentar los vencimientos del año electoral y descartó un cimbronazo cambiario",
     "link": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Qué quieren los industriales: el detalle del pacto que la UIA le propuso al ministro Luis Caputo",
+    "resumen": "El Pacto Fiscal Industrial Federal que propuso la entidad fabril distribuiría el alivio entre la Nación, las provincias y los municipios durante seis años, con prioridad inicial para pequeñas y medianas empresas",
+    "link": "https://www.infobae.com/economia/2026/12/21/que-quieren-los-industriales-el-detalle-del-pacto-que-la-uia-le-propuso-al-ministro-luis-caputo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Ramiro Marra quiere ser presidente de la Bolsa de Comercio de Buenos Aires",
+    "resumen": "La iniciativa “Bolsa en Movimiento” plantea recuperar influencia en los debates económicos, ampliar el mercado de capitales y que la entidad vuelva a ser “protagonista de las grandes discusiones económicas del país”, como aseguraron allegados al ex legislador porteño",
+    "link": "https://www.infobae.com/economia/2026/12/21/ramiro-marra-quiere-ser-presidente-de-la-bolsa-de-comercio-de-buenos-aires/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El riesgo país perforó el piso de los 800 puntos y las acciones argentinas volvieron a subir",
+    "resumen": "Las acciones y los títulos públicos operaron positivos y se acoplaron a la tendencia de Wall Street, para arrojar sus precios más altos desde fines de octubre. El dólar subió a $1.655 en el Banco Nación y el BCRA compró USD 71 millones en el mercado",
+    "link": "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El Banco Central volvió a comprar dólares y las reservas superaron los USD 52.000 millones por primera vez desde 2019",
+    "resumen": "La autoridad monetaria adquirió USD 71 millones este lunes y aceleró la compra de divisas en las últimas cinco jornadas",
+    "link": "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/",
     "fuente": "infobae"
   },
   {

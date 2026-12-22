@@ -1,5 +1,68 @@
 [
   {
+    "fecha": "2026-12-22",
+    "titulo": "La crisis se puso agria: Otra empresa de lácteos en problemas, y empleados en riesgo",
+    "resumen": "La crisis que golpea a la industria de los lácteos suma otro episodio. San Gotardo cierra su planta de Coronel Charlone y los trabajadores quedan en vilo.",
+    "link": "https://urgente24.com/dinero/la-crisis-se-puso-agria-otra-empresa-lacteos-problemas-y-empleados-riesgo-n639089",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Crisis en OCA: Paralizada en todo el país y con 5.000 trabajadores, en vilo",
+    "resumen": "Tras el paro iniciado en Santa Fe, la medida se nacionalizó y quedaron paralizadó la actividad en los correos de OCA de todo el país, donde crece la incertidumbre por el futuro de 5.000 trabajadores.",
+    "link": "https://urgente24.com/dinero/crisis-oca-paralizada-todo-el-pais-y-5000-trabajadores-vilo-n639082",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Provincias: La brecha salarial en Argentina se agranda en septiembre",
+    "resumen": "La brecha salarial por provincia se profundiza y expone las disparidades económicas entre las diferentes jurisdicciones del país.",
+    "link": "https://urgente24.com/dinero/provincias-la-brecha-salarial-argentina-se-agranda-septiembre-n639080",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Evasión impositiva, a tope: Cayó por 6 años, pero Milei la disparó (y en pleno compromiso con el FMI)",
+    "resumen": "No es solo la informalidad laboral. Por cada $100 que podría recaudar el Estado por el Impuesto al Valor Agregado (IVA), deja de percibir $45,50. Es que la evasión impositiva llegó al 45% tras crecer 12 puntos en un solo año...",
+    "link": "https://urgente24.com/dinero/evasion-impositiva-tope-cayo-6-anos-pero-milei-la-disparo-y-pleno-compromiso-el-fmi-n639064",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Empleo en rojo: La gestión Milei acumula una fuerte pérdida de puestos registrados",
+    "resumen": "De acuerdo a un informe del CEPA, Santa Fe perdió más de 25.000 puestos de trabajo registrados, en medio de un contexto de retroceso del empleo formal.",
+    "link": "https://urgente24.com/dinero/empleo-rojo-la-gestion-milei-acumula-una-fuerte-perdida-puestos-registrados-n639057",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Fin de año con sorpresas en los edificios: Las expensas enfrentan un diciembre caliente",
+    "resumen": "Las expensas en la Ciudad y la provincia de Buenos Aires atraviesan el último mes del año con perspectivas de nuevos aumentos. A qué se debe.",
+    "link": "https://urgente24.com/dinero/fin-ano-sorpresas-los-edificios-las-expensas-enfrentan-un-diciembre-caliente-n639059",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Las distribuidoras eléctricas incorporan la IA para cobrar la luz... no para prevenir cortes",
+    "resumen": "Lo importante es gestionar cobranzas y morosidad... las fallas, \"bien, gracias\". Con casi 30.000 usuarios sin luz desde la madrugada, se conoce el dato que revela que las distribuidoras incorporan más la IA para cobrar facturas que para prevenir cortes.",
+    "link": "https://urgente24.com/dinero/las-distribuidoras-electricas-incorporan-la-ia-cobrar-la-luz-no-prevenir-cortes-n639052",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Fiestas con sabor amargo para un famoso supermercado de Mar del Plata: No hay plata",
+    "resumen": "Los empleados de Supermercados Toledo, una de las cadenas comerciales emblemáticas de Mar del Plata, podrían atravesar una Navidad conflictiva.",
+    "link": "https://urgente24.com/dinero/fiestas-sabor-amargo-un-famoso-supermercado-mar-del-plata-no-hay-plata-n639048",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Javier Milei celebra los ingresos de los informales porque hundió a los registrados -20%",
+    "resumen": "El lunes (21/12) Javier Milei afirmó que “los salarios formales privados subieron 10%” pero no dijo cuándo tomó el dato. Un informe dice todo lo contrario.",
+    "link": "https://urgente24.com/dinero/javier-milei-celebra-los-ingresos-los-informales-porque-hundio-los-registrados-20-n639051",
+    "fuente": "urgente24"
+  },
+  {
     "fecha": "2026-12-21",
     "titulo": "EMAE: La actividad económica cayó en octubre de la mano del comercio y la industria",
     "resumen": "La actividad económica argentina mostró un estancamiento mensual en octubre, con una caída interanual del 1,8% del EMAE y un acumulado de apenas 0,7% en el año.",
@@ -53,6 +116,13 @@
     "titulo": "El chino no era Kikuchi sino Javier Milei, disfrazado de Trump e imitador de Massa",
     "resumen": "Una constante: Javier Milei dice una cosa y hace otra. Supuesto socio estratégico de Donald Trump se financia en China, imitando a Sergio Massa 2023.",
     "link": "https://urgente24.com/dinero/el-chino-no-era-kikuchi-sino-javier-milei-disfrazado-trump-e-imitador-massa-n638964",
+    "fuente": "urgente24"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Desocupación en CABA: La tasa sube al 6,8% y afecta a 119.000 personas",
+    "resumen": "La brecha de género se acentúa en la Ciudad de Buenos Aires; las mujeres registran mayor tasa de desocupación que los varones.",
+    "link": "https://urgente24.com/dinero/desocupacion-caba-la-tasa-sube-al-68-y-afecta-119000-personas-n639025",
     "fuente": "urgente24"
   },
   {
