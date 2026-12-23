@@ -1,5 +1,89 @@
 [
   {
+    "fecha": "2026-12-23",
+    "titulo": "Cae la confianza del campo y crece el desencanto con Javier Milei: las expectativas de inversión retroceden un 30%",
+    "resumen": "Según un relevamiento de la Universidad Austral, la predisposición a invertir retrocedió un 30% en los últimos dos meses. El deterioro de los márgenes productivos y de la situación financiera de las empresas explica la mayor cautela del sector.",
+    "link": "https://www.ambito.com/economia/cae-la-confianza-del-campo-y-crece-el-desencanto-javier-milei-las-expectativas-inversion-retrocedieron-un-30-n6359089",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Papas fritas, ataúdes, autos: un segundo \"shock chino\" alarma en Europa",
+    "resumen": "A medida que China busca dominar la fabricación mundial, su estrategia comercial afecta con dureza a los productores europeos.",
+    "link": "https://www.ambito.com/economia/papas-fritas-ataudes-autos-un-segundo-shock-chino-alarma-europa-n6359063",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Desigualdad en CABA: el 20% de los hogares más ricos concentra casi la mitad de los ingresos",
+    "resumen": "Según el Instituto de Estadística y Censos porteño, el segmento de mayores ingresos concentró el 32% de los recursos de la Ciudad durante el tercer trimestre de 2026. Persisten las diferencias entre las zonas norte y sur.",
+    "link": "https://www.ambito.com/economia/desigualdad-caba-el-20-los-hogares-mas-ricos-concentra-casi-la-mitad-los-ingresos-n6359054",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "La pobreza volvió a subir y alcanzó el 36,2%, según la Universidad Di Tella",
+    "resumen": "El especialista Martín González Rozada midió un tasa del 33,1% para el \"semestre móvil\" junio-noviembre. El deterioro de los ingresos frente al costo de las canastas básicas explica parte del repunte. El dato se conoce en medio de la controversia entre el Gobierno y la UCA.",
+    "link": "https://www.ambito.com/economia/la-pobreza-volvio-subir-y-alcanzo-el-362-octubre-y-noviembre-segun-la-universidad-di-tella-n6359037",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "China evalúa imponer nuevas restricciones a las tierras raras como respuesta a las leyes de EEUU sobre chips",
+    "resumen": "La represalia llegaría después de que el Congreso aprobara una ley que presiona a los aliados de EEUU. China concentra el 91% de la producción refinada de tierras raras para imanes y advirtió a proveedores europeos.",
+    "link": "https://www.ambito.com/economia/china-evalua-imponer-nuevas-restricciones-las-tierras-raras-como-respuesta-las-leyes-eeuu-chips-n6358991",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "El Gobierno formalizó el RIGI de GeoPark: los detalles del proyecto de u$s1.068 millones en Vaca Muerta",
+    "resumen": "La iniciativa prevé perforar 52 pozos y alcanzar una producción de 20.000 barriles diarios. El 96,8% del crudo se destinará a la exportación.",
+    "link": "https://www.ambito.com/economia/el-gobierno-formalizo-el-rigi-geopark-los-detalles-del-proyecto-us1068-millones-vaca-muerta-n6358923",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "ARCA amplió el régimen de información de cuentas financieras que intercambia con otros países",
+    "resumen": "Suma productos de dinero electrónico y ciertas inversiones indirectas en criptoactivos. Se aplicará a los datos de 2027.",
+    "link": "https://www.ambito.com/economia/arca-amplio-el-regimen-informacion-cuentas-financieras-que-intercambia-otros-paises-n6358926",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Brasil: el nuevo ministro de Hacienda presentará su equipo y el mercado busca señales sobre el rumbo fiscal",
+    "resumen": "Luiz Carlos Trabuco presentaría esta semana a sus colaboradores clave en Hacienda, con nombres como Samuel Pessôa y Felipe Salto en danza. Con perfiles técnicos y reconocidos por su visión fiscal, el foco será equilibrar las cuentas públicas.",
+    "link": "https://www.ambito.com/economia/brasil-el-nuevo-ministro-hacienda-presentara-su-equipo-y-el-mercado-busca-senales-el-rumbo-fiscal-n6358944",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Efecto El Niño: declaran la emergencia agropecuaria en Entre Ríos por inundaciones y en Salta por heladas",
+    "resumen": "La medida alcanza a productores ganaderos y apícolas de las islas entrerrianas, y a viñedos y fincas frutihortícolas de Cafayate y San Carlos.",
+    "link": "https://www.ambito.com/economia/efecto-el-nino-declaran-la-emergencia-agropecuaria-rios-inundaciones-y-salta-heladas-n6358927",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Diálogos de Wall Street: ¿peligra el rally de Navidad por la ofensiva contra los chips y una Fed más agresiva?",
+    "resumen": "¿Qué pasará con el rally de Navidad, Gekko? ¿Vuelve a suspenderse por culpa de una ley del Congreso? ¿Hasta dónde impacta una Fed que se volvió más agresiva justo cuando la economía y la inflación dan señales de desacelerarse?",
+    "link": "https://www.ambito.com/economia/dialogos-wall-street-peligra-el-rally-navidad-la-ofensiva-contra-los-chips-y-una-fed-mas-agresiva-n6358840",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "La inversión privada se hundió 16,8% desde inicios de 2025, su mayor caída en dos décadas: qué esperar en 2027",
+    "resumen": "Entre 2025 y 2026, la caída de la inversión restó 3,4 puntos porcentuales al PBI, casi el doble que durante la contracción de 2013-2014. Los economistas analizan las chances de una recuperación en 2027, en medio de la incertidumbre electoral.",
+    "link": "https://www.ambito.com/economia/la-inversion-privada-se-hundio-168-inicios-2025-su-mayor-caida-dos-decadas-que-esperar-2027-n6358766",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Javier Milei explicó por qué su programa económico evitó \"una catástrofe muchísimo peor que la del 2001-2002\"",
+    "resumen": "El Presidente defendió en cadena nacional el ajuste fiscal y la estrategia de financiamiento de su gestión. Según sus cálculos, sin esas medidas, los shocks que golpearon al país habrían provocado una hiperinflación, una caída del PBI del 15%, un desempleo del 30% y una pobrez...",
+    "link": "https://www.ambito.com/economia/javier-milei-explico-que-su-programa-economico-evito-una-catastrofe-muchisimo-peor-que-la-del-2001-2002-n6358894",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-22",
     "titulo": "Salarios y paritarias de metalúrgicos: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
     "resumen": "Los trabajadores recibirán una suba del 2% en enero y una nueva cuota del bono no remunerativo. Cuáles serán los salarios básicos por categoría y el ingreso mínimo garantizado.",
@@ -46,6 +130,62 @@
     "titulo": "Consumo deprimido: luego de otro año de caída en las ventas, los analistas no esperan un repunte en 2027",
     "resumen": "La pérdida de poder adquisitivo, el deterioro del empleo y las dificultades para acceder al crédito condicionan la recuperación. Mientras los hogares ajustan sus compras, las empresas buscan adaptarse a un mercado más chico.",
     "link": "https://www.ambito.com/economia/consumo-deprimido-luego-otro-ano-caida-las-ventas-los-analistas-no-esperan-un-repunte-2027-n6357078",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El Gobierno concretó la venta de AySA por u$s340 millones",
+    "resumen": "El Estado transfirió el 90% de las acciones de la compañía al consorcio privado que ganó la licitación. Los fondos se destinarán a afrontar vencimientos de deuda en enero.",
+    "link": "https://www.ambito.com/economia/el-gobierno-concreto-la-venta-aysa-us340-millones-n6358895",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Javier Milei anunció un \"muro\" de u$s120.000 millones para contener al dólar en 2027: los 6 pilares de la estrategia",
+    "resumen": "En cadena nacional, el Presidente detalló los recursos financieros y cambiarios con los que buscará afrontar eventuales turbulencias durante el año electoral. Además, aseguró que ya tiene cerrado el financiamiento para todo el próximo año y lanzó una advertencia a quienes apue...",
+    "link": "https://www.ambito.com/economia/javier-milei-argentina-contara-us120000-millones-2027-cualquier-intento-desestabilizacion-cambiaria-n6358880",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Dólares del colchón: los argentinos atesoraron u$s11.435 millones más en un año, ¿a cuánto asciende el stock total?",
+    "resumen": "Los datos del INDEC reflejan que la dolarización de los ahorros persiste, pese a las iniciativas del Gobierno para incentivar el ingreso de esos fondos al sistema financiero local.",
+    "link": "https://www.ambito.com/economia/dolares-del-colchon-los-argentinos-atesoraron-us11435-millones-mas-un-ano-a-cuanto-asciende-el-stock-n6358839",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Paritarias UTHGRA: Luis Barrionuevo cerró nuevos acuerdos salariales para gastronómicos",
+    "resumen": "El gremio acordó aumentos escalonados y sumas no remunerativas para trabajadores hoteleros, gastronómicos y de comedores. Los convenios alcanzan hasta mayo de 2027.",
+    "link": "https://www.ambito.com/economia/paritarias-uthgra-luis-barrionuevo-cerro-nuevos-acuerdos-salariales-gastronomicos-n6358832",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La confianza de los industriales cayó a mínimos de 2026: volvieron a empeorar expectativas de demanda y producción",
+    "resumen": "El consumo interno insuficiente se mantuvo como el principal factor que limita la producción, aunque creció la preocupación sobre la demanda externa insuficiente y la incertidumbre económica.",
+    "link": "https://www.ambito.com/economia/la-confianza-los-industriales-cayo-minimos-2026-volvieron-empeorar-expectativas-demanda-y-produccion-n6358800",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La Corte Suprema avaló la readecuación de cuotas de créditos UVA",
+    "resumen": "El máximo tribunal dejó firmes casi una veintena de sentencias que ordenaron modificar las condiciones de préstamos hipotecarios ante el desfasaje entre la inflación y los ingresos de los deudores.",
+    "link": "https://www.ambito.com/economia/la-corte-suprema-avalo-la-readecuacion-cuotas-creditos-uva-n6358785",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La deuda externa creció en el tercer trimestre, superó los u$s330.000 millones y representó el 42,5% del PBI",
+    "resumen": "Según datos oficiales del INDEC, el incremento respondió fundamentalmente a préstamos y títulos de deuda contraídos por sociedades no financieras, hogares e instituciones sin fines de lucro (ISFLSH).",
+    "link": "https://www.ambito.com/economia/la-deuda-externa-crecio-el-tercer-trimestre-supero-los-us330000-millones-y-represento-el-425-del-pbi-n6358751",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El consumo masivo marcó en noviembre su segunda suba interanual, aunque cayó respecto a octubre",
+    "resumen": "La mejora llega después de nueve caídas al hilo y no alcanza para revertir el saldo negativo del año: entre enero y noviembre acumula un retroceso del 1,9%.",
+    "link": "https://www.ambito.com/economia/el-consumo-masivo-marco-noviembre-su-segunda-suba-interanual-aunque-frente-octubre-cayo-n6358711",
     "fuente": "ambito"
   },
   {
