@@ -1,5 +1,40 @@
 [
   {
+    "fecha": "2026-12-24",
+    "titulo": "Canasta navideña 2026: subió 21%, cuánto cuesta y qué productos bajaron de precio",
+    "resumen": "Preparar la mesa de las fiestas será más caro que el año pasado, aunque algunos alimentos y bebidas pueden dar una sorpresa al momento de comprar.",
+    "link": "https://www.ambito.com/economia/canasta-navidena-2026-subio-21-cuanto-cuesta-y-que-productos-bajaron-precio-n6354152",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "Canasta navideña: cuánto cuesta armar la mesa dulce y qué productos no pueden faltar",
+    "resumen": "Pan dulce, budines, turrones y espumantes concentran el presupuesto de la mesa dulce navideña, con opciones que varían según la elección de productos nacionales o importados.",
+    "link": "https://www.ambito.com/economia/canasta-navidena-cuanto-cuesta-armar-la-mesa-dulce-y-que-productos-no-pueden-faltar-n6354382",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "Salarios: Aceiteros acordó en paritaria un sueldo mínimo de $2,9 millones",
+    "resumen": "El gremio selló las paritarias del 2027. El haber inicial (peón) será de $2.854.992 en enero de 2027 y de $2.936.563 en marzo de 2027. En abril se efectuará una revisión del acuerdo.",
+    "link": "https://www.ambito.com/economia/salarios-aceiteros-acordo-paritaria-un-sueldo-minimo-29-millones-n6359522",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "El BCRA dispuso asueto para bancos y entidades financieras el 31 de diciembre",
+    "resumen": "Lo hizo luego del reclamo de la Asociación Bancaria y en línea con las medidas establecidas para el resto de la Administración Pública Nacional.",
+    "link": "https://www.ambito.com/economia/el-bcra-dispuso-feriado-bancos-y-entidades-financieras-el-31-diciembre-n6359441",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "Lo que se dice en las mesas: el Gobierno cierra el año como si hubiera ganado el Gordo y la city hace sus apuestas",
+    "resumen": "El mercado busca aprovechar las próximas dos mini semanas de operaciones. Muchas posiciones ya cerradas a la espera del 2027. Uno que otro ajuste, pero no grandes decisiones.",
+    "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-gobierno-cierra-el-ano-como-si-hubiera-ganado-el-gordo-y-la-city-hace-sus-apuestas-n6359319",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-23",
     "titulo": "Cae la confianza del campo y crece el desencanto con Javier Milei: las expectativas de inversión retroceden un 30%",
     "resumen": "Según un relevamiento de la Universidad Austral, la predisposición a invertir retrocedió un 30% en los últimos dos meses. El deterioro de los márgenes productivos y de la situación financiera de las empresas explica la mayor cautela del sector.",
@@ -81,6 +116,41 @@
     "titulo": "Javier Milei explicó por qué su programa económico evitó \"una catástrofe muchísimo peor que la del 2001-2002\"",
     "resumen": "El Presidente defendió en cadena nacional el ajuste fiscal y la estrategia de financiamiento de su gestión. Según sus cálculos, sin esas medidas, los shocks que golpearon al país habrían provocado una hiperinflación, una caída del PBI del 15%, un desempleo del 30% y una pobrez...",
     "link": "https://www.ambito.com/economia/javier-milei-explico-que-su-programa-economico-evito-una-catastrofe-muchisimo-peor-que-la-del-2001-2002-n6358894",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Más presión sobre las pymes: ARCA fiscaliza retenciones a las exportaciones de servicios entre 2019 y 2021",
+    "resumen": "Las compañías tienen apenas diez días para abonar o impugnar ante ARCA estos reclamos retroactivos sobre retenciones, cuestionados legalmente por su rango normativo inferior.",
+    "link": "https://www.ambito.com/economia/mas-presion-las-pymes-arca-fiscaliza-retenciones-las-exportaciones-servicios-2019-y-2021-n6359206",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Plazo fijo: cuánto ganás al invertir $1.000.000 tras el aumento de las tasas",
+    "resumen": "Los bancos actualizaron sus rendimientos para fin de año y vuelven a tentar a quienes buscan resguardar liquidez sin asumir grandes riesgos.",
+    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-ganas-al-invertir-1000000-el-aumento-las-tasas-n6358982",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "El turismo receptivo cayó por primera vez en 2026, mientras los viajes al exterior tocaron mínimos en cinco meses",
+    "resumen": "La llegada de extranjeros al país fue la más baja desde octubre de 2025. Asimismo, también hubo una merma en los viajes de los argentinos a otros países.",
+    "link": "https://www.ambito.com/economia/el-turismo-receptivo-cayo-primera-vez-2026-mientras-los-viajes-al-exterior-tocaron-minimos-cinco-meses-n6359286",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "La desigualdad creció en el tercer trimestre y el salario medio de los trabajadores es de $1,2 millones",
+    "resumen": "El coeficiente de Gini se ubicó en 0,435 durante el tercer trimestre frente al 0,431 del mismo período de 2025. Mientras el salario medio quedó 20,6% debajo de la canasta de una familia promedio.",
+    "link": "https://www.ambito.com/economia/la-desigualdad-crecio-el-tercer-trimestre-y-el-salario-medio-los-trabajadores-es-12-millones-n6359278",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Dudas de las calificadoras sobre el superávit fiscal de 2027: ponen el foco en la proyección del PBI",
+    "resumen": "El mercado es escéptico respecto del crecimiento del 4% que pronostica el Gobierno para el año que viene. FIX espera un incremento del PBI del 1,1%.",
+    "link": "https://www.ambito.com/economia/dudas-las-calificadoras-el-superavit-fiscal-2027-ponen-el-foco-la-proyeccion-del-pbi-n6359174",
     "fuente": "ambito"
   },
   {
@@ -1338,13 +1408,6 @@
   },
   {
     "fecha": "2026-12-10",
-    "titulo": "Canasta navideña 2026: subió 21%, cuánto cuesta y qué productos bajaron de precio",
-    "resumen": "Preparar la mesa de las fiestas será más caro que el año pasado, aunque algunos alimentos y bebidas pueden dar una sorpresa al momento de comprar.",
-    "link": "https://www.ambito.com/economia/canasta-navidena-2026-subio-21-cuanto-cuesta-y-que-productos-bajaron-precio-n6354152",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-12-10",
     "titulo": "La inflación fue de 3,7% interanual en EEUU y confirma el mensaje restrictivo de la Fed",
     "resumen": "El dato de noviembre se conoce un día después de que la Reserva Federal subiera las tasas y enviará una señal \"hawkish\" que hizo que el mercado recalibrara sus expectativas para 2027.",
     "link": "https://www.ambito.com/economia/la-inflacion-fue-37-interanual-eeuu-y-confirma-el-mensaje-restrictivo-la-fed-n6354374",
@@ -1355,13 +1418,6 @@
     "titulo": "La inflación en CABA desaceleró al 1,6% en noviembre, el nivel más bajo en 15 meses",
     "resumen": "La suba de precios en la Ciudad de Buenos Aires fue del 1,6% el mes pasado. Detrás se encontró una fuerte baja del 4,4% en los productos estacionales.",
     "link": "https://www.ambito.com/economia/la-inflacion-caba-desacelero-al-16-noviembre-el-nivel-mas-15-meses-n6354385",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-12-10",
-    "titulo": "Canasta navideña: cuánto cuesta armar la mesa dulce y qué productos no pueden faltar",
-    "resumen": "Pan dulce, budines, turrones y espumantes concentran el presupuesto de la mesa dulce navideña, con opciones que varían según la elección de productos nacionales o importados.",
-    "link": "https://www.ambito.com/economia/canasta-navidena-cuanto-cuesta-armar-la-mesa-dulce-y-que-productos-no-pueden-faltar-n6354382",
     "fuente": "ambito"
   },
   {
