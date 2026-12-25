@@ -1,5 +1,19 @@
 [
   {
+    "fecha": "2026-12-25",
+    "titulo": "Qué economía se espera para 2027",
+    "resumen": "A pesar del viento de cola, la economía real cruje",
+    "link": "https://www.pagina12.com.ar/2026/12/23/que-economia-se-espera-para-2027/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-25",
+    "titulo": "Ni las compras navideñas levantaron las ventas de los comercios",
+    "resumen": "Los descuentos y cuotas no alcanzaron",
+    "link": "https://www.pagina12.com.ar/2026/12/25/ni-las-compras-navidenas-levantaron-las-ventas-de-los-comercios/",
+    "fuente": "pagina12"
+  },
+  {
     "fecha": "2026-12-24",
     "titulo": "El Banco Central decretó asueto bancario para el 31 de diciembre",
     "resumen": "La Bancaria cuestionó la decisión",
@@ -29,13 +43,6 @@
   },
   {
     "fecha": "2026-12-24",
-    "titulo": "Qué economía se espera para 2027",
-    "resumen": "A pesar del viento de cola, la economía real cruje",
-    "link": "https://www.pagina12.com.ar/2026/12/23/que-economia-se-espera-para-2027/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-12-24",
     "titulo": "Empeoró la distribución del ingreso según Indec",
     "resumen": "El coeficiente de Gini del tercer trimestre se ubicó en un valor de 0,435",
     "link": "https://www.pagina12.com.ar/2026/12/23/empeoro-la-distribucion-del-ingreso-segun-indec/",
@@ -53,6 +60,13 @@
     "titulo": "Una pérdida del 32% desde 2024",
     "resumen": "El bono a los jubilados sigue congelado en $70 mil. 35 meses sin actualización",
     "link": "https://www.pagina12.com.ar/2026/12/23/una-perdida-del-32-desde-2024/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "El consumo sigue marcha atrás",
+    "resumen": "Mostró en noviembre una baja interanual de 1,9%",
+    "link": "https://www.pagina12.com.ar/2026/12/24/el-consumo-sigue-marcha-atras/",
     "fuente": "pagina12"
   },
   {
