@@ -1,5 +1,215 @@
 [
   {
+    "fecha": "2026-12-29",
+    "titulo": "Aerolíneas Argentinas desvía sus vuelos a Miami para evitar el espacio aéreo cubano",
+    "resumen": "La aerolínea de bandera desvió sus rutas hacia la ciudad norteamericana para evitar el espacio aéreo cubano tras el bombardeo en La Habana. Los vuelos operan, pero el trayecto ya no es el mismo",
+    "link": "https://www.infobae.com/economia/2026/12/29/aerolineas-argentinas-desvia-sus-vuelos-a-miami-para-evitar-el-espacio-aereo-cubano/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "De cuánto serán las Pensiones No Contributivas de ANSES en enero 2027",
+    "resumen": "Los beneficiarios recibirán un incremento del 1,52% en el primer mes del año, en línea con la inflación de noviembre registrada por el Indec, y los titulares del haber mínimo también cobrarán el bono extraordinario de $70.000",
+    "link": "https://www.infobae.com/economia/2026/12/29/de-cuanto-seran-las-pensiones-no-contributivas-de-anses-en-enero-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Una convocatoria para cubrir unos 100 puestos de trabajo generó dos cuadras de fila: qué requisitos pedían",
+    "resumen": "Se trata de la búsqueda de una empresa de seguridad que necesita incorporar vigiladores. Entre las condiciones exigidas figuraban experiencia previa y secundario completo",
+    "link": "https://www.infobae.com/economia/2026/12/29/una-convocatoria-para-cubrir-unos-100-puestos-de-trabajo-genero-dos-cuadras-de-fila-que-requisitos-pedian/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Aumenta el colectivo en la Provincia de Buenos Aires y en CABA: a cuánto llegará el boleto mínimo desde enero",
+    "resumen": "Después de las fiestas, aumentará el pasaje en ambas jurisdicciones, por encima de la inflación. Las líneas nacionales mantienen sus tarifas congeladas desde julio por decisión del Gobierno, por lo que la brecha entre ambos sistemas se duplicará",
+    "link": "https://www.infobae.com/economia/2026/12/29/aumenta-el-colectivo-en-la-provincia-de-buenos-aires-y-en-caba-a-cuanto-llegara-el-boleto-minimo-desde-enero/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Las acciones argentinas repuntan a pesar de la tendencia negativa de Wall Street",
+    "resumen": "El MSCI Merval sube 0,8% y las acciones ligadas al sector petrolero encabezaban la tendencia. Diciembre se proyecta como el mes más positivo en un año adverso para los inversores",
+    "link": "https://www.infobae.com/economia/2026/12/29/las-acciones-argentinas-repuntan-a-pesar-de-la-tendencia-negativa-de-wall-street/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Retenciones al agro: qué cambia desde enero y cuánto le costará al Estado la baja gradual que anunció Milei",
+    "resumen": "El Gobierno anunció en mayo un esquema escalonado de reducciones hasta 2028. El campo se encamina a una campaña récord, con ingresos de divisas proyectados en USD 42.000 millones para 2026/27, el mayor registro histórico del sector",
+    "link": "https://www.infobae.com/economia/2026/12/29/retenciones-al-agro-que-cambia-desde-enero-y-cuanto-le-costara-al-estado-la-baja-gradual-que-anuncio-milei/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Milei endureció los controles para recontratar empleados públicos desvinculados",
+    "resumen": "El Decreto 1540/2026 fija una restricción mínima de cinco años para nuevos acuerdos de salida con compensación y exige aval previo para ciertos reingresos dentro de los 12 meses",
+    "link": "https://www.infobae.com/economia/2026/12/29/milei-endurecio-los-controles-para-recontratar-empleados-publicos-desvinculados/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "El riesgo país de Argentina sube por tercer día consecutivo y vuelve a superar los 800 puntos",
+    "resumen": "La caída de los mercados internacionales y la suba de tasas de los bonos de los EEUU influye en el desempeño negativo de los títulos públicos. El indicador de JP Morgan alcanza los 803 puntos básicos",
+    "link": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-de-argentina-sube-por-tercer-dia-consecutivo-y-vuelve-a-superar-los-800-puntos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Cuánto cobrarán las empleadas domésticas en enero 2027",
+    "resumen": "La escala vigente mantiene los valores de diciembre tras el último incremento de 1,6 %, con diferencias según categoría y modalidad de contratación",
+    "link": "https://www.infobae.com/economia/2026/12/29/cuanto-cobraran-las-empleadas-domesticas-en-enero-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Impulsadas por el gasoil, las ventas de combustible al público crecieron en noviembre",
+    "resumen": "El desempeño fue dispar entre las distintas jurisdicciones. En los primeros 11 meses del año, el volumen comercializado alcanzó su nivel más bajo para ese período desde 2021",
+    "link": "https://www.infobae.com/economia/2026/12/29/impulsadas-por-el-gasoil-las-ventas-de-combustible-al-publico-crecieron-en-noviembre/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Posible hackeo: una de las principales billeteras cripto de la Argentina lleva 38 horas sin permitir retiros de sus usuarios",
+    "resumen": "La empresa aseguró que no hubo pérdida de fondos ni exposición de datos personales. Su página de estado programó un mantenimiento del sistema que se extendió mucho más allá de lo habitual",
+    "link": "https://www.infobae.com/economia/2026/12/29/posible-hackeo-una-de-las-principales-billeteras-cripto-de-la-argentina-lleva-38-horas-sin-permitir-retiros-de-sus-usuarios/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "YPF Luz compró un parque eólico en Chubut y quiere convertirse en la proveedora de energía de los data centers",
+    "resumen": "La empresa de energía eléctrica de YPF se quedó con el Parque Eólico Kosten en Chubut. Marín ya negocia con las mayores tecnológicas del mundo para posicionarla como proveedora de energía de los data centers que evalúan instalarse en la Argentina",
+    "link": "https://www.infobae.com/economia/2026/12/29/ypf-luz-compro-un-parque-eolico-en-chubut-y-quiere-convertirse-en-la-proveedora-de-energia-de-los-data-centers/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Menos empleo, bajo crecimiento y preocupación por la política: cómo llegan los empresarios a 2027",
+    "resumen": "Según un relevamiento de LIDE Argentina, solo el 19% de las empresas prevé incorporar personal y casi nueve de cada diez proyectan una expansión económica de hasta el 2% o nula",
+    "link": "https://www.infobae.com/economia/2026/12/29/menos-empleo-bajo-crecimiento-y-preocupacion-por-la-politica-como-llegan-los-empresarios-a-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Nuevos importadores y cupos multiplicados: la polémica detrás del reparto de autos sin arancel para 2027",
+    "resumen": "El cupo de 50.000 autos híbridos y eléctricos sigue generando controversia. El método elegido para la asignación de unidades del año próximo permite maniobras que rompen la reglamentación del Gobierno. Hasta el 20 de enero se pueden presentar revisiones",
+    "link": "https://www.infobae.com/economia/2026/12/29/nuevos-importadores-y-cupos-multiplicados-la-polemica-detras-del-reparto-de-autos-sin-arancel-para-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "La dramática situación por las inundaciones en una ciudad correntina que vive del turismo: “El daño es enorme”",
+    "resumen": "La crecida del río Paraná comprometió la economía de Paso de la Patria, fuertemente vinculada con la pesca deportiva que atrae visitantes argentinos y extranjeros",
+    "link": "https://www.infobae.com/economia/2026/12/29/la-dramatica-situacion-por-las-inundaciones-en-una-ciudad-correntina-que-vive-del-turismo-el-dano-es-enorme/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Plazo fijo: cuánto pagan los principales bancos por depósitos de $1 millón",
+    "resumen": "Las entidades ofrecen tasas de entre 16% y 24,25% para colocaciones a 30 días. El resultado bruto varía según el banco y puede superar los $19.900 de intereses por cada millón invertido",
+    "link": "https://www.infobae.com/economia/2026/12/29/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "RIMI CABA: diciembre y nuevas oportunidades de inversión para las Pymes",
+    "resumen": "El programa contempla exenciones en Impuesto de Sellos, beneficios sobre tributos inmobiliarios y un pago a cuenta de Ingresos Brutos equivalente al 25% de la inversión. Los montos mínimos exigidos varían según la categoría de empresa y el tipo de proyecto",
+    "link": "https://www.infobae.com/opinion/2026/12/29/rimi-caba-diciembre-y-nuevas-oportunidades-de-inversion-para-las-pymes/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Argentina LNG y el valor de haber llegado a la decisión de invertir",
+    "resumen": "El proyecto prevé dos unidades flotantes con capacidad conjunta de 12 millones de toneladas anuales de gas natural licuado, cuyo inicio operativo está previsto entre 2030 y 2031",
+    "link": "https://www.infobae.com/opinion/2026/12/29/argentina-lng-y-el-valor-de-haber-llegado-a-la-decision-de-invertir/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Las exportaciones argentinas superarán este año los USD 100.000 millones, impulsadas por el petróleo",
+    "resumen": "Las ventas externas alcanzarían un récord acumuan un aumento de USD 38.300 millones en los últimos tres años, el mayor salto exportador de las últimas dos décadas",
+    "link": "https://www.infobae.com/economia/2026/12/29/las-exportaciones-argentinas-superaran-este-ano-los-usd-100000-millones-impulsadas-por-el-petroleo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Buscan trabajadores para el megaproyecto que llevará GNL argentino al mundo: qué puestos ofrecen y cómo postularse",
+    "resumen": "Las primeras búsquedas apuntan a la etapa operativa del buque que iniciará exportaciones de gas natural licuado desde el Golfo San Matías en octubre de 2027",
+    "link": "https://www.infobae.com/economia/2026/12/29/buscan-trabajadores-para-el-megaproyecto-que-llevara-gnl-argentino-al-mundo-que-puestos-ofrecen-y-como-postularse/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Es argentino, vive en Japón y mostró cuánto le cuesta hacer milanesas caseras: el ticket se viralizó",
+    "resumen": "Un creador de contenido exhibió el precio de los ingredientes para preparar un clásico de la cocina rioplatense en el país asiático. El resultado expuso una brecha con la canasta local",
+    "link": "https://www.infobae.com/economia/2026/12/29/es-argentino-vive-en-japon-y-mostro-cuanto-le-cuesta-hacer-milanesas-caseras-el-ticket-se-viralizo/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "ANSES: quiénes cobran hoy, martes 29 de diciembre de 2026",
+    "resumen": "El organismo previsional completa el calendario de diciembre con pagos de la Prestación por Desempleo, el refuerzo de la Tarjeta Alimentar y asignaciones disponibles hasta enero",
+    "link": "https://www.infobae.com/economia/2026/12/29/anses-quienes-cobran-hoy-martes-29-de-diciembre-de-2026/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "El Gobierno extendió el régimen que exime a los colegios privados de pagar contribuciones patronales",
+    "resumen": "La disposición mantiene las alícuotas previas para instituciones incorporadas a la enseñanza oficial y busca limitar efectos sobre cuotas familiares y presupuestos provinciales",
+    "link": "https://www.infobae.com/economia/2026/12/29/el-gobierno-extendio-el-regimen-que-exime-a-los-colegios-privados-de-pagar-contribuciones-patronales/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "El Gobierno anunció que aplicará descuentos de hasta 25% en luz y gas para 2027: quiénes podrán acceder",
+    "resumen": "La asistencia se aplicará sobre los consumos base de los hogares registrados en el régimen de Subsidios Energéticos Focalizados. La Secretaría de Energía definirá en cada período el porcentaje, los servicios alcanzados y la duración de la bonificación",
+    "link": "https://www.infobae.com/economia/2026/12/29/el-gobierno-anuncio-que-aplicara-descuentos-de-hasta-25-en-luz-y-gas-para-2027-quienes-podran-acceder/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "El riesgo país aflojó, pero el mercado aún teme un default en 2028 y exige tasas del 16% ante las dudas electorales",
+    "resumen": "Los inversores siguen con una fuerte desconfianza sobre lo que podría ocurrir con la deuda en caso de una victoria kirchnerista. Un título similar que vence en 2027 rinde menos de 3%",
+    "link": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-aflojo-pero-el-mercado-aun-teme-un-default-en-2028-y-exige-tasas-del-16-ante-las-dudas-electorales/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Un índice privado que mide precios semana a semana marcó en diciembre la inflación más baja en 13 años",
+    "resumen": "El estimador de alta frecuencia de Alphacast anticipa, hasta ahora, el nivel más bajo en el ritmo de aumento de precios desde 2013. Otra consultora registró dos semanas de deflación en alimentos y bebidas",
+    "link": "https://www.infobae.com/economia/2026/12/29/un-indice-privado-que-mide-precios-semana-a-semana-marco-en-diciembre-la-inflacion-mas-baja-en-13-anos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Cuenta regresiva final: ya se termina la opción de pagar peajes en efectivo, pero habrá un esquema especial para ir a la Costa",
+    "resumen": "Desde el 1° de enero, las rutas y autopistas nacionales deberán operar con sistemas de cobro electrónico. TelePase será la opción más conveniente",
+    "link": "https://www.infobae.com/economia/2026/12/29/cuenta-regresiva-final-ya-se-termina-la-opcion-de-pagar-peajes-en-efectivo-pero-habra-un-esquema-especial-para-ir-a-la-costa/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Créditos hipotecarios: cuánto se necesita para comprar una vivienda y qué bancos ofrecen las cuotas iniciales más bajas",
+    "resumen": "Las líneas UVA exigen ingresos mensuales elevados y un anticipo de entre 20% y 30% del valor de la propiedad. El plazo, la condición de cliente y el monto financiado inciden en el pago mensual y en los requisitos de acceso",
+    "link": "https://www.infobae.com/economia/2026/12/29/creditos-hipotecarios-cuanto-se-necesita-para-comprar-una-vivienda-y-que-bancos-ofrecen-las-cuotas-iniciales-mas-bajas/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales por una ley clave de EEUU",
+    "resumen": "Wall Street operó con cautela ante la restricción a las ventas de tecnología a China y aguarda una definición de Trump. En el plano local, el dólar se mantuvo estable y el mercado proyecta el pago de deuda de enero",
+    "link": "https://www.infobae.com/economia/2026/12/29/la-argentina-termina-el-ano-con-calma-cambiaria-y-financiera-pese-a-las-dudas-globales-por-una-ley-clave-de-eeuu/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "No importa terminar con la desigualdad de los ingresos, importa terminar con la pobreza",
+    "resumen": "Cada vez que se conoce un nuevo dato sobre la brecha entre ricos y pobres, aparece el mismo reflejo: hay que redistribuir más para achicarla. Pero esa obsesión parte de una confusión de fondo",
+    "link": "https://www.infobae.com/opinion/2026/12/29/no-importa-terminar-con-la-desigualdad-de-los-ingresos-importa-terminar-con-la-pobreza/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2026-12-28",
     "titulo": "Autos 0 km sin vender: cuántos son y qué podría pasar con los fabricados en 2025",
     "resumen": "Hay unos 140.000 autos nuevos estacionados  esperando comprador. Menos del 10% son del año pasado. Oportunidad para usuarios y pérdida para marcas y concesionarios",
@@ -15,8 +225,8 @@
   },
   {
     "fecha": "2026-12-28",
-    "titulo": "Las acciones y los bonos argentinos operan con bajas, en una rueda pendiente de la renovada tensión internacional por Cuba",
-    "resumen": "El índice MSCI Merval cae 2,1% y los ADR exhiben cifras mixtas. Los bonos en dólares ceden 0,2% y el riesgo país avanza a 795 puntos básicos",
+    "titulo": "Las acciones argentinas operaron con bajas, en una rueda pendiente de la renovada tensión internacional por Cuba",
+    "resumen": "El índice MSCI Merval cayó 2,1% y los ADR exhibieron mayoría de pérdidas. Los bonos en dólares terminaron dispares y el riesgo país avanzó a 794 puntos básicos",
     "link": "https://www.infobae.com/economia/2026/12/28/las-acciones-y-los-bonos-argentinos-operan-con-leves-bajas-en-una-rueda-pendiente-de-la-renovada-tension-internacional-por-cuba/",
     "fuente": "infobae"
   },
@@ -207,6 +417,13 @@
     "titulo": "El crecimiento de la India y el mercado chino: ¿dónde están las mejores oportunidades para la Argentina?",
     "resumen": "Los aceites vegetales asoman como la vía más firme para ampliar ventas, aunque persisten trabas arancelarias y la harina de soja también necesita compradores",
     "link": "https://www.infobae.com/economia/2026/12/28/el-crecimiento-de-la-india-y-el-mercado-chino-donde-estan-las-mejores-oportunidades-para-la-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Los activos argentinos acompañaron la cautela externa: subió el riesgo país y cayeron las acciones",
+    "resumen": "El índice MSCI Merval cayó 2,1%, detrás de las bajas de Wall Street. El riesgo país avanzó a 794 puntos. El dólar continuó a $1.655 para la venta en el Banco Nación y el BCRA no efectuó compras en el mercado",
+    "link": "https://www.infobae.com/economia/2026/12/28/los-activos-argentinos-acompanaron-la-cautela-externa-subio-el-riesgo-pais-y-cayeron-las-acciones/",
     "fuente": "infobae"
   },
   {
@@ -25848,125 +26065,6 @@
     "titulo": "Cavallo criticó la falta de “ortodoxia monetaria” del Gobierno y volvió a pedir la eliminación total del cepo al dólar",
     "resumen": "El ex ministro de Economía insistió con la liberación del movimiento de capitales y fijar reglas monetarias claras para complementar el equilibrio fiscal y reducir el riesgo país de cara a las elecciones presidenciales",
     "link": "https://www.infobae.com/economia/2026/08/31/cavallo-critico-la-falta-de-ortodoxia-monetaria-del-gobierno-y-volvio-a-pedir-la-eliminacion-total-del-cepo-al-dolar/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "El consumo mostró signos de recuperación, pero analistas advierten que aún no hay cambio de tendencia",
-    "resumen": "La demanda registró una leve mejora el mes pasado, aunque la pérdida de poder adquisitivo y la cautela de los hogares limitan cualquier señal de reactivación sostenida",
-    "link": "https://www.infobae.com/economia/2026/08/30/el-consumo-mostro-signos-de-recuperacion-pero-analistas-advierten-que-aun-no-hay-cambio-de-tendencia/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "“Riesgo chino” y desafío tecnológico: por qué EEUU dice que es negativa la expansión de algunas empresas en la Argentina",
-    "resumen": "Expertos internacionales advirtieron sobre cuestiones de seguridad y recomendaron repensar la relación entre Estado, empresas y universidades para impulsar el desarrollo, pasando del “agujero negro” de la decadencia a la “caja negra” del progreso",
-    "link": "https://www.infobae.com/economia/2026/08/30/riesgo-chino-y-desafio-tecnologico-en-argentina-por-que-eeuu-dice-que-es-negativa-la-expansion-de-algunas-empresas-en-la-argentina/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Créditos hipotecarios, dólares del colchón y rutas: las apuestas del Gobierno para reactivar la economía sin aumentar el gasto",
-    "resumen": "El ministro de Economía, Luis Caputo, sostuvo que trabajan para que el “crecimiento sea cada vez mayor”, pero reconoció que el accionar de la oposición afecta la evolución del programa",
-    "link": "https://www.infobae.com/economia/2026/08/30/creditos-hipotecarios-dolares-del-colchon-y-rutas-las-apuestas-del-gobierno-para-reactivar-la-economia-sin-aumentar-el-gasto/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "El mercado de autos de la Argentina rumbo a un modelo tripartito: ganadores y perdedores de la apertura a la importación",
-    "resumen": "Cuando asumió el Gobierno de Javier Milei, el 70% de los autos que se vendían en Argentina eran nacionales. Primero subieron los brasileños y ahora los importados de extrazona. Asoma una división en cuotas parejas",
-    "link": "https://www.infobae.com/economia/2026/08/30/el-mercado-de-autos-de-la-argentina-rumbo-a-un-modelo-tripartito-ganadores-y-perdedores-de-la-apertura-a-la-importacion/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Hernán Lacunza: “Entrar al año electoral con reservas escuálidas y tipo de cambio estresado es demasiado temerario”",
-    "resumen": "El exministro de Economía y precandidato presidencial reiteró que el Pro debe ir separado de La Libertad Avanza. Sobre la morosidad crediticia dijo: “no podemos dejar a 6 millones de personas en la banquina”",
-    "link": "https://www.infobae.com/economia/2026/08/30/hernan-lacunza-entrar-al-ano-electoral-con-reservas-escualidas-y-tipo-de-cambio-estresado-es-demasiado-temerario/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Milagros Gismondi, de Invecq Consultores: “Sin dudas, el mercado laboral es el eslabón más débil del programa económico”",
-    "resumen": "La economista jefe del estudio privado analizó en diálogo con Infobae la desaceleración de la suba de los precios, la heterogeneidad de la actividad sectorial, la mora crediticia y las señales del frente cambiario",
-    "link": "https://www.infobae.com/economia/2026/08/30/milagros-gismondi-de-invecq-consultores-sin-dudas-el-mercado-laboral-es-el-eslabon-mas-debil-del-gobierno/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Santa Fe Business Forum: nueva edición del ya tradicional evento que busca fortalecer la competitividad y abrir nuevos mercados",
-    "resumen": "La provincia reunirá en Rosario a compradores, inversores y firmas de múltiples países en una agenda de cinco días con rondas comerciales, un espacio para financiamiento y charlas técnicas, además de actividades en la capital",
-    "link": "https://www.infobae.com/economia/2026/08/30/santa-fe-business-forum-nueva-edicion-del-ya-tradicional-evento-que-busca-fortalecer-la-competitividad-y-abrir-nuevos-mercados/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Caputo en el G20 de EEUU: reunión con Bessent, encuentro con Georgieva y defensa del programa de ajuste",
-    "resumen": "El ministro de Economía viaja a Carolina del Norte para participar de la reunión de jefes de Finanzas, que estará atravesada por la crisis en Medio Oriente y la situación económica de Estados Unidos",
-    "link": "https://www.infobae.com/economia/2026/08/30/caputo-en-el-g20-de-eeuu-reunion-con-bessent-encuentro-con-georgieva-y-defensa-del-programa-de-ajuste/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Las dos caras de la economía: se acelera la baja de la inflación, pero también la demanda de dólares",
-    "resumen": "La mayor incertidumbre política no solo impulsó el riesgo país por sobre los 500 puntos; también aumentó la demanda de divisas por cobertura antes de lo esperado. El Gobierno avanza de a poco con medidas para reactivar e impulsar una mejora de los ingresos",
-    "link": "https://www.infobae.com/economia/2026/08/30/las-dos-caras-de-la-economia-se-acelera-la-baja-de-la-inflacion-pero-tambien-la-demanda-de-dolares/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Clima de Negocios: elección caliente en la aristocracia rural, entre denuncias, “guerra” de ex aliados y la mirada atenta del Gobierno",
-    "resumen": "La Sociedad Rural Argentina llega a la elección del 9 de septiembre con una interna sin precedentes: Nicolás Pino y Marcos Pereda Born, ex socios de fórmula, se disputan la presidencia con acusaciones por supuestas irregularidades millonarias en un contrato tecnológico. Cosech...",
-    "link": "https://www.infobae.com/economia/2026/08/30/clima-de-negocios-eleccion-caliente-en-la-aristocracia-rural-entre-denuncias-guerra-de-ex-aliados-y-la-mirada-atenta-del-gobierno/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Cuántos impuestos menos pagaría una empresa industrial argentina si funcionara en Brasil o México",
-    "resumen": "Una entidad fabril advirtió por distorsiones fiscales que alteran precios, castigan a las pymes y profundizan desventajas frente a otros mercados de la región",
-    "link": "https://www.infobae.com/economia/2026/08/30/cuantos-impuestos-menos-pagaria-una-empresa-industrial-argentina-si-funcionara-en-brasil-o-mexico/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Cinco cambios estructurales reabren en la Argentina el desafío de crear empresas",
-    "resumen": "La apertura económica, la redefinición del Estado, los nuevos motores del crecimiento, la eventual normalización financiera y la inteligencia artificial plantean una reasignación de capital y empleo hacia actividades de mayor productividad",
-    "link": "https://www.infobae.com/opinion/2026/08/30/cinco-cambios-estructurales-reabren-en-la-argentina-el-desafio-de-crear-empresas/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "El fisco cobra más rápido de lo que la pyme puede reaccionar",
-    "resumen": "El régimen tributario prevé un plazo acotado para oponer excepciones y obliga a reunir respaldo contable y asistencia legal en tiempo récord, con menor capacidad de reacción que las compañías de mayor escala",
-    "link": "https://www.infobae.com/opinion/2026/08/30/el-fisco-cobra-mas-rapido-de-lo-que-la-pyme-puede-reaccionar/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "La paradoja de la cuota de carne que anunció Donald Trump: Argentina pierde ventajas y Brasil gana una oportunidad",
-    "resumen": "Aunque Milei es su principal aliado en la región y tiene una mala relación con Lula, el jefe de la Casa Blanca anticipó una medida que impulsaría de inmediato las exportaciones brasileñas",
-    "link": "https://www.infobae.com/economia/2026/08/29/la-paradoja-de-la-cuota-de-carne-que-anuncio-donald-trump-argentina-perderia-competitividad-y-brasil-gana-una-oportunidad/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Recalculando: las consultoras proyectan una inflación más baja en agosto, incluso inferior al 1,5 por ciento",
-    "resumen": "Volvieron a bajar sus estimaciones de variación del IPC del octavo mes. Ayudaron menores presiones de alimentos y bebidas y del servicio de electricidad",
-    "link": "https://www.infobae.com/economia/2026/08/30/recalculando-las-consultoras-proyectan-una-inflacion-mas-baja-en-agosto-incluso-inferior-al-15-por-ciento/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Con impulso del acuerdo Mercosur-UE, las exportaciones argentinas al bloque europeo crecieron casi 20% en lo que va de 2026",
-    "resumen": "La vigencia desde mayo del acuerdo interino coincidió con un salto de las ventas del país al bloque europeo, en un año en el que el comercio exterior también crece por por energía, agroindustria y manufacturas",
-    "link": "https://www.infobae.com/economia/2026/08/30/con-impulso-del-acuerdo-mercosur-ue-las-exportaciones-argentinas-al-bloque-europeo-crecieron-casi-20-en-lo-que-va-de-2026/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Nuevos créditos hipotecarios: qué es el FGS de la Anses y cómo se utilizará para financiar los préstamos a las familias",
-    "resumen": "Se trata del fondo que administra el organismo y que respalda al sistema previsional. El Gobierno destinará $2 billones de ese patrimonio para fondear a los bancos y ampliar el crédito hipotecario en el país",
-    "link": "https://www.infobae.com/economia/2026/08/30/nuevos-creditos-hipotecarios-que-es-el-fgs-de-la-anses-y-como-se-utilizara-para-financiar-los-prestamos-a-las-familias/",
     "fuente": "infobae"
   }
 ]

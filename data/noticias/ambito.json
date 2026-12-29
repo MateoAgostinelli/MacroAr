@@ -1,5 +1,82 @@
 [
   {
+    "fecha": "2026-12-29",
+    "titulo": "La inflación de la zona euro se desaceleró, pero la energía se disparó 18% y los alimentos subieron 5,1%",
+    "resumen": "Las diferencias entre países son amplias, con Lituania, Bulgaria e Italia a la cabeza. Alemania es la excepción entre las grandes economías.",
+    "link": "https://www.ambito.com/economia/la-inflacion-la-zona-euro-se-desacelero-pero-la-energia-se-disparo-18-y-los-alimentos-subieron-51-n6360642",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "La industria textil acumula una caída del 17% en 2026, pese a encadenar dos rebotes mensuales consecutivos",
+    "resumen": "La actividad textil creció 1,3% interanual en octubre, pero aún opera 39,5% por debajo del mismo mes de 2023, según datos de Fundación ProTejer. El sector perdió casi 31.500 empleos y explicó casi uno de cada cuatro cierres de empresas industriales.",
+    "link": "https://www.ambito.com/economia/la-industria-textil-acumula-una-caida-del-17-2026-pese-encadenar-dos-rebotes-mensuales-consecutivos-n6360369",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Enero llega con aumentos en colectivos, alquileres, prepagas y otros servicios: cómo impactará en el bolsillo",
+    "resumen": "El Estado y las empresas ya definieron los incrementos de tarifas y servicios clave para el primer mes del año. Los nuevos montos entrarán en vigencia este viernes.",
+    "link": "https://www.ambito.com/economia/enero-llega-aumentos-colectivos-alquileres-prepagas-y-otros-servicios-como-impactara-el-bolsillo-n6359205",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Comienza en enero la reducción de retenciones al campo: así quedan las nuevas alícuotas para soja, maíz, girasol y sorgo",
+    "resumen": "El Gobierno aplicará desde 2027 una baja escalonada de los derechos de exportación de la soja, el maíz, el sorgo y el girasol. La medida tendrá un costo fiscal estimado de u$s415 millones durante el próximo año.",
+    "link": "https://www.ambito.com/economia/comienza-enero-la-reduccion-retenciones-al-campo-asi-quedan-las-nuevas-alicuotas-n6360527",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Extienden a 2027 el programa que elimina contribuciones patronales por contratar beneficiarios de planes",
+    "resumen": "Las empresas tendrán una reducción del 100% durante 12 meses por cada nuevo trabajador. También podrán descontar el plan del salario.",
+    "link": "https://www.ambito.com/economia/extienden-2027-el-programa-que-elimina-contribuciones-patronales-contratar-beneficiarios-planes-n6360504",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Promulgan la ley que aprueba la adhesión al Tratado de Cooperación en Materia de Patentes",
+    "resumen": "El tratado tiene además peso en la agenda comercial. El gobierno de Donald Trump lo incluyó entre las condiciones de su entendimiento con la Argentina, y también aparece en los convenios del Mercosur con la Unión Europea y el EFTA.",
+    "link": "https://www.ambito.com/economia/promulgan-la-ley-que-aprueba-la-adhesion-al-tratado-cooperacion-materia-patentes-n6360498",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "El Gobierno activa el plan de venta de ciudadanía: aporte de u$s500.000, compra de un bono y promoción familiar",
+    "resumen": "Vía decreto y resolución ministerial, pone en marcha el programa de ciudadanía por inversión. El dinero no podrá ingresar en criptoactivos. Los detalles de la medida.",
+    "link": "https://www.ambito.com/economia/el-gobierno-activa-el-plan-venta-ciudadania-aporte-us500000-compra-un-bono-y-promocion-familiar-n6360475",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Colegios privados: el Gobierno prorrogó un beneficio fiscal para contener la suba de las cuotas",
+    "resumen": "El beneficio vencía este jueves. El Gobierno advirtió que, sin la extensión, habría un fuerte impacto sobre las cuotas.",
+    "link": "https://www.ambito.com/economia/colegios-privados-el-gobierno-prorrogo-un-beneficio-fiscal-contener-la-suba-las-cuotas-n6360481",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "El Gobierno actualizó las tasas migratorias para residencias, turistas y salida de menores",
+    "resumen": "Los nuevos valores regirán desde este miércoles. La autorización electrónica de viaje costará u$s200 para turistas.",
+    "link": "https://www.ambito.com/economia/el-gobierno-actualizo-las-tasas-migratorias-residencias-turistas-y-salida-menores-n6360483",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "La presión impositiva cerraría 2026 un punto del PBI por debajo del nivel que recibió Javier Milei al asumir",
+    "resumen": "El dato contrasta con las declaraciones del Presidente, quien asegura haber devuelto al sector privado recursos equivalentes al 3% del producto mediante la reducción de tributos.",
+    "link": "https://www.ambito.com/economia/la-presion-impositiva-cerraria-2026-un-punto-del-pbi-debajo-del-nivel-que-recibio-javier-milei-al-asumir-n6360341",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "La economía de CABA cayó 2,5% interanual y entró en recesión técnica",
+    "resumen": "La actividad volvió a cerrar en baja durante el tercer trimestre del 2026. La principal caída se registró en el sector de intermediación financiera.",
+    "link": "https://www.ambito.com/economia/la-caba-cayo-25-interanual-y-entro-recesion-tecnica-n6360444",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-28",
     "titulo": "Las ventas en supermercados cortaron en octubre una racha de 4 bajas al hilo, pero en mayoristas volvieron a caer",
     "resumen": "El consumo en las grandes cadenas creció un 0,6% mensual en octubre, aunque todavía se encuentra un 3,1% por debajo de los niveles de mayo. Los mayoristas acumularon una caída del 13,7% en los últimos dos años.",
@@ -88,6 +165,20 @@
     "titulo": "Con ayuda de China, Wall Street desactiva las alarmas y celebra las fiestas por anticipado",
     "resumen": "La tregua comercial entre EEUU y China alivió la tensión y permitió retomar el rally bursátil. Sin embargo, la Fed, la inflación y las dudas sobre la inversión en inteligencia artificial siguen en el radar.",
     "link": "https://www.ambito.com/economia/con-ayuda-beijing-wall-street-desactiva-las-alarmas-y-celebra-las-fiestas-anticipado-n6360054",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "La pobreza en CABA subió al 18,4% y ya afecta a 565.000 personas: creció el impacto sobre los chicos",
+    "resumen": "El indicador aumentó 2,2 puntos interanuales en el tercer trimestre de 2026. El deterioro impacta con mayor fuerza en el sur porteño y entre las familias con chicos: el 31% de los menores de 17 años vive en hogares pobres.",
+    "link": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Malvinas: el Reino Unido consideró venderle a Chile el portaaviones Hermes",
+    "resumen": "El buque insignia de la fuerza de tareas británica organizada para las operaciones en el Atlántico sur en 1982 podría haber quedado en mano de Chile a menos de dos años de finalizado el conflicto entre Argentina y el Reino Unido, junto con otro buque y aviones.",
+    "link": "https://www.ambito.com/economia/malvinas-el-reino-unido-considero-venderle-chile-el-portaaviones-hermes-n6360427",
     "fuente": "ambito"
   },
   {
@@ -11288,62 +11379,6 @@
     "titulo": "Asia incrementa las compras de petróleo argentino ante la guerra en Irán",
     "resumen": "<p id=\"p-1788198605000-88155\" data-path-to-node=\"1,0,1,0\" class=\"ignore-parser\">La crisis geopolítica en Medio Oriente llevó a refinerías de Japón, Corea del Sur y China a volcarse hacia el Medanito de Vaca Muerta. Los factores detrás del interés asiático: paridad técnica con ...",
     "link": "https://www.ambito.com/economia/asia-incrementa-las-compras-petroleo-argentino-la-guerra-iran-n6316827",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Mario Blejer, expresidente del BCRA: “El que dice que el dólar está barato es porque gana cuando devalúan”",
-    "resumen": "<p id=\"p-1788095332795-99025\" class=\"ignore-parser\">El economista advirtió sobre las consecuencias de una corrección del tipo de cambio y pidió más pragmatismo al Gobierno de cara a las elecciones. Además, analizó el aumento de la morosidad, el acceso al crédito y la persisten...",
-    "link": "https://www.ambito.com/economia/mario-blejer-expresidente-del-bcra-el-que-dice-que-el-dolar-esta-barato-es-porque-gana-cuando-devaluan-n6316252",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Petróleo, mercados y energía: a seis meses de la guerra en Irán, los ganadores y perdedores del conflicto en Medio Oriente",
-    "resumen": "<p id=\"p-1788095940256-81970\" class=\"ignore-parser\">El crudo llegó a rozar los u$s120 por barril y los mercados sufrieron una fuerte caída, pero luego recuperaron terreno. Quiénes se beneficiaron y quiénes afrontan los mayores costos.</p>",
-    "link": "https://www.ambito.com/economia/petroleo-mercados-y-energia-seis-meses-la-guerra-iran-los-ganadores-y-perdedores-del-conflicto-medio-oriente-n6316368",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Plazo fijo: cuánto ganás si invertís $1.500.000 durante 60 días",
-    "resumen": "<p id=\"p-1787939561905-98157\" class=\"ignore-parser\">Debido a los salarios congelados, cada vez más ahorristas buscan más herramientas para mejorar el rendimiento de su dinero.</p>",
-    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-ganas-si-invertis-1500000-60-dias-n6315971",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Salarios y consumo en alerta: el Gobierno busca reaccionar, pero el dogma libertario le pone un límite",
-    "resumen": "<p id=\"p-1788010568602-68715\" class=\"ignore-parser\">Pese a las señales recientes, el salario mínimo aumentará por debajo de la inflación. Llegará a los $437.000 recién en abril del 2027.</p>",
-    "link": "https://www.ambito.com/economia/salarios-y-consumo-alerta-el-gobierno-busca-reaccionar-pero-el-dogma-libertario-le-pone-un-limite-n6316177",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Compras internacionales en dólares: guía para utilizar el sistema Puerta a Puerta sin sorpresas",
-    "resumen": "<p id=\"p-1787855941506-19923\" class=\"ignore-parser\">Se actualizaron los topes para envíos del exterior y se fijaron condiciones que conviene conocer antes de hacer un pedido online.</p>",
-    "link": "https://www.ambito.com/economia/compras-internacionales-dolares-guia-utilizar-el-sistema-puerta-puerta-sorpresas-n6315608",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Récord para la agroindustria: 117 productos dispararon las exportaciones a u$s7.073 millones",
-    "resumen": "<p id=\"p-1788130618851-94580\" data-start=\"181\" data-end=\"391\" class=\"ignore-parser\">Las ventas al exterior de estos productos crecieron 58% interanual durante el primer semestre de 2026 y más que se duplicaron frente a 2019. Representaron el 26% de las exportaciones agroindust...",
-    "link": "https://www.ambito.com/economia/record-la-agroindustria-117-productos-dispararon-las-exportaciones-us7073-millones-n6316469",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Federico Sturzenegger admitió la caída del empleo formal y la atribuyó al avance del monotributo",
-    "resumen": "<p id=\"p-1788127191479-27777\" class=\"ignore-parser\">El ministro de Desregulación sostuvo que la caída de los asalariados registrados responde, en parte, al avance del régimen simplificado y destacó que el mercado laboral sumó 500.000 puestos en los últimos tres años.</p>",
-    "link": "https://www.ambito.com/economia/federico-sturzenegger-admitio-la-caida-del-empleo-formal-y-la-atribuyo-al-avance-del-monotributo-n6316461",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-08-30",
-    "titulo": "Salarios, uno por uno: qué trabajadores cobrarán aumentos en septiembre de 2026",
-    "resumen": "<p id=\"p-1788102996258-78919\" class=\"ignore-parser\">Varios gremios aplicarán nuevas escalas, bonos y gratificaciones extraordinarias. Los últimos datos de la Secretaría de Trabajo muestran que los salarios de convenio todavía corren por detrás de la inflación, aunque con fuert...",
-    "link": "https://www.ambito.com/economia/salarios-uno-uno-que-trabajadores-cobraran-aumentos-septiembre-2026-n6316387",
     "fuente": "ambito"
   }
 ]
