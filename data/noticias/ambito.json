@@ -1,5 +1,47 @@
 [
   {
+    "fecha": "2026-12-31",
+    "titulo": "Domingo Cavallo hizo un balance de los tres años de Javier Milei y advirtió que la estanflación aún no terminó",
+    "resumen": "Argumentó que avanzar hacia la desregulación total del mercado financiero es el camino necesario para que el gobierno logre un crecimiento sostenido.",
+    "link": "https://www.ambito.com/economia/domingo-cavallo-hizo-un-balance-los-tres-anos-javier-milei-y-advirtio-que-la-estanflacion-aun-no-termino-n6361530",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
+    "resumen": "La caída del consumo y la estabilización de los precios de los alimentos, en particular de la carne, contribuirían a contener el IPC. Sin embargo, la reciente suba del precio de la hacienda podría generar nuevas presiones inflacionarias durante el primer trimestre de 2027.",
+    "link": "https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Venezuela saldó su deuda con la CAF y retoma relaciones con los organismos financieros internacionales",
+    "resumen": "El Banco de desarrollo de América Latina y el Caribe aseguró que comenzó \"una nueva etapa\" en la relación con el país gobernado por Delcy Rodríguez.",
+    "link": "https://www.ambito.com/economia/venezuela-saldo-su-deuda-la-caf-y-retoma-relaciones-los-organismos-financieros-internacionales-n6361460",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Dólares del campo: la liquidación se disparó 183% y anotó el segundo mejor diciembre en 25 años",
+    "resumen": "Las agroexportadoras ingresaron u$s2.879 millones en el último mes del año, el segundo mejor diciembre de los últimos 25 años. El mayor ritmo de comercialización de maíz y trigo impulsó el ingreso de divisas.",
+    "link": "https://www.ambito.com/economia/dolares-del-campo-la-liquidacion-se-disparo-183-y-anoto-el-segundo-mejor-diciembre-25-anos-n6361375",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "INDEC: el Gobierno oficializó dos designaciones clave en la medición de la inflación",
+    "resumen": "Economía formalizó la designación de María Josefina Rim, con fecha retroactiva a junio, y la de Gustavo Martin, a octubre. Son cargos transitorios.",
+    "link": "https://www.ambito.com/economia/indec-el-gobierno-oficializo-dos-designaciones-clave-la-medicion-la-inflacion-n6361322",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Plazo fijo en pesos: cuánto invertir antes de fin de año para ganar $100.000 en enero de 2027",
+    "resumen": "La capitalización de intereses permite potenciar el rendimiento mensual al renovar el capital acumulado tras el vencimiento de cada plazo fijo en enero.",
+    "link": "https://www.ambito.com/plazo-fijo-pesos-cuanto-invertir-antes-fin-ano-ganar-100000-enero-2027-n6360978",
+    "fuente": "ambito"
+  },
+  {
     "fecha": "2026-12-30",
     "titulo": "Fin de año y los primeros 3 días de 2027 sin bancos: qué servicios funcionarán online y cómo retirar efectivo",
     "resumen": "Las sucursales de todo el país permanecerán cerradas desde el jueves 31 de diciembre hasta el domingo 3 de enero y retomarán la atención presencial el lunes 4.",
@@ -29,8 +71,8 @@
   },
   {
     "fecha": "2026-12-30",
-    "titulo": "La Fed publicará los detalles de su última reunión y el mercado busca señales sobre el futuro de las tasas",
-    "resumen": "Las actas de la Reserva Federal ofrecerán más detalles sobre los factores que impulsan la inflación de EEUU, la cual se mantiene muy por encima de la meta del 2% interanual.",
+    "titulo": "La Fed advirtió sobre una nueva amenaza para la economía de EEUU que va más allá de la inflación",
+    "resumen": "Las últimas minutas de la Reserva Federal revelaron una creciente preocupación por los ciberataques y su potencial impacto sobre el crecimiento, el empleo y el funcionamiento del sistema financiero.",
     "link": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
     "fuente": "ambito"
   },
@@ -67,6 +109,55 @@
     "titulo": "Diálogos de Wall Street: ni Cuba ni China, ¿dónde está el verdadero riesgo para los mercados?",
     "resumen": "De repente, la geopolítica vuelve a golpear la puerta en Wall Street. EEUU bombardea Cuba. El Congreso prohíbe la venta de chips a China. Irán redobla los ataques a la navegación en Ormuz. ¿Volvemos a una etapa de turbulencias, Gekko? ¿O es mucho ruido y pocas nueces?",
     "link": "https://www.ambito.com/economia/dialogos-wall-street-ni-cuba-ni-china-donde-esta-el-verdadero-riesgo-los-mercados-n6360782",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Los patentamientos de motos crecieron 37,3% en 2026",
+    "resumen": "Se registraron 893.173 unidades durante el año, según ACARA. Honda lideró el ranking de marcas y la Wave 110S fue el modelo más vendido.",
+    "link": "https://www.ambito.com/economia/los-patentamientos-motos-crecieron-373-2026-n6361276",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Los patentamientos de autos cayeron 10,2% en 2026, pese al repunte de diciembre",
+    "resumen": "Se registraron 549.716 vehículos durante el año. En el último mes hubo una suba interanual del 18,2%, aunque las operaciones retrocedieron frente a noviembre.",
+    "link": "https://www.ambito.com/economia/los-patentamientos-autos-cayeron-102-2026-pese-al-repunte-diciembre-n6361259",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Cuba y la fallida apertura económica inspirada en el \"modelo vietnamita\": qué papel jugaron las sanciones de EEUU",
+    "resumen": "Cuba impulsó a mediados de año un paquete de 176 reformas en un gesto de acercamiento a los mercados. La apuesta buscó dinamizar la actividad económica sin ceder el control político, en un contexto de crisis energética, caída del PBI y creciente presión de Estados Unidos.",
+    "link": "https://www.ambito.com/economia/cuba-y-la-fallida-apertura-economica-inspirada-el-modelo-vietnamita-que-papel-jugaron-las-sanciones-eeuu-n6361164",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Subte B: CABA firmó un acuerdo con la CAF por u$s145 millones para comprar formaciones nuevas a China",
+    "resumen": "El contrato fue rubricado por el ministro de Hacienda y Finanzas, Gustavo Arengo Piragine. Los fondos se destinarán a traer desde Asia los nuevos coches que reemplazarán a los viejos Mitsubishi y a los CAF 6000.",
+    "link": "https://www.ambito.com/economia/subte-b-caba-firmo-un-acuerdo-la-caf-us145-millones-comprar-formaciones-nuevas-china-n6361198",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Ciudadanía por inversión: Luis Caputo negó la suspensión de visado a los argentinos en Europa y aclaró su alcance",
+    "resumen": "El ministro de Economía se refirió al programa de \"Pasaporte dorado\" que implementó el Gobierno. Además, se refirió a las comparaciones con otros países que debieron abandonar la iniciativa.",
+    "link": "https://www.ambito.com/economia/ciudadania-inversion-luis-caputo-nego-la-suspension-visado-los-argentinos-europa-y-aclaro-su-alcance-n6361149",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "CABA tomará deuda por u$s75 millones para completar el viaducto del Belgrano Sur",
+    "resumen": "El Gobierno porteño recibió el aval de la Legislatura a principios de diciembre para contraer empréstitos para el proyecto. Mientras tanto, siguen negociando con Nación el traspaso de las obras.",
+    "link": "https://www.ambito.com/economia/caba-tomara-deuda-us75-millones-completar-el-viaducto-del-belgrano-sur-n6361108",
+    "fuente": "ambito"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Dólar en el año electoral: el BCRA ratificó las bandas cambiarias, pero evitó fijar una meta de compras",
+    "resumen": "La autoridad monetaria publicó sus \"Objetivos y Planes\" para 2027. La evolución de la demanda de dinero será clave para la acumulación de reservas.",
+    "link": "https://www.ambito.com/economia/dolar-el-ano-electoral-el-bcra-ratifico-las-bandas-cambiarias-pero-evito-fijar-una-meta-compras-n6361127",
     "fuente": "ambito"
   },
   {
@@ -11155,160 +11246,6 @@
     "titulo": "La UIA advirtió que se perdieron 90.000 empleos industriales desde 2023 y pidió \"respeto para los que producen\"",
     "resumen": "<p id=\"p-1788362311186-54364\" class=\"ignore-parser\">La central fabril conmemoró el Día de la Industria con un evento en la planta del Laboratorio Elea, en Los Polvorines. El Gobierno vació el acto.</p>",
     "link": "https://www.ambito.com/economia/la-uia-advirtio-que-se-perdieron-90000-empleos-industriales-2023-y-pidio-respeto-los-que-producen-n6317670",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Comenzó a regir el nuevo aumento en el transporte: cuánto cuesta viajar en colectivo, tren y subte en el AMBA",
-    "resumen": "<p id=\"p-1788103597651-91975\" data-start=\"1034\" data-end=\"1316\" class=\"ignore-parser\">Con el inicio del nuevo mes, aumentaron las tarifas del transporte público que circula por la Ciudad y el conurbano bonaerense. De cuánto es el boleto mínimo.</p> <p id=\"p-1788103492508-32607...",
-    "link": "https://www.ambito.com/economia/aumenta-el-transporte-septiembre-cuanto-costara-viajar-colectivo-tren-y-subte-manana-n6316386",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Septiembre llegó con aumentos en transporte, alquileres, prepagas y más: una a una, de cuánto son las subas y qué pasará con la inflación",
-    "resumen": "<p id=\"p-1779888307450-85828\" class=\"ignore-parser\">El Estado y las empresas ya definieron los incrementos de tarifas y servicios clave para este mes. Los nuevos montos que entraron en vigencia este martes 1 de septiembre.</p> <p id=\"p-1787760472270-65158\" class=\"ignore-parser...",
-    "link": "https://www.ambito.com/economia/septiembre-llega-aumentos-transporte-alquileres-prepagas-y-mas-todos-los-detalles-n6315077",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Banco Provincia explicó el error detrás de los cobros indebidos y ya anunció cuándo devolverán el dinero",
-    "resumen": "<p id=\"p-1788274855943-570\" class=\"ignore-parser\">La entidad bancaria bonaerense detectó fallas que afectaron a cientos de clientes en las últimas horas con cobros de hasta $95.000.</p>",
-    "link": "https://www.ambito.com/economia/banco-provincia-explico-el-error-detras-los-cobros-indebidos-y-ya-anuncio-cuando-devolveran-el-dinero-n6317176",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Cuánto cuesta la lapicera de Harry Potter con la que Messi escribió su carta anunciando el retiro de la Selección",
-    "resumen": "<p id=\"p-1788272354279-49776\" class=\"ignore-parser\">El capitán de la Albiceleste emocionó a todos en su publicación, pero varios fanáticos notaron un llamativo detalle que fue furor en redes.</p>",
-    "link": "https://www.ambito.com/economia/cuanto-cuesta-la-lapicera-harry-potter-la-que-messi-escribio-su-carta-anunciando-el-retiro-la-seleccion-n6317149",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Nafta y gasoil: el Gobierno frenó por un mes la suba de impuestos",
-    "resumen": "<p id=\"p-1788264276260-83695\" class=\"ignore-parser\">El Ejecutivo postergó hasta octubre la actualización de los gravámenes sobre los combustibles líquidos y busca evitar un impacto inmediato en los precios.</p>",
-    "link": "https://www.ambito.com/economia/nafta-y-gasoil-el-gobierno-freno-un-mes-la-suba-impuestos-n6317051",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "El rendimiento de los bonos de Japón marca un récord en 30 años y EEUU presiona para subir las tasas",
-    "resumen": "<p id=\"p-1788258855773-9563\" class=\"ignore-parser\">La deuda soberana de Japón alcanza picos inéditos desde 1996 ante el avance de la inflación y las presiones directas de Washington. El contagio a los mercados globales y las señales de un nuevo alza de tasas este mes.</p>",
-    "link": "https://www.ambito.com/economia/el-rendimiento-los-bonos-japon-marca-un-record-30-anos-y-eeuu-presiona-subir-las-tasas-n6317018",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "El Gobierno oficializó nuevos suplementos salariales para las fuerzas de seguridad: quiénes lo cobran y cuánto es",
-    "resumen": "<p id=\"p-1788253368898-19883\" class=\"ignore-parser\">Los decretos 845/2026 y 846/2026 establecen adicionales y compensaciones para efectivos de seguridad federales y personal de las Fuerzas Armadas. También se fijó una suba del 6,9% para los haberes militares desde septiembre.</p>",
-    "link": "https://www.ambito.com/economia/el-gobierno-oficializo-nuevos-suplementos-salariales-las-fuerzas-seguridad-quienes-lo-cobran-y-cuanto-es-n6316998",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "El agro liquidó u$s2.750 millones en agosto y acumula una baja del 12% en 2026",
-    "resumen": "<p id=\"p-1788259164717-49096\" class=\"ignore-parser\">Las agroexportadoras liquidaron 6% menos que en julio, aunque el ingreso de divisas creció 33% frente a agosto de 2025. En los primeros ocho meses del año, el sector acumuló u$s19.047 millones.</p>",
-    "link": "https://www.ambito.com/economia/el-agro-liquido-us2750-millones-agosto-y-acumula-una-baja-del-12-2026-n6317012",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Jubilaciones y pensiones: ANSES oficializó el aumento de haberes de septiembre y sube la mínima",
-    "resumen": "<p id=\"p-1788253015658-75355\" class=\"ignore-parser\">La actualización será del 2,11%. También se modificaron los valores de la PBU, la PUAM, las bases imponibles y las asignaciones familiares.</p>",
-    "link": "https://www.ambito.com/economia/jubilaciones-y-pensiones-anses-oficializo-el-aumento-haberes-septiembre-y-sube-la-minima-n6316996",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Ajuste: se agota el margen para más motosierra y los empresarios piden avanzar contra la evasión",
-    "resumen": "<p id=\"p-1788220119862-52417\" class=\"ignore-parser\">Desde que asumió Javier Milei, el gasto público cayó 7 puntos del PBI: dos tercios del ajuste se destinaron a alcanzar el superávit fiscal y solo un tercio, a financiar la baja de impuestos.</p> <p id=\"p-1788220119297-63628\" ...",
-    "link": "https://www.ambito.com/economia/ajuste-se-agota-el-margen-mas-motosierra-y-los-empresarios-piden-avanzar-contra-la-evasion-n6316811",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Fase II Milei-Caputo: por qué vender su empresa puede ser la jugada para reinventarse",
-    "resumen": "<p id=\"p-1788218221650-19486\" class=\"ignore-parser\">¿Qué vale más, aferrarse al timón de un barco que hace agua, o vender el barco mientras todavía flota?</p> <p id=\"p-1788217934193-41371\" class=\"ignore-parser\"></p>",
-    "link": "https://www.ambito.com/economia/fase-ii-milei-caputo-que-vender-su-empresa-puede-ser-la-jugada-reinventarse-n6316948",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "¿Cuánto cuesta ir al Mundial 2030 y cómo ahorrar para asistir?",
-    "resumen": "<p id=\"p-1788269708415-21322\" class=\"ignore-parser\">Viajar a la próxima Copa puede costar miles de dólares entre las entradas, los vuelos y la estadía, así que te conviene empezar a planificar desde ahora.</p>",
-    "link": "https://www.ambito.com/economia/cuanto-cuesta-ir-al-mundial-2030-y-como-ahorrar-asistir-n6317127",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Créditos hipotecarios en Mendoza: ¿cuánto cuesta comprar un departamento en 2026?",
-    "resumen": "<p id=\"p-1788270772139-72144\" class=\"ignore-parser\">La ubicación, antigüedad, características y estado son importantes para evaluar cuál es la mejor oportunidad.</p>",
-    "link": "https://www.ambito.com/economia/creditos-hipotecarios-mendoza-cuanto-cuesta-comprar-un-departamento-2026-n6317143",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "La recaudación de impuestos sumó dos meses sin caídas y alcanzó los $20,5 billones en agosto",
-    "resumen": "<p id=\"p-1788296633672-38239\" class=\"ignore-parser\">Los ingresos tributarios mostraron estabilidad en el octavo mes del año, en parte, debido a las postergaciones del vencimiento del Impuesto a las Ganancias. El IVA, en cambio, siguió mostrando una tendencia declinante.</p>",
-    "link": "https://www.ambito.com/la-recaudacion-impuestos-sumo-dos-meses-caidas-y-alcanzo-los-205-billones-agosto-n6317383",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Buenos Aires será sede del X Foro PyMEs Italia–América Latina",
-    "resumen": "<p id=\"p-1788293718768-94918\" class=\"ignore-parser\">El encuentro internacional se realizará el 7 y 8 de septiembre y reunirá a más de 500 empresarios e industriales de Argentina e Italia para impulsar inversiones, cooperación y la integración de pymes a cadenas de valor estrat...",
-    "link": "https://www.ambito.com/economia/buenos-aires-sera-sede-del-x-foro-pymes-italiaamerica-latina-n6317381",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "El primer ministro de Canadá le reclamó a EEUU seriedad para continuar las negociaciones comerciales",
-    "resumen": "<p id=\"p-1788282524041-12134\" class=\"ignore-parser\">Luego del abandono de las negociaciones, Trump criticó a Canadá y difundió una imagen generada por IA con gansos canadienses bajo la bandera de EEUU. Carney aseguró que EEUU debe dejar de lado las provocaciones y respeta la s...",
-    "link": "https://www.ambito.com/economia/el-primer-ministro-canada-le-reclamo-eeuu-seriedad-continuar-las-negociaciones-comerciales-n6317275",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "El Gobierno propuso un aumento salarial bimestral del 6% a docentes universitarios, pero fue rechazado",
-    "resumen": "<p id=\"p-1788288925725-82182\" class=\"ignore-parser\">La oferta contempla un 3% para septiembre y otro 3% para octubre. FEDUBA la consideró insuficiente y convocó a un paro de 24 horas para este miércoles.</p>",
-    "link": "https://www.ambito.com/economia/el-gobierno-propuso-un-aumento-salarial-del-6-docentes-universitarios-n6317312",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Nueva venta masiva de bonos soberanos de EEUU: las últimas señales de la Fed complican la estrategia del Tesoro",
-    "resumen": "<p id=\"p-1788273425892-82480\" class=\"ignore-parser\">Además de las preocupaciones por el petróleo, el gasto fiscal y el riesgo inflacionario, el nuevo \"estilo\" del presidente de la Reserva Federal suma incertidumbre a los mercados de deuda estadounidense.</p>",
-    "link": "https://www.ambito.com/economia/nueva-venta-masiva-bonos-soberanos-eeuu-las-ultimas-senales-la-fed-complican-la-estrategia-del-tesoro-n6317265",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Plazo fijo: cuánto gano si invierto $2.500.000 durante 60 días",
-    "resumen": "<p id=\"p-1788282548302-12825\" class=\"ignore-parser\">Con una tasa del 20,25% anual, una colocación de con ese monto durante dos meses permite conocer de antemano el interés estimado.</p>",
-    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-gano-si-invierto-2500000-60-dias-n6317251",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Cómo eligen los argentinos un crédito: el costo financiero total lidera por encima de la cuota y la tasa",
-    "resumen": "<p id=\"p-1788278488967-97195\" class=\"ignore-parser\">El 62% de los argentinos prioriza pagar la menor cantidad de intereses al elegir un crédito, mientras que el valor de la cuota mensual queda en un segundo plano con apenas el 14%. Los detalles, en la nota.</p>",
-    "link": "https://www.ambito.com/economia/como-eligen-los-argentinos-un-credito-el-costo-financiero-total-lidera-encima-la-cuota-y-la-tasa-n6317225",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Día de la Industria: la UIA hará su acto en el Gran Buenos Aires en un clima de tensión con el Gobierno",
-    "resumen": "<p id=\"p-1788274620490-5501\" class=\"ignore-parser\">El principal invitado del Ejecutivo será el jefe de Gabinete, Diego Santilli. Por el equipo económico, irá el secretario Pablo Lavigne. En el primer semestre la actividad industrial bajó 2,2%. Este año, prevén un saldo de 3.00...",
-    "link": "https://www.ambito.com/economia/dia-la-industria-la-uia-hara-su-acto-el-gran-buenos-aires-un-clima-tension-el-gobierno-n6317172",
-    "fuente": "ambito"
-  },
-  {
-    "fecha": "2026-09-01",
-    "titulo": "Cuenta DNI renovó sus promociones en septiembre 2026 y vuelve un viejo reintegro",
-    "resumen": "<p id=\"p-1788276318458-62401\" class=\"ignore-parser\">La billetera virtual del Banco Provincia actualizó sus beneficios para el nuevo mes con el regreso de una esperada promoción semanal.</p>",
-    "link": "https://www.ambito.com/economia/cuenta-dni-renovo-sus-promociones-septiembre-2026-y-vuelve-un-viejo-reintegro-n6317190",
     "fuente": "ambito"
   }
 ]
