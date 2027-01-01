@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2027-01-01",
+    "titulo": "Año nuevo, con los aumentos de siempre: todo lo que sube en enero 2027",
+    "resumen": "Transporte, alquileres prepagas y más",
+    "link": "https://www.pagina12.com.ar/2027/01/01/ano-nuevo-con-los-aumentos-de-siempre-todo-lo-que-sube-en-enero-2027/",
+    "fuente": "pagina12"
+  },
+  {
     "fecha": "2026-12-31",
     "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el miércoles 31 de diciembre de 2026",
     "resumen": "La cotización del dólar para la compra y para la venta",
@@ -5702,69 +5709,6 @@
     "titulo": "El Senado le abre la puerta a los grandes del agro y cambia el negocio de los biocombustibles",
     "resumen": "El impacto en el precio de nafta y gasoil",
     "link": "https://www.pagina12.com.ar/2026/09/03/el-senado-le-abre-la-puerta-a-los-grandes-del-agro-y-cambia-el-negocio-de-los-biocombustibles/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el miércoles 2 de septiembre de 2026",
-    "resumen": "La cotización del dólar para la compra y para la venta",
-    "link": "https://www.pagina12.com.ar/2026/09/02/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-miercoles-2-de-septiembre-de-2026/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "La actividad está en rojo y con freno de mano",
-    "resumen": "La economía vuelve a caer en julio y toca un nuevo piso en el año",
-    "link": "https://www.pagina12.com.ar/2026/09/01/la-actividad-esta-en-rojo-y-con-freno-de-mano/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "Subas de hasta 1,75% en luz y 1,4% en gas",
-    "resumen": "Aumento de tarifas",
-    "link": "https://www.pagina12.com.ar/2026/09/01/subas-de-hasta-175-en-luz-y-14-en-gas/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "Caputo vuelve cargado de elogios pero sin recursos",
-    "resumen": "Participó del G20 en EEUU y se reunió con Scott Bessent",
-    "link": "https://www.pagina12.com.ar/2026/09/02/caputo-vuelve-cargado-de-elogios-pero-sin-recursos/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "La plaza financiera mantiene la confianza",
-    "resumen": "Demanda sostenida de dólares, suben los bonos y baja el riesgo país",
-    "link": "https://www.pagina12.com.ar/2026/09/02/la-plaza-financiera-mantiene-la-confianza/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "Sturzenegger vs el “compre local”",
-    "resumen": "El ministro de Desregulación cuestionó a las provincias",
-    "link": "https://www.pagina12.com.ar/2026/09/01/sturzenegger-vs-el-compre-local/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "La recaudación de impuestos no crece",
-    "resumen": "Los ingresos tributarios alcanzaron a $20,5 billones en agosto",
-    "link": "https://www.pagina12.com.ar/2026/09/02/la-recaudacion-de-impuestos-no-crece/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "El consuelo de Caputo es que en Estados Unidos no le preguntaron por la deuda y la morosidad",
-    "resumen": "Una crisis que el Gobierno sigue negando",
-    "link": "https://www.pagina12.com.ar/2026/09/02/el-consuelo-de-caputo-es-que-en-estados-unidos-no-le-preguntaron-por-la-deuda-y-la-morosidad/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-02",
-    "titulo": "Los reclamos en el Día de la Industria ante las sillas vacías que dejó el Gobierno",
-    "resumen": "“Esta gente no conoce el país\"",
-    "link": "https://www.pagina12.com.ar/2026/09/02/los-reclamos-en-el-dia-de-la-industria-ante-las-sillas-vacias-que-dejo-el-gobierno/",
     "fuente": "pagina12"
   }
 ]
