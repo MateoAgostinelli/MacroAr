@@ -1,5 +1,89 @@
 [
   {
+    "fecha": "2027-01-02",
+    "titulo": "Por qué las tarjetas físicas siguen funcionando y qué pueden y no pueden hacer quienes salen de vacaciones",
+    "resumen": "El hackeo a Prisma, la empresa de medios de pago que emite y procesa los plásticos de Visa, Mastercard y American Express, genera lógica inquietud en los usuarios. Pero aún si teme usar su tarjeta, de ningún modo se desprenda de ella",
+    "link": "https://www.infobae.com/economia/2027/01/02/por-que-las-tarjetas-fisicas-siguen-funcionando-y-que-pueden-y-no-pueden-hacer-quienes-salen-de-vacaciones/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Hackeo de tarjetas de crédito: ya se inició la reimpresión de más de un millón de plásticos",
+    "resumen": "Sin embargo, las tarjetas físicas siguen funcionando, lo que se bloqueó es el e-commerce. Quienes reciban tarjeta nueva, al activarla desactivarán la que ya tenían",
+    "link": "https://www.infobae.com/economia/2027/01/02/hackeo-de-tarjetas-de-credito-ya-se-inicio-la-reimpresion-de-mas-de-un-millon-de-plasticos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Petróleo, oro y bitcoin: el impacto inicial del nuevo episodio bélico en el Golfo Pérsico",
+    "resumen": "El precio del  crudo fue el más impactado, tras un 2026 en el que entre puntas había aumentado más del 40%. El oro, que había caído 17,5% el año pasado, la mayor caída desde 2013, se recuperó levemente. El bitcoin, en cambio, abortó un amago de recuperación al cabo de un 2026 ...",
+    "link": "https://www.infobae.com/economia/2027/01/02/petroleo-oro-y-bitcoin-el-impacto-inicial-del-nuevo-episodio-belico-en-el-golfo-persico/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Las ventas de autos híbridos se dispararon 200% en 2026: cuáles fueron los 10 modelos más elegidos",
+    "resumen": "A pesar de la ola de modelos chinos, dos automotrices tradicionales lideraron un segmento que ya explica un 16% del total de patentamientos y en el que Ford y Toyota se mantienen como dominadores",
+    "link": "https://www.infobae.com/economia/2027/01/02/las-ventas-de-autos-hibridos-se-dispararon-200-en-2026-cuales-fueron-los-10-modelos-mas-elegidos/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "En 2027 el comercio exterior volverá a generar un récord de dólares, la cuestión es si serán suficientes",
+    "resumen": "En sus primeros tres años, el gobierno de Javier Milei acumuló un superávit comercial de más de USD 60.000 millones, que convivió con una persistente demanda de dolarización",
+    "link": "https://www.infobae.com/economia/2027/01/02/en-2027-el-comercio-exterior-volvera-a-generar-un-record-de-dolares-aunque-la-cuestion-es-si-seran-suficientes/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "La economía, bajo la lupa de los empresarios: qué sectores esperan crecer en 2027 y cuáles prevén otro año difícil",
+    "resumen": "Los referentes de la industria, el comercio, el campo, la construcción y la banca hicieron su balance del 2026, marcado por los avances en la estabilidad macroeconómica y una evolución dispar de la actividad. Las perspectivas y los reclamos pendientes",
+    "link": "https://www.infobae.com/economia/2027/01/02/la-economia-bajo-la-lupa-de-los-empresarios-que-sectores-esperan-crecer-en-2027-y-cuales-preven-otro-ano-dificil/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "El bolsillo pesará en las urnas: qué se espera para las dos variables económicas que pueden definir las elecciones de 2027",
+    "resumen": "La evolución de los salarios y el empleo será determinante para medir si la recuperación llega a los hogares, con desocupación e informalidad en alza. Los analistas prevén una mejora limitada y desigual",
+    "link": "https://www.infobae.com/economia/2027/01/02/el-bolsillo-pesara-en-las-urnas-que-se-espera-para-las-dos-variables-economicas-que-pueden-definir-las-elecciones-de-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Las tasas le ganaron al dólar en 2026 pero perdieron contra la inflación: cuáles fueron las mejores herramientas de carry trade",
+    "resumen": "Los títulos ajustables por IPC los plazos fijos UVA encabezaron los rendimientos medidos al dólar contado con liquidación. El inicio del año electoral es la principal fuente de incertidumbre para lo que viene",
+    "link": "https://www.infobae.com/economia/2027/01/02/las-tasas-le-ganaron-al-dolar-en-2026-pero-perdieron-contra-la-inflacion-cuales-fueron-las-mejores-herramientas-de-carry-trade/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "De la Estanciera al Tesla Model 3: los autos que cada diez años hicieron historia, de 1957 a hoy",
+    "resumen": "Aniversarios decenales a celebrar este año marcaron hitos de la industria automotriz mundial y del mercado local. Además, en 2027 las novedades estarán a la altura de la tradición de los años terminados en siete",
+    "link": "https://www.infobae.com/economia/2027/01/02/de-la-estanciera-al-tesla-model-3-los-autos-que-cada-diez-anos-hicieron-historia-de-1957-a-hoy/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "¿Es inexorable el default de la deuda externa?",
+    "resumen": "Axel Kicillof afirmó que el pasivo argentino en moneda extranjera no puede pagarse. Los números, comparados con los de otras economías, dicen lo contrario: el problema no es su tamaño, sino la macroeconomía que lo rodea",
+    "link": "https://www.infobae.com/opinion/2027/01/02/es-inexorable-el-default-de-la-deuda-externa/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Qué descuentan los bonos para el dólar, la inflación y las tasas de interés en 2027",
+    "resumen": "Con una cotización oficial de partida de $1.630, la tasa fija y la cobertura cambiaria rinden lo mismo si llega a $1.813 en junio; por encima, prevalece la segunda alternativa",
+    "link": "https://www.infobae.com/opinion/2027/01/02/que-descuentan-los-bonos-para-el-dolar-la-inflacion-y-las-tasas-de-interes-en-2027/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Cuáles fueron los 5 dolores más importantes de las pyme argentinas en 2026",
+    "resumen": "El entramado de empresas pequeñas y medianas del país cerró un año exigente, con márgenes ajustados y apenas el 56,1% de su capacidad productiva utilizada en octubre, según la Confederación Argentina de la Mediana Empresa (CAME)",
+    "link": "https://www.infobae.com/opinion/2027/01/02/cuales-fueron-los-5-dolores-mas-importantes-de-las-pyme-argentinas-en-2026/",
+    "fuente": "infobae"
+  },
+  {
     "fecha": "2027-01-01",
     "titulo": "Las importaciones de bienes de consumo y autos desde China se duplicaron respecto de 2023",
     "resumen": "Frente a enero-noviembre de 2023, antes de la asunción de Javier Milei, las compras de bienes de consumo al país asiático aumentaron 63%, mientras que las de autos se multiplicaron por 17",
@@ -116,6 +200,20 @@
     "titulo": "Petróleo, dólar y tasas: el cóctel que mantiene en tensión al mercado y que amenaza con golpear a la Argentina",
     "resumen": "La escalada geopolítica en Medio Oriente, el avance de los rendimientos estadounidenses y la aversión global al riesgo cierran el año con señales negativas para los activos emergentes y abren un frente de incertidumbre",
     "link": "https://www.infobae.com/economia/2027/01/01/petroleo-dolar-y-tasas-el-coctel-que-mantiene-en-tension-al-mercado-y-que-amenaza-con-golpear-a-la-argentina/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "Sin un “plan platita”, el Gobierno apuesta al repunte de uno de los principales motores económicos para impulsar la actividad",
+    "resumen": "Este año continuarán las licitaciones de los fondos de Anses para crédito hipotecario y se sumarán para pymes y prendarios. El BCRA ya creó un nuevo registro para ayudar el financiamiento de los comercios",
+    "link": "https://www.infobae.com/economia/2027/01/01/sin-un-plan-platita-el-gobierno-apuesta-al-repunte-de-uno-de-los-principales-motores-economicos-para-impulsar-la-actividad/",
+    "fuente": "infobae"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "Es uno de los instrumentos en pesos más rendidores contra la inflación y su uso se multiplicó en 2026: cómo funciona",
+    "resumen": "Los depósitos ajustados por CER o UVA actualizan el capital según el avance de los precios, exigen una permanencia mínima de 90 días y cerraron el año con un stock de $2,23 billones",
+    "link": "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/",
     "fuente": "infobae"
   },
   {
@@ -25540,265 +25638,6 @@
     "titulo": "El Gobierno reforzó con más de $5 billones la partida para Salud, energía y jubilaciones y pensiones",
     "resumen": "El Jefe de Gabinete de Ministros, Diego Santilli, firmó junto al ministro de Economía, Luis Caputo, la Decisión Administrativa 26/202, que modifica el Presupuesto General de la Administración Nacional para este ejercicio",
     "link": "https://www.infobae.com/economia/2026/09/04/el-gobierno-reforzo-con-mas-de-5-billones-la-partida-para-salud-energia-y-jubilaciones-y-pensiones/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El Mercosur volverá a reunirse por diferencias sobre las cuotas de exportación del acuerdo con la Unión Europea",
-    "resumen": "Los cancilleres del bloque se volcarán a negociar en Montevideo en un plazo de entre 45 y 60 días, tras no alcanzar consenso sobre cómo repartir los beneficios del libre comercio",
-    "link": "https://www.infobae.com/america/america-latina/2026/09/03/el-mercosur-volvera-a-reunirse-por-diferencias-sobre-las-cuotas-de-exportacion-del-acuerdo-con-la-union-europea/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "La balanza del turismo tendrá un déficit cercano a USD 6.000 millones en 2026",
-    "resumen": "Pese a la mejora respecto al año pasado, el impacto sobre las reservas no será menor. Proyectan una leve caída del turismo emisivo y una suba, también moderada, del receptivo",
-    "link": "https://www.infobae.com/economia/2026/09/03/la-balanza-del-turismo-tendra-un-deficit-cercano-a-usd-6000-millones-en-2026/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Mercados: subieron los bonos argentinos y el riesgo país perforó los 500 puntos",
-    "resumen": "Los títulos públicos avanzaron 0,4% y el indicador de JP Morgan cayó a 494 puntos básicos. El barril de Brent alcanzó los USD 96, un máximo de seis semanas. El S&P Merval bajó 1,6% y cortó una serie de tres ruedas en alza",
-    "link": "https://www.infobae.com/economia/2026/09/03/mercados-suben-las-acciones-y-los-bonos-argentinos-con-el-barril-de-petroleo-en-alza-y-cerca-de-los-100-dolares/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El Congreso de Brasil aprobó una ley para impulsar la extracción de minerales críticos",
-    "resumen": "La norma, que otorga incentivos fiscales de hasta 980 millones de dólares en cinco años, llega a poco más de un mes de la primera vuelta electoral",
-    "link": "https://www.infobae.com/america/america-latina/2026/09/03/el-congreso-de-brasil-aprobo-una-ley-para-impulsar-la-extraccion-de-minerales-criticos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Cuánto puede costar usar un cajero automático de un banco que no es el propio",
-    "resumen": "El BCRA amplió el relevamiento de comisiones bancarias a la totalidad de las entidades financieras y expuso diferencias de miles de pesos entre lo que cobran las entidades financieras para operaciones habituales",
-    "link": "https://www.infobae.com/economia/2026/09/03/comisiones-bancarias-cuanto-puede-costar-usar-un-cajero-automatico-de-un-banco-que-no-es-el-propio/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Asignaciones familiares: un hogar de un trabajador informal cobra por hijo casi 3 veces más que uno registrado",
-    "resumen": "La brecha entre prestaciones según la condición laboral de los padres se empezó a ampliar con fuerza a partir de 2019",
-    "link": "https://www.infobae.com/economia/2026/09/03/asignaciones-familiares-un-hogar-de-un-trabajador-informal-cobra-por-hijo-casi-3-veces-mas-que-uno-registrado/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Dólar hoy en vivo: a cuánto operaron todas las cotizaciones minuto a minuto este jueves 3 de septiembre",
-    "resumen": "El billete al público bajó a $1.530 para la venta en el Banco Nación. El blue sube a $1.545. El BCRA compró USD 15 millones en el mercado",
-    "link": "https://www.infobae.com/economia/2026/09/03/dolar-hoy-en-vivo-a-cuanto-operan-todas-las-cotizaciones-minuto-a-minuto-este-jueves-3-de-septiembre/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El mensaje de un fabricante de electrodomésticos: “Si reelige Milei, de la industria argentina no va a quedar nada”",
-    "resumen": "Alejandro Schvartz alertó por desplome productivo, avance importador, tarifas en alza y falta de estrategia oficial para sostener empleo, consumo y plantas locales",
-    "link": "https://www.infobae.com/economia/2026/09/03/el-mensaje-de-un-fabricante-de-electrodomesticos-si-reelige-milei-de-la-industria-argentina-no-va-a-quedar-nada/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Subsidio a la luz y al gas: cómo tramitarlo 100% online y cuáles son los requisitos",
-    "resumen": "El esquema concentra en una sola plataforma las bonificaciones para electricidad, gas por redes y garrafas de 10 kilos, y define el acceso según la situación económica y patrimonial del grupo familiar",
-    "link": "https://www.infobae.com/economia/2026/09/03/subsidio-a-la-luz-y-al-gas-como-tramitarlo-100-online-y-cuales-son-los-requisitos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Desregulación inmobiliaria: la reforma que Argentina todavía no hizo",
-    "resumen": "El debate sobre la intermediación deja en segundo plano dos déficits estructurales: la ausencia de valores de cierre accesibles y la dispersión del inventario entre actores que comparten poco y sin estándares comunes",
-    "link": "https://www.infobae.com/opinion/2026/09/03/desregulacion-inmobiliaria-la-reforma-que-argentina-todavia-no-hizo/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Cuánto vale tu auto usado: todos los precios actualizados de septiembre 2026 y los modelos más vendidos",
-    "resumen": "Hay más de $13,5 millones de diferencia entre el valor más alto y el más bajo del top ten. Cómo se están comportando las ventas",
-    "link": "https://www.infobae.com/economia/2026/09/03/cuanto-vale-tu-auto-usado-todos-los-precios-actualizados-de-septiembre-2026-y-los-modelos-mas-vendidos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Hoy comenzará el paro en los aeropuertos de todo el país: cuáles son las franjas horarias que estarán afectadas",
-    "resumen": "La medida comenzó con una protesta en el acceso al Aeroparque Metropolitano. Se esperan demoras y reprogramaciones a partir de las 9 en diferentes aeropuertos del país",
-    "link": "https://www.infobae.com/economia/2026/09/03/como-va-a-funcionar-el-transporte-aereo-durante-los-dos-dias-de-paro-en-los-aeropuertos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Lanzaron nuevos créditos en dólares para desarrolladores inmobiliarios",
-    "resumen": "Banco Macro presentó la propuesta y explicó que los planes ajustan los pagos al avance de cada emprendimiento para acompañar el repunte de la construcción y ampliar viviendas",
-    "link": "https://www.infobae.com/economia/2026/09/02/lanzaron-nuevos-creditos-en-dolares-para-desarrolladores-inmobiliarios/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "ANSES: cuándo cobro en septiembre 2026 si mi DNI termina en 2",
-    "resumen": "",
-    "link": "https://www.infobae.com/economia/2026/09/03/anses-cuando-cobro-en-septiembre-2026-si-mi-dni-termina-en-2/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El descenso más acelerado de la inflación ayudaría a revertir en los próximos meses el repunte de la pobreza",
-    "resumen": "El 24 de septiembre se conocerá el nivel del primer trimestre, que habría saltado por encima del 30%. Sin embargo, la desaceleración en los precios de los alimentos jugaría a favor de ahora en más, junto con la recuperación de los ingresos",
-    "link": "https://www.infobae.com/economia/2026/09/03/el-descenso-mas-acelerado-de-la-inflacion-ayudaria-a-revertir-en-los-proximos-meses-el-repunte-de-la-pobreza/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Créditos, tarifas y salarios: el Gobierno activó seis medidas para recomponer el poder adquisitivo y apuntalar el consumo",
-    "resumen": "Desde inyectar más pesos al mercado hasta ajustar por debajo de la inflación la tarifas en septiembre, el equipo económico busca recomponer el poder adquisitivo de los argentinos",
-    "link": "https://www.infobae.com/economia/2026/09/03/creditos-tarifas-y-salarios-el-gobierno-activo-seis-medidas-para-recomponer-el-poder-adquisitivo-y-apuntalar-el-consumo/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "“Es un colador”: la industria alertó por el contrabando y exigió al Gobierno respuestas sobre la mora, el crédito y el consumo",
-    "resumen": "Los empresarios locales apoyan el superávit,  la baja de la inflación y el orden macro. Pero, en los pasillos del evento del Día de la Industria, el diagnóstico fue más crudo",
-    "link": "https://www.infobae.com/economia/2026/09/03/es-un-colador-la-industria-alerto-por-el-contrabando-y-exigio-al-gobierno-respuestas-sobre-la-mora-el-credito-y-el-consumo/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "La venta de motos 0 km volvió a crecer en agosto y se mantiene en niveles récord: cuáles fueron los modelos más vendidos",
-    "resumen": "Los vehículos de dos ruedas se siguen vendiendo a un nivel superior a las 70.000 unidades por mes y ya se acercan a las 600.000 unidades a cuatro meses de cerrar el año. Alcanzar un millón de unidades parece posible.",
-    "link": "https://www.infobae.com/economia/2026/09/03/la-venta-de-motos-0-km-volvio-a-crecer-en-agosto-y-se-mantiene-en-niveles-record-cuales-fueron-los-modelos-mas-vendidos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Riesgo país a la baja: la Argentina se convirtió en un inesperado refugio frente a la crisis global de los bonos",
-    "resumen": "Mientras la deuda de las principales potencias exhibieron fluctuaciones, los títulos argentinos crecieron y el riesgo país volvió a los 500 puntos básicos",
-    "link": "https://www.infobae.com/economia/2026/09/03/riesgo-pais-a-la-baja-la-argentina-se-convirtio-en-un-inesperado-refugio-frente-a-la-crisis-global-de-los-bonos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Cierre sin aviso y reclamo del municipio: crece la tensión con Granja Tres Arroyos tras la suspensión de una planta histórica",
-    "resumen": "Hace dos días la empresa avícola notificó que las tareas operativas quedarán paralizadas “hasta nuevo aviso” y no garantizó la continuidad de los puestos de trabajo",
-    "link": "https://www.infobae.com/economia/2026/09/03/cierre-sin-aviso-y-reclamo-del-municipio-crece-la-tension-con-granja-tres-arroyos-tras-la-suspension-de-una-planta-historica/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Radiografía de los números en rojo: más de 76% se endeudó por alimentos o gastos de vivienda, según un relevamiento",
-    "resumen": "El sondeo privado sostiene que el crédito se usa para afrontar gastos corrientes y que siete de cada diez se concentra en rubros básicos",
-    "link": "https://www.infobae.com/economia/2026/09/03/radiografia-de-los-numeros-en-rojo-mas-de-76-se-endeudo-por-alimentos-o-gastos-de-vivienda-segun-un-relevamiento/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Qué hay detrás de la caída de la industria: el diagnóstico del presidente del Movimiento Industrial",
-    "resumen": "El presidente del Movimiento Industrial, Oliver Maltz, analizó el escenario que atraviesan las empresas y señaló como principales desafíos la pérdida de rentabilidad, el aumento de los costos en dólares y la debilidad del consumo",
-    "link": "https://www.infobae.com/economia/2026/09/03/que-hay-detras-de-la-caida-de-la-industria-el-diagnostico-del-presidente-del-movimiento-industrial/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Javier Timerman explicó qué esperan los inversores de Argentina: “Confían en que esta política se va a mantener”",
-    "resumen": "El asesor financiero analizó en Infobae al Regreso el impacto del programa económico, relativizó la preocupación de Wall Street por los créditos en mora y advirtió que las reformas necesitarán continuidad para sostenerse en el tiempo",
-    "link": "https://www.infobae.com/economia/2026/09/02/javier-timerman-explico-que-esperan-los-inversores-de-argentina-confian-en-que-esta-politica-se-va-a-mantener/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Una ejecutiva de JP Morgan analizó el ánimo de los inversores para con la Argentina: “Todas las miradas están en las elecciones”",
-    "resumen": "Dorothee Blessing visitó Buenos Aires y analizó el escenario económico y financiero, tanto a nivel local como global. El interés de los inversores ya se siente, pero la continuidad de políticas es uno de las variables clave que siguen de cerca",
-    "link": "https://www.infobae.com/economia/2026/09/01/una-ejecutiva-de-jp-morgan-analizo-el-animo-de-los-inversores-para-con-la-argentina-todas-las-miradas-estan-en-las-elecciones/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "“Perfiles de riesgo”: el Banco Central lanzó una herramienta para detectar cuentas asociadas a fraudes y juego ilegal",
-    "resumen": "Desde septiembre, bancos y billeteras recibirán datos públicos para analizar movimientos inusuales, dar de alta usuarios y revisar vínculos con plataformas de apuestas clandestinas",
-    "link": "https://www.infobae.com/economia/2026/09/03/perfiles-de-riesgo-el-banco-central-lanzo-una-herramienta-para-detectar-cuentas-asociadas-a-fraudes-y-juego-ilegal/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "La producción de autos rebotó en agosto, pero sigue por debajo de 2025",
-    "resumen": "La actividad de las terminales argentinas mostró una mejora frente a julio en producción, exportaciones y ventas mayoristas, aunque los tres indicadores evidenciaron caídas interanuales",
-    "link": "https://www.infobae.com/economia/2026/09/03/la-produccion-de-autos-reboto-en-agosto-pero-sigue-por-debajo-de-2025/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El número dos del Banco Central instó a los bancos a asistir a los deudores: “Esas tasas de interés altas inducen a la mora”",
-    "resumen": "En un congreso de profesionales de finanzas, el vicepresidente de la autoridad monetaria Vladimir Werning, admitió que la tasa de interés para familias no bajó lo suficiente y alentó a los bancos a refinanciar a los morosos al menor costo financiero posible",
-    "link": "https://www.infobae.com/economia/2026/09/03/el-numero-dos-del-banco-central-dio-su-vision-de-como-atacar-el-record-de-mora-es-una-solucion-entre-privados/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Jornada financiera: el riesgo país consolidó su baja y quebró el umbral de los 500 puntos",
-    "resumen": "Los índices de Nueva York subieron hasta 1,4%. El S&P Merval cayó 1,6% y cortó una serie de tres alzas seguidas. Los bonos soberanos subieron 0,4%. El dólar cedió a $1.530 en el Banco Nación y el BCRA compró USD 15 millones en el mercado",
-    "link": "https://www.infobae.com/economia/2026/09/03/jornada-financiera-el-riesgo-pais-consolido-su-baja-y-quebro-el-umbral-de-los-500-puntos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Cada vez más estadounidenses buscan casa fuera de su ciudad: Florida domina las búsquedas de viviendas nuevas",
-    "resumen": "El 67,2% de las visualizaciones registradas durante el segundo trimestre procedió de otras áreas metropolitanas, con Lakeland-Winter Haven al frente del ranking nacional por su atractivo entre compradores remotos",
-    "link": "https://www.infobae.com/estados-unidos/2026/09/03/cada-vez-mas-estadounidenses-buscan-casa-fuera-de-su-ciudad-florida-domina-las-busquedas-de-viviendas-nuevas/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Oficializaron los aumentos para empleadas domésticas: cuánto cobran en septiembre y en los próximos meses",
-    "resumen": "La Comisión Nacional de Trabajo en Casas Particulares fijó subas mensuales de entre 1,6% y 1,8% hasta diciembre, además de la incorporación progresiva de una suma no remunerativa a los básicos",
-    "link": "https://www.infobae.com/economia/2026/09/03/oficializaron-los-aumentos-para-empleadas-domesticas-cuanto-cobran-en-septiembre-y-en-los-proximos-meses/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Quebró la empresa detrás de una histórica cadena de electrodomésticos",
-    "resumen": "La Justicia decretó la quiebra de Carsa, controlante de Musimundo. La firma acumulaba cierres de sucursales, una venta frustrada y una deuda concursal de $63.500 millones",
-    "link": "https://www.infobae.com/economia/2026/09/03/quebro-la-empresa-detras-de-una-historica-cadena-de-electrodomesticos/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El precio internacional del trigo se desplomó después de un discurso de Vladimir Putin: cómo puede impactar en el país",
-    "resumen": "La posibilidad de negociaciones para cerrar el conflicto en Ucrania activó ventas y toma de ganancias luego del repunte de agosto, con el contrato más operado bajando a 7,46 dólares por bushel a las 1520 GMT",
-    "link": "https://www.infobae.com/economia/2026/09/03/el-precio-internacional-del-trigo-se-desplomo-despues-de-un-discurso-de-vladimir-putin-como-puede-impactar-en-el-pais/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Alertan por 120 mil trabajadores rurales en riesgo ante la demora de un trámite para cobrar planes sociales: qué dijo el Gobierno",
-    "resumen": "La Unión Argentina de Trabajadores Rurales y Estibadores pide la prórroga de un decreto clave y en el Ejecutivo aseguran que se encuentra en trámite",
-    "link": "https://www.infobae.com/economia/2026/09/03/alertan-por-120-mil-trabajadores-rurales-en-riesgo-ante-la-demora-de-un-tramite-para-cobrar-planes-sociales-que-dijo-el-gobierno/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Solo tres provincias tienen más empleo registrado que en diciembre de 2023 y se espera que el RIGI amplíe ese desbalance",
-    "resumen": "Un reporte de la Fundación Pensar marcó que solo en Neuquén, Río Negro y San Juan aumentaron los puestos en el sector privado registrado respecto al final de mandato de Alberto Fernández. La alerta por el crecimiento de la “brecha federal”",
-    "link": "https://www.infobae.com/economia/2026/09/03/solo-tres-provincias-tienen-mas-empleo-registrado-que-en-diciembre-de-2023-y-se-espera-que-el-rigi-amplie-ese-desbalance/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Uno de los países más felices del mundo reabrió el cupo de visas de trabajo para jóvenes argentinos: cómo aplicar",
-    "resumen": "Desde el 1° de septiembre se puede pedir el permiso para permanecer hasta 12 meses, con empleo en relación de dependencia por un máximo de nueve y cursadas o capacitaciones por seis",
-    "link": "https://www.infobae.com/economia/2026/09/03/uno-de-los-paises-mas-felices-del-mundo-reabrio-el-cupo-de-visas-de-trabajo-para-jovenes-argentinos-como-aplicar/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Nvidia refuerza su liderazgo global: compró una compañía por USD 13.000 millones para convertirse en plataforma de IA",
-    "resumen": "La empresa con mayor capitalización bursátil de Wall Street adquirió Hugging Face, para consolidar su negocio más allá del negocio de chips. Si es aprobada, la operación se cerrará en el primer semestre de 2027",
-    "link": "https://www.infobae.com/economia/2026/09/03/nvidia-refuerza-su-liderazgo-global-compro-una-compania-por-usd-13000-millones-para-convertirse-en-plataforma-de-ia/",
-    "fuente": "infobae"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El crédito total al sector privado tuvo un magro crecimiento en agosto gracias a la menor inflación",
-    "resumen": "El financiamiento en pesos alcanzó los $106,5 billones, con una mejora del 0,6% real mensual que responde más a la baja de la inflación que a una recuperación genuina de la demanda",
-    "link": "https://www.infobae.com/economia/2026/09/03/el-credito-total-al-sector-privado-tuvo-un-magro-crecimiento-en-agosto-gracias-a-la-menor-inflacion/",
     "fuente": "infobae"
   }
 ]

@@ -1,9 +1,72 @@
 [
   {
+    "fecha": "2027-01-02",
+    "titulo": "Cada día van más dólares al colchón",
+    "resumen": "Las compras de noviembre fueron las más altas en trece meses",
+    "link": "https://www.pagina12.com.ar/2027/01/01/cada-dia-van-mas-dolares-al-colchon/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "La inflación de 2026, otra vez arriba del 30",
+    "resumen": "Lejos de la proyección del Gobierno, del 10 por ciento, el IPC subió casi lo mismo que en 2025",
+    "link": "https://www.pagina12.com.ar/2027/01/01/la-inflacion-de-2026-otra-vez-arriba-del-30/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "La venta de Metrogas quedó oficializada",
+    "resumen": "Pasó a manos de Edenor por 780 millones de dólares",
+    "link": "https://www.pagina12.com.ar/2027/01/01/la-venta-de-metrogas-quedo-oficializada/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Del tren al negocio inmobiliario",
+    "resumen": "Venta de terrenos ferroviarios en Córdoba y Bahía Blanca",
+    "link": "https://www.pagina12.com.ar/2027/01/01/del-tren-al-negocio-inmobiliario/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "¿Cómo aguantar, cómo seguir?",
+    "resumen": "Opinión",
+    "link": "https://www.pagina12.com.ar/2027/01/01/como-aguantar-como-seguir/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Sigue la crisis en Toledo",
+    "resumen": "Supermercado de Mar del Plata",
+    "link": "https://www.pagina12.com.ar/2027/01/01/sigue-la-crisis-en-toledo/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Despidos y cierres en textiles",
+    "resumen": "Yagmour cesanteó trabajadores, Entretelas Americanas dejó de operar",
+    "link": "https://www.pagina12.com.ar/2027/01/02/despidos-y-cierres-en-textiles-clone/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Menos retenciones para el campo",
+    "resumen": "El Gobierno avanza con la reducción de derechos de exportación",
+    "link": "https://www.pagina12.com.ar/2027/01/01/menos-retenciones-para-el-campo/",
+    "fuente": "pagina12"
+  },
+  {
     "fecha": "2027-01-01",
     "titulo": "Año nuevo, con los aumentos de siempre: todo lo que sube en enero 2027",
     "resumen": "Transporte, alquileres prepagas y más",
     "link": "https://www.pagina12.com.ar/2027/01/01/ano-nuevo-con-los-aumentos-de-siempre-todo-lo-que-sube-en-enero-2027/",
+    "fuente": "pagina12"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "Despidos y cierres en textiles",
+    "resumen": "Yagmour cesanteó trabajadores, Entretelas Americanas dejó de operar",
+    "link": "https://www.pagina12.com.ar/2027/01/01/despidos-y-cierres-en-textiles/",
     "fuente": "pagina12"
   },
   {
@@ -5653,62 +5716,6 @@
     "titulo": "Se pide prestado para poder comer",
     "resumen": "Crítica situación del endeudamiento en los barrios populares",
     "link": "https://www.pagina12.com.ar/2026/09/04/se-pide-prestado-para-poder-comer/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el jueves 3 de septiembre de 2026",
-    "resumen": "La cotización del dólar para la compra y para la venta",
-    "link": "https://www.pagina12.com.ar/2026/09/03/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-jueves-3-de-septiembre-de-2026/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Políticas antiindustriales",
-    "resumen": "Relevamiento del CEPA sobre el retroceso industrial en la era Milei",
-    "link": "https://www.pagina12.com.ar/2026/09/03/politicas-antiindustriales/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El amargo cumpleaños de la industria argentina",
-    "resumen": "En plena crisis, el Gobierno de Milei le dio la espalda a las fábricas",
-    "link": "https://www.pagina12.com.ar/2026/09/02/el-amargo-cumpleanos-de-la-industria-argentina/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Caída récord de consumo de lácteos",
-    "resumen": "Mastellone perdió 5 mil millones de pesos en un semestre",
-    "link": "https://www.pagina12.com.ar/2026/09/02/caida-record-de-consumo-de-lacteos/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Ni el mínimo esfuerzo por mejorar los ingresos",
-    "resumen": "El piso salarial será de 383.800 pesos en septiembre",
-    "link": "https://www.pagina12.com.ar/2026/09/02/ni-el-minimo-esfuerzo-por-mejorar-los-ingresos/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Caputo solo oye halagos del G-20",
-    "resumen": "El ministro negó problemas con el endeudamiento privado y en la actividad industrial",
-    "link": "https://www.pagina12.com.ar/2026/09/03/caputo-solo-oye-halagos-del-g-20/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "Lamelas respaldó el rumbo de Milei",
-    "resumen": "“Está tomando decisiones valientes”, aseguró",
-    "link": "https://www.pagina12.com.ar/2026/09/02/lamelas-respaldo-el-rumbo-de-milei/",
-    "fuente": "pagina12"
-  },
-  {
-    "fecha": "2026-09-03",
-    "titulo": "El Senado le abre la puerta a los grandes del agro y cambia el negocio de los biocombustibles",
-    "resumen": "El impacto en el precio de nafta y gasoil",
-    "link": "https://www.pagina12.com.ar/2026/09/03/el-senado-le-abre-la-puerta-a-los-grandes-del-agro-y-cambia-el-negocio-de-los-biocombustibles/",
     "fuente": "pagina12"
   }
 ]
